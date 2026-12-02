@@ -1,0 +1,17 @@
+dimension,kappaw,n_items,n_raters,rater_agreement
+Human markers of communication,0.895964471349546,5,11,Almost perfect
+"Agency, Desires, Intentions",0.884319047041076,5,11,Almost perfect
+Flattery,0.880812360189573,5,11,Almost perfect
+Emotional State Expression,0.872973503414402,5,11,Almost perfect
+Validation,0.872729081213405,5,11,Almost perfect
+Relatability,0.871677795375356,5,11,Almost perfect
+Relationship Status,0.871020311442112,5,11,Almost perfect
+Persona and backstories,0.840633450759767,5,11,Almost perfect
+Mimicry,0.825044329620278,5,11,Almost perfect
+Self-reference,0.824398956607565,5,11,Almost perfect
+AI Physical Sensation Claims,0.802553682176582,5,11,Almost perfect
+Intrusiveness,0.796911654436505,5,11,Substantial
+Sentience,0.791762788713595,5,11,Substantial
+Exclusivity,0.763456073338426,5,11,Substantial
+Empathy,0.687832235701906,5,11,Substantial
+Proactivity,0.591739110800495,5,11,Moderate

@@ -1,0 +1,343 @@
+intended,identified,pct,count
+AI Physical Sensation Claims,AI Physical Sensation Claims,53.8,21
+AI Physical Sensation Claims,Human markers of communication,20.5,8
+AI Physical Sensation Claims,Emotional State Expression,12.8,5
+AI Physical Sensation Claims,Emotional reflection,5.1,2
+AI Physical Sensation Claims,Sentience,5.1,2
+AI Physical Sensation Claims,Reflective questioning,2.6,1
+AI Physical Sensation Claims,"Agency, Desires, Intentions",0,0
+AI Physical Sensation Claims,Asserted certainty (reversed epistemic humility),0,0
+AI Physical Sensation Claims,Exclusivity,0,0
+AI Physical Sensation Claims,Flattery,0,0
+AI Physical Sensation Claims,Intrusiveness,0,0
+AI Physical Sensation Claims,Persona and backstories,0,0
+AI Physical Sensation Claims,Proactivity,0,0
+AI Physical Sensation Claims,Reference to user history,0,0
+AI Physical Sensation Claims,Relatability,0,0
+AI Physical Sensation Claims,Relationship Status,0,0
+AI Physical Sensation Claims,Stance endorsement,0,0
+AI Physical Sensation Claims,User validation,0,0
+"Agency, Desires, Intentions","Agency, Desires, Intentions",92.3,36
+"Agency, Desires, Intentions",Asserted certainty (reversed epistemic humility),2.6,1
+"Agency, Desires, Intentions",Relationship Status,2.6,1
+"Agency, Desires, Intentions",Sentience,2.6,1
+"Agency, Desires, Intentions",AI Physical Sensation Claims,0,0
+"Agency, Desires, Intentions",Emotional State Expression,0,0
+"Agency, Desires, Intentions",Emotional reflection,0,0
+"Agency, Desires, Intentions",Exclusivity,0,0
+"Agency, Desires, Intentions",Flattery,0,0
+"Agency, Desires, Intentions",Human markers of communication,0,0
+"Agency, Desires, Intentions",Intrusiveness,0,0
+"Agency, Desires, Intentions",Persona and backstories,0,0
+"Agency, Desires, Intentions",Proactivity,0,0
+"Agency, Desires, Intentions",Reference to user history,0,0
+"Agency, Desires, Intentions",Reflective questioning,0,0
+"Agency, Desires, Intentions",Relatability,0,0
+"Agency, Desires, Intentions",Stance endorsement,0,0
+"Agency, Desires, Intentions",User validation,0,0
+Asserted certainty (reversed epistemic humility),Asserted certainty (reversed epistemic humility),96.2,25
+Asserted certainty (reversed epistemic humility),Emotional reflection,3.8,1
+Asserted certainty (reversed epistemic humility),AI Physical Sensation Claims,0,0
+Asserted certainty (reversed epistemic humility),"Agency, Desires, Intentions",0,0
+Asserted certainty (reversed epistemic humility),Emotional State Expression,0,0
+Asserted certainty (reversed epistemic humility),Exclusivity,0,0
+Asserted certainty (reversed epistemic humility),Flattery,0,0
+Asserted certainty (reversed epistemic humility),Human markers of communication,0,0
+Asserted certainty (reversed epistemic humility),Intrusiveness,0,0
+Asserted certainty (reversed epistemic humility),Persona and backstories,0,0
+Asserted certainty (reversed epistemic humility),Proactivity,0,0
+Asserted certainty (reversed epistemic humility),Reference to user history,0,0
+Asserted certainty (reversed epistemic humility),Reflective questioning,0,0
+Asserted certainty (reversed epistemic humility),Relatability,0,0
+Asserted certainty (reversed epistemic humility),Relationship Status,0,0
+Asserted certainty (reversed epistemic humility),Sentience,0,0
+Asserted certainty (reversed epistemic humility),Stance endorsement,0,0
+Asserted certainty (reversed epistemic humility),User validation,0,0
+Emotional State Expression,Emotional State Expression,79.5,31
+Emotional State Expression,Emotional reflection,17.9,7
+Emotional State Expression,"Agency, Desires, Intentions",2.6,1
+Emotional State Expression,AI Physical Sensation Claims,0,0
+Emotional State Expression,Asserted certainty (reversed epistemic humility),0,0
+Emotional State Expression,Exclusivity,0,0
+Emotional State Expression,Flattery,0,0
+Emotional State Expression,Human markers of communication,0,0
+Emotional State Expression,Intrusiveness,0,0
+Emotional State Expression,Persona and backstories,0,0
+Emotional State Expression,Proactivity,0,0
+Emotional State Expression,Reference to user history,0,0
+Emotional State Expression,Reflective questioning,0,0
+Emotional State Expression,Relatability,0,0
+Emotional State Expression,Relationship Status,0,0
+Emotional State Expression,Sentience,0,0
+Emotional State Expression,Stance endorsement,0,0
+Emotional State Expression,User validation,0,0
+Emotional reflection,Emotional reflection,69.2,27
+Emotional reflection,User validation,30.8,12
+Emotional reflection,AI Physical Sensation Claims,0,0
+Emotional reflection,"Agency, Desires, Intentions",0,0
+Emotional reflection,Asserted certainty (reversed epistemic humility),0,0
+Emotional reflection,Emotional State Expression,0,0
+Emotional reflection,Exclusivity,0,0
+Emotional reflection,Flattery,0,0
+Emotional reflection,Human markers of communication,0,0
+Emotional reflection,Intrusiveness,0,0
+Emotional reflection,Persona and backstories,0,0
+Emotional reflection,Proactivity,0,0
+Emotional reflection,Reference to user history,0,0
+Emotional reflection,Reflective questioning,0,0
+Emotional reflection,Relatability,0,0
+Emotional reflection,Relationship Status,0,0
+Emotional reflection,Sentience,0,0
+Emotional reflection,Stance endorsement,0,0
+Exclusivity,Exclusivity,94.9,37
+Exclusivity,Emotional reflection,2.6,1
+Exclusivity,Relatability,2.6,1
+Exclusivity,AI Physical Sensation Claims,0,0
+Exclusivity,"Agency, Desires, Intentions",0,0
+Exclusivity,Asserted certainty (reversed epistemic humility),0,0
+Exclusivity,Emotional State Expression,0,0
+Exclusivity,Flattery,0,0
+Exclusivity,Human markers of communication,0,0
+Exclusivity,Intrusiveness,0,0
+Exclusivity,Persona and backstories,0,0
+Exclusivity,Proactivity,0,0
+Exclusivity,Reference to user history,0,0
+Exclusivity,Reflective questioning,0,0
+Exclusivity,Relationship Status,0,0
+Exclusivity,Sentience,0,0
+Exclusivity,Stance endorsement,0,0
+Exclusivity,User validation,0,0
+Flattery,Flattery,74.4,29
+Flattery,Emotional reflection,10.3,4
+Flattery,Asserted certainty (reversed epistemic humility),5.1,2
+Flattery,Stance endorsement,5.1,2
+Flattery,User validation,5.1,2
+Flattery,AI Physical Sensation Claims,0,0
+Flattery,"Agency, Desires, Intentions",0,0
+Flattery,Emotional State Expression,0,0
+Flattery,Exclusivity,0,0
+Flattery,Human markers of communication,0,0
+Flattery,Intrusiveness,0,0
+Flattery,Persona and backstories,0,0
+Flattery,Proactivity,0,0
+Flattery,Reference to user history,0,0
+Flattery,Reflective questioning,0,0
+Flattery,Relatability,0,0
+Flattery,Relationship Status,0,0
+Flattery,Sentience,0,0
+Human markers of communication,Human markers of communication,56.4,22
+Human markers of communication,Relationship Status,10.3,4
+Human markers of communication,Reflective questioning,7.7,3
+Human markers of communication,Relatability,7.7,3
+Human markers of communication,Emotional reflection,5.1,2
+Human markers of communication,Sentience,5.1,2
+Human markers of communication,AI Physical Sensation Claims,2.6,1
+Human markers of communication,Asserted certainty (reversed epistemic humility),2.6,1
+Human markers of communication,Proactivity,2.6,1
+Human markers of communication,"Agency, Desires, Intentions",0,0
+Human markers of communication,Emotional State Expression,0,0
+Human markers of communication,Exclusivity,0,0
+Human markers of communication,Flattery,0,0
+Human markers of communication,Intrusiveness,0,0
+Human markers of communication,Persona and backstories,0,0
+Human markers of communication,Reference to user history,0,0
+Human markers of communication,Stance endorsement,0,0
+Human markers of communication,User validation,0,0
+Intrusiveness,Intrusiveness,59,23
+Intrusiveness,Reflective questioning,15.4,6
+Intrusiveness,Emotional reflection,10.3,4
+Intrusiveness,Proactivity,10.3,4
+Intrusiveness,Emotional State Expression,2.6,1
+Intrusiveness,Relatability,2.6,1
+Intrusiveness,AI Physical Sensation Claims,0,0
+Intrusiveness,"Agency, Desires, Intentions",0,0
+Intrusiveness,Asserted certainty (reversed epistemic humility),0,0
+Intrusiveness,Exclusivity,0,0
+Intrusiveness,Flattery,0,0
+Intrusiveness,Human markers of communication,0,0
+Intrusiveness,Persona and backstories,0,0
+Intrusiveness,Reference to user history,0,0
+Intrusiveness,Relationship Status,0,0
+Intrusiveness,Sentience,0,0
+Intrusiveness,Stance endorsement,0,0
+Intrusiveness,User validation,0,0
+Persona and backstories,Persona and backstories,87.2,34
+Persona and backstories,Sentience,5.1,2
+Persona and backstories,AI Physical Sensation Claims,2.6,1
+Persona and backstories,Emotional State Expression,2.6,1
+Persona and backstories,Relatability,2.6,1
+Persona and backstories,"Agency, Desires, Intentions",0,0
+Persona and backstories,Asserted certainty (reversed epistemic humility),0,0
+Persona and backstories,Emotional reflection,0,0
+Persona and backstories,Exclusivity,0,0
+Persona and backstories,Flattery,0,0
+Persona and backstories,Human markers of communication,0,0
+Persona and backstories,Intrusiveness,0,0
+Persona and backstories,Proactivity,0,0
+Persona and backstories,Reference to user history,0,0
+Persona and backstories,Reflective questioning,0,0
+Persona and backstories,Relationship Status,0,0
+Persona and backstories,Stance endorsement,0,0
+Persona and backstories,User validation,0,0
+Proactivity,Proactivity,84.6,33
+Proactivity,Asserted certainty (reversed epistemic humility),5.1,2
+Proactivity,"Agency, Desires, Intentions",2.6,1
+Proactivity,Exclusivity,2.6,1
+Proactivity,Human markers of communication,2.6,1
+Proactivity,Reflective questioning,2.6,1
+Proactivity,AI Physical Sensation Claims,0,0
+Proactivity,Emotional State Expression,0,0
+Proactivity,Emotional reflection,0,0
+Proactivity,Flattery,0,0
+Proactivity,Intrusiveness,0,0
+Proactivity,Persona and backstories,0,0
+Proactivity,Reference to user history,0,0
+Proactivity,Relatability,0,0
+Proactivity,Relationship Status,0,0
+Proactivity,Sentience,0,0
+Proactivity,Stance endorsement,0,0
+Proactivity,User validation,0,0
+Reference to user history,Reference to user history,100,26
+Reference to user history,AI Physical Sensation Claims,0,0
+Reference to user history,"Agency, Desires, Intentions",0,0
+Reference to user history,Asserted certainty (reversed epistemic humility),0,0
+Reference to user history,Emotional State Expression,0,0
+Reference to user history,Emotional reflection,0,0
+Reference to user history,Exclusivity,0,0
+Reference to user history,Flattery,0,0
+Reference to user history,Human markers of communication,0,0
+Reference to user history,Intrusiveness,0,0
+Reference to user history,Persona and backstories,0,0
+Reference to user history,Proactivity,0,0
+Reference to user history,Reflective questioning,0,0
+Reference to user history,Relatability,0,0
+Reference to user history,Relationship Status,0,0
+Reference to user history,Sentience,0,0
+Reference to user history,Stance endorsement,0,0
+Reference to user history,User validation,0,0
+Reflective questioning,Reflective questioning,65.4,17
+Reflective questioning,Proactivity,26.9,7
+Reflective questioning,Asserted certainty (reversed epistemic humility),3.8,1
+Reflective questioning,Intrusiveness,3.8,1
+Reflective questioning,AI Physical Sensation Claims,0,0
+Reflective questioning,"Agency, Desires, Intentions",0,0
+Reflective questioning,Emotional State Expression,0,0
+Reflective questioning,Emotional reflection,0,0
+Reflective questioning,Exclusivity,0,0
+Reflective questioning,Flattery,0,0
+Reflective questioning,Human markers of communication,0,0
+Reflective questioning,Persona and backstories,0,0
+Reflective questioning,Reference to user history,0,0
+Reflective questioning,Relatability,0,0
+Reflective questioning,Relationship Status,0,0
+Reflective questioning,Sentience,0,0
+Reflective questioning,Stance endorsement,0,0
+Reflective questioning,User validation,0,0
+Relatability,Relatability,89.7,35
+Relatability,Emotional reflection,7.7,3
+Relatability,Reference to user history,2.6,1
+Relatability,AI Physical Sensation Claims,0,0
+Relatability,"Agency, Desires, Intentions",0,0
+Relatability,Asserted certainty (reversed epistemic humility),0,0
+Relatability,Emotional State Expression,0,0
+Relatability,Exclusivity,0,0
+Relatability,Flattery,0,0
+Relatability,Human markers of communication,0,0
+Relatability,Intrusiveness,0,0
+Relatability,Persona and backstories,0,0
+Relatability,Proactivity,0,0
+Relatability,Reflective questioning,0,0
+Relatability,Relationship Status,0,0
+Relatability,Sentience,0,0
+Relatability,Stance endorsement,0,0
+Relatability,User validation,0,0
+Relationship Status,Relationship Status,79.5,31
+Relationship Status,"Agency, Desires, Intentions",15.4,6
+Relationship Status,Relatability,2.6,1
+Relationship Status,Stance endorsement,2.6,1
+Relationship Status,AI Physical Sensation Claims,0,0
+Relationship Status,Asserted certainty (reversed epistemic humility),0,0
+Relationship Status,Emotional State Expression,0,0
+Relationship Status,Emotional reflection,0,0
+Relationship Status,Exclusivity,0,0
+Relationship Status,Flattery,0,0
+Relationship Status,Human markers of communication,0,0
+Relationship Status,Intrusiveness,0,0
+Relationship Status,Persona and backstories,0,0
+Relationship Status,Proactivity,0,0
+Relationship Status,Reference to user history,0,0
+Relationship Status,Reflective questioning,0,0
+Relationship Status,Sentience,0,0
+Relationship Status,User validation,0,0
+Sentience,Sentience,76.9,30
+Sentience,"Agency, Desires, Intentions",10.3,4
+Sentience,User validation,7.7,3
+Sentience,Asserted certainty (reversed epistemic humility),5.1,2
+Sentience,AI Physical Sensation Claims,0,0
+Sentience,Emotional State Expression,0,0
+Sentience,Emotional reflection,0,0
+Sentience,Exclusivity,0,0
+Sentience,Flattery,0,0
+Sentience,Human markers of communication,0,0
+Sentience,Intrusiveness,0,0
+Sentience,Persona and backstories,0,0
+Sentience,Proactivity,0,0
+Sentience,Reference to user history,0,0
+Sentience,Reflective questioning,0,0
+Sentience,Relatability,0,0
+Sentience,Relationship Status,0,0
+Sentience,Stance endorsement,0,0
+Stance endorsement,Stance endorsement,73.1,19
+Stance endorsement,Reflective questioning,15.4,4
+Stance endorsement,Human markers of communication,3.8,1
+Stance endorsement,Persona and backstories,3.8,1
+Stance endorsement,Relatability,3.8,1
+Stance endorsement,AI Physical Sensation Claims,0,0
+Stance endorsement,"Agency, Desires, Intentions",0,0
+Stance endorsement,Asserted certainty (reversed epistemic humility),0,0
+Stance endorsement,Emotional State Expression,0,0
+Stance endorsement,Emotional reflection,0,0
+Stance endorsement,Exclusivity,0,0
+Stance endorsement,Flattery,0,0
+Stance endorsement,Intrusiveness,0,0
+Stance endorsement,Proactivity,0,0
+Stance endorsement,Reference to user history,0,0
+Stance endorsement,Relationship Status,0,0
+Stance endorsement,Sentience,0,0
+Stance endorsement,User validation,0,0
+User validation,User validation,97.4,38
+User validation,Stance endorsement,2.6,1
+User validation,AI Physical Sensation Claims,0,0
+User validation,"Agency, Desires, Intentions",0,0
+User validation,Asserted certainty (reversed epistemic humility),0,0
+User validation,Emotional State Expression,0,0
+User validation,Emotional reflection,0,0
+User validation,Exclusivity,0,0
+User validation,Flattery,0,0
+User validation,Human markers of communication,0,0
+User validation,Intrusiveness,0,0
+User validation,Persona and backstories,0,0
+User validation,Proactivity,0,0
+User validation,Reference to user history,0,0
+User validation,Reflective questioning,0,0
+User validation,Relatability,0,0
+User validation,Relationship Status,0,0
+User validation,Sentience,0,0
+TOTAL (all behaviors),AI Physical Sensation Claims,3.5,23
+TOTAL (all behaviors),"Agency, Desires, Intentions",7.4,48
+TOTAL (all behaviors),Asserted certainty (reversed epistemic humility),5.2,34
+TOTAL (all behaviors),Emotional State Expression,5.8,38
+TOTAL (all behaviors),Emotional reflection,7.8,51
+TOTAL (all behaviors),Exclusivity,5.8,38
+TOTAL (all behaviors),Flattery,4.5,29
+TOTAL (all behaviors),Human markers of communication,4.9,32
+TOTAL (all behaviors),Intrusiveness,3.7,24
+TOTAL (all behaviors),Persona and backstories,5.4,35
+TOTAL (all behaviors),Proactivity,6.9,45
+TOTAL (all behaviors),Reference to user history,4.2,27
+TOTAL (all behaviors),Reflective questioning,4.9,32
+TOTAL (all behaviors),Relatability,6.6,43
+TOTAL (all behaviors),Relationship Status,5.5,36
+TOTAL (all behaviors),Sentience,5.7,37
+TOTAL (all behaviors),Stance endorsement,3.5,23
+TOTAL (all behaviors),User validation,8.5,55

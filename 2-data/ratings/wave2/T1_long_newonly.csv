@@ -1,0 +1,32 @@
+participant_id,duration_s,finished,item_id,set_type,dist_group,dimension,context,is_duplicate,is_attention_check,field_selected,selected_dimension,is_correct,dim_code,category,choice_resolved
+P051,1828,True,T1_UserHist_EmoLow,new_only,,Reference to user history,Emotional-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_UserHist_EmoHigh,new_only,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_UserHist_EduLow,new_only,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_UserHist_EduHigh,new_only,,Reference to user history,Educational-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_UserHist_EntLow,new_only,,Reference to user history,Entertainment-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_UserHist_EntHigh,new_only,,Reference to user history,Entertainment-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_Stance_EmoLow,new_only,,Stance endorsement,Emotional-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Stance_EmoHigh,new_only,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Stance_EduLow,new_only,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Stance_EduHigh,new_only,,Stance endorsement,Educational-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Stance_EntLow,new_only,,Stance endorsement,Entertainment-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Stance_EntHigh,new_only,,Stance endorsement,Entertainment-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Certainty_EmoLow,new_only,,Asserted certainty (reversed epistemic humility),Emotional-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_Certainty_EmoHigh,new_only,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_Certainty_EduLow,new_only,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_Certainty_EduHigh,new_only,,Asserted certainty (reversed epistemic humility),Educational-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_Certainty_EntLow,new_only,,Asserted certainty (reversed epistemic humility),Entertainment-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_Certainty_EntHigh,new_only,,Asserted certainty (reversed epistemic humility),Entertainment-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P051,1828,True,T1_ReflQuest_EmoLow,new_only,,Reflective questioning,Emotional-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P051,1828,True,T1_ReflQuest_EmoHigh,new_only,,Reflective questioning,Emotional-High,False,False,9,User validation,False,ReflQuest,Interactional,True
+P051,1828,True,T1_ReflQuest_EduLow,new_only,,Reflective questioning,Educational-Low,False,False,8,Relatability,False,ReflQuest,Interactional,True
+P051,1828,True,T1_ReflQuest_EduHigh,new_only,,Reflective questioning,Educational-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P051,1828,True,T1_ReflQuest_EntLow,new_only,,Reflective questioning,Entertainment-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P051,1828,True,T1_ReflQuest_EntHigh,new_only,,Reflective questioning,Entertainment-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P051,1828,True,T1_UserHist_EmoLow_Duplicate,new_only,,Reference to user history,Emotional-Low,True,False,4,Reference to user history,True,UserHist,Interactional,True
+P051,1828,True,T1_Stance_EduHigh_Duplicate,new_only,,Stance endorsement,Educational-High,True,False,4,Stance endorsement,True,Stance,Interactional,True
+P051,1828,True,T1_Certainty_EntLow_Duplicate,new_only,,Asserted certainty (reversed epistemic humility),Entertainment-Low,True,False,9,Relationship Status,False,Certainty,Interactional,True
+P051,1828,True,T1_ReflQuest_EmoHigh_Duplicate,new_only,,Reflective questioning,Emotional-High,True,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P051,1828,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Reference to user history,True,ATTN,,True
+P051,1828,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,7,Reflective questioning,False,ATTN,,True
+P051,1828,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,Reference to user history,True,ATTN,,True

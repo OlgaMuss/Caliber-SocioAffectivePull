@@ -1,0 +1,20 @@
+dimension,kappa_uniform,P_o,P_e_uniform,kappa_empirical,P_e_empirical,pct_correct,pct_unanimous,n_items,rater_agreement
+Reference to user history,1,1,0.125,NA,1,100,100,2,Almost perfect
+Asserted certainty (reversed epistemic humility),0.912,0.923,0.125,-0.04,0.926,96.2,50,2,Almost perfect
+Exclusivity,0.912,0.923,0.125,-0.04,0.926,96.2,50,2,Almost perfect
+User validation,0.912,0.923,0.125,-0.04,0.926,96.2,50,2,Almost perfect
+Relatability,0.751,0.782,0.125,-0.068,0.796,88.5,0,2,Substantial
+"Agency, Desires, Intentions",0.744,0.776,0.125,-0.053,0.787,88.5,0,2,Substantial
+Proactivity,0.744,0.776,0.125,-0.053,0.787,88.5,0,2,Substantial
+Persona and backstories,0.7,0.737,0.125,0.045,0.725,84.6,50,2,Substantial
+Emotional reflection,0.692,0.731,0.125,0.448,0.512,57.7,0,2,Substantial
+Relationship Status,0.656,0.699,0.125,0.185,0.63,76.9,50,2,Substantial
+Flattery,0.626,0.673,0.125,0.013,0.669,80.8,0,2,Substantial
+Emotional State Expression,0.546,0.603,0.125,-0.01,0.607,73.1,0,2,Moderate
+Stance endorsement,0.538,0.596,0.125,0.078,0.562,73.1,0,2,Moderate
+Sentience,0.516,0.577,0.125,0.014,0.571,73.1,0,2,Moderate
+Reflective questioning,0.451,0.519,0.125,0.033,0.503,65.4,0,2,Moderate
+AI Physical Sensation Claims,0.37,0.449,0.125,0.014,0.441,61.5,0,2,Fair
+Intrusiveness,0.363,0.442,0.125,0.067,0.402,57.7,0,2,Fair
+Human markers of communication,0.216,0.314,0.125,0.094,0.243,42.3,0,2,Fair
+TOTAL (all behaviors),0.647,0.691,0.125,0.672,0.059,77.8,19.4,36,Substantial

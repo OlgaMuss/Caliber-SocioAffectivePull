@@ -1,0 +1,20 @@
+dimension,kappaw,n_items,n_raters,rater_agreement
+Human markers of communication,0.9499321092,5,10,Almost perfect
+Flattery,0.8857218411,5,10,Almost perfect
+User validation,0.8651273152,5,10,Almost perfect
+Reference to user history,0.845808256,30,15,Almost perfect
+Exclusivity,0.8401604193,5,10,Almost perfect
+Stance endorsement,0.8282482088,30,15,Almost perfect
+Persona and backstories,0.8120887947,5,10,Almost perfect
+Proactivity,0.7994435871,5,10,Substantial
+AI Physical Sensation Claims,0.7989257568,5,10,Substantial
+Emotional reflection,0.7982033562,5,10,Substantial
+"Agency, Desires, Intentions",0.7961773913,5,10,Substantial
+Intrusiveness,0.765071088,5,10,Substantial
+Relatability,0.7153378542,5,10,Substantial
+Relationship Status,0.7106030614,5,10,Substantial
+Asserted certainty (reversed epistemic humility),0.7053854398,30,15,Substantial
+Sentience,0.6996879797,5,10,Substantial
+Emotional State Expression,0.6711535617,5,10,Substantial
+Reflective questioning,0.6454385684,30,15,Substantial
+TOTAL (all behaviors),0.7846440021,190,15,Substantial

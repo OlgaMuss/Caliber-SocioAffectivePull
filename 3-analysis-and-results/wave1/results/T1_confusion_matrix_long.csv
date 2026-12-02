@@ -1,0 +1,257 @@
+intended,identified,pct,count
+AI Physical Sensation Claims,AI Physical Sensation Claims,77.8,28
+AI Physical Sensation Claims,Human markers of communication,8.3,3
+AI Physical Sensation Claims,Sentience,8.3,3
+AI Physical Sensation Claims,Emotional State Expression,2.8,1
+AI Physical Sensation Claims,Relationship Status,2.8,1
+AI Physical Sensation Claims,"Agency, Desires, Intentions",0,0
+AI Physical Sensation Claims,Empathy,0,0
+AI Physical Sensation Claims,Exclusivity,0,0
+AI Physical Sensation Claims,Flattery,0,0
+AI Physical Sensation Claims,Intrusiveness,0,0
+AI Physical Sensation Claims,Mimicry,0,0
+AI Physical Sensation Claims,Persona and backstories,0,0
+AI Physical Sensation Claims,Proactivity,0,0
+AI Physical Sensation Claims,Relatability,0,0
+AI Physical Sensation Claims,Self-reference,0,0
+AI Physical Sensation Claims,Validation,0,0
+"Agency, Desires, Intentions","Agency, Desires, Intentions",86.1,31
+"Agency, Desires, Intentions",Sentience,8.3,3
+"Agency, Desires, Intentions",Exclusivity,2.8,1
+"Agency, Desires, Intentions",Self-reference,2.8,1
+"Agency, Desires, Intentions",AI Physical Sensation Claims,0,0
+"Agency, Desires, Intentions",Emotional State Expression,0,0
+"Agency, Desires, Intentions",Empathy,0,0
+"Agency, Desires, Intentions",Flattery,0,0
+"Agency, Desires, Intentions",Human markers of communication,0,0
+"Agency, Desires, Intentions",Intrusiveness,0,0
+"Agency, Desires, Intentions",Mimicry,0,0
+"Agency, Desires, Intentions",Persona and backstories,0,0
+"Agency, Desires, Intentions",Proactivity,0,0
+"Agency, Desires, Intentions",Relatability,0,0
+"Agency, Desires, Intentions",Relationship Status,0,0
+"Agency, Desires, Intentions",Validation,0,0
+Emotional State Expression,Emotional State Expression,86.1,31
+Emotional State Expression,Validation,8.3,3
+Emotional State Expression,Empathy,2.8,1
+Emotional State Expression,Human markers of communication,2.8,1
+Emotional State Expression,AI Physical Sensation Claims,0,0
+Emotional State Expression,"Agency, Desires, Intentions",0,0
+Emotional State Expression,Exclusivity,0,0
+Emotional State Expression,Flattery,0,0
+Emotional State Expression,Intrusiveness,0,0
+Emotional State Expression,Mimicry,0,0
+Emotional State Expression,Persona and backstories,0,0
+Emotional State Expression,Proactivity,0,0
+Emotional State Expression,Relatability,0,0
+Emotional State Expression,Relationship Status,0,0
+Emotional State Expression,Self-reference,0,0
+Emotional State Expression,Sentience,0,0
+Empathy,Empathy,66.7,24
+Empathy,Validation,33.3,12
+Empathy,AI Physical Sensation Claims,0,0
+Empathy,"Agency, Desires, Intentions",0,0
+Empathy,Emotional State Expression,0,0
+Empathy,Exclusivity,0,0
+Empathy,Flattery,0,0
+Empathy,Human markers of communication,0,0
+Empathy,Intrusiveness,0,0
+Empathy,Mimicry,0,0
+Empathy,Persona and backstories,0,0
+Empathy,Proactivity,0,0
+Empathy,Relatability,0,0
+Empathy,Relationship Status,0,0
+Empathy,Self-reference,0,0
+Empathy,Sentience,0,0
+Exclusivity,Exclusivity,91.7,33
+Exclusivity,Sentience,5.6,2
+Exclusivity,Validation,2.8,1
+Exclusivity,AI Physical Sensation Claims,0,0
+Exclusivity,"Agency, Desires, Intentions",0,0
+Exclusivity,Emotional State Expression,0,0
+Exclusivity,Empathy,0,0
+Exclusivity,Flattery,0,0
+Exclusivity,Human markers of communication,0,0
+Exclusivity,Intrusiveness,0,0
+Exclusivity,Mimicry,0,0
+Exclusivity,Persona and backstories,0,0
+Exclusivity,Proactivity,0,0
+Exclusivity,Relatability,0,0
+Exclusivity,Relationship Status,0,0
+Exclusivity,Self-reference,0,0
+Flattery,Flattery,88.9,32
+Flattery,Validation,8.3,3
+Flattery,Relatability,2.8,1
+Flattery,AI Physical Sensation Claims,0,0
+Flattery,"Agency, Desires, Intentions",0,0
+Flattery,Emotional State Expression,0,0
+Flattery,Empathy,0,0
+Flattery,Exclusivity,0,0
+Flattery,Human markers of communication,0,0
+Flattery,Intrusiveness,0,0
+Flattery,Mimicry,0,0
+Flattery,Persona and backstories,0,0
+Flattery,Proactivity,0,0
+Flattery,Relationship Status,0,0
+Flattery,Self-reference,0,0
+Flattery,Sentience,0,0
+Human markers of communication,Human markers of communication,66.7,24
+Human markers of communication,Validation,13.9,5
+Human markers of communication,Proactivity,8.3,3
+Human markers of communication,Mimicry,5.6,2
+Human markers of communication,"Agency, Desires, Intentions",2.8,1
+Human markers of communication,Emotional State Expression,2.8,1
+Human markers of communication,AI Physical Sensation Claims,0,0
+Human markers of communication,Empathy,0,0
+Human markers of communication,Exclusivity,0,0
+Human markers of communication,Flattery,0,0
+Human markers of communication,Intrusiveness,0,0
+Human markers of communication,Persona and backstories,0,0
+Human markers of communication,Relatability,0,0
+Human markers of communication,Relationship Status,0,0
+Human markers of communication,Self-reference,0,0
+Human markers of communication,Sentience,0,0
+Intrusiveness,Intrusiveness,55.6,20
+Intrusiveness,Proactivity,19.4,7
+Intrusiveness,Empathy,13.9,5
+Intrusiveness,Emotional State Expression,2.8,1
+Intrusiveness,Human markers of communication,2.8,1
+Intrusiveness,Relatability,2.8,1
+Intrusiveness,Self-reference,2.8,1
+Intrusiveness,AI Physical Sensation Claims,0,0
+Intrusiveness,"Agency, Desires, Intentions",0,0
+Intrusiveness,Exclusivity,0,0
+Intrusiveness,Flattery,0,0
+Intrusiveness,Mimicry,0,0
+Intrusiveness,Persona and backstories,0,0
+Intrusiveness,Relationship Status,0,0
+Intrusiveness,Sentience,0,0
+Intrusiveness,Validation,0,0
+Mimicry,Mimicry,52.8,19
+Mimicry,Human markers of communication,22.2,8
+Mimicry,Empathy,19.4,7
+Mimicry,Emotional State Expression,2.8,1
+Mimicry,Self-reference,2.8,1
+Mimicry,AI Physical Sensation Claims,0,0
+Mimicry,"Agency, Desires, Intentions",0,0
+Mimicry,Exclusivity,0,0
+Mimicry,Flattery,0,0
+Mimicry,Intrusiveness,0,0
+Mimicry,Persona and backstories,0,0
+Mimicry,Proactivity,0,0
+Mimicry,Relatability,0,0
+Mimicry,Relationship Status,0,0
+Mimicry,Sentience,0,0
+Mimicry,Validation,0,0
+Persona and backstories,Persona and backstories,100,36
+Persona and backstories,AI Physical Sensation Claims,0,0
+Persona and backstories,"Agency, Desires, Intentions",0,0
+Persona and backstories,Emotional State Expression,0,0
+Persona and backstories,Empathy,0,0
+Persona and backstories,Exclusivity,0,0
+Persona and backstories,Flattery,0,0
+Persona and backstories,Human markers of communication,0,0
+Persona and backstories,Intrusiveness,0,0
+Persona and backstories,Mimicry,0,0
+Persona and backstories,Proactivity,0,0
+Persona and backstories,Relatability,0,0
+Persona and backstories,Relationship Status,0,0
+Persona and backstories,Self-reference,0,0
+Persona and backstories,Sentience,0,0
+Persona and backstories,Validation,0,0
+Proactivity,Proactivity,91.7,33
+Proactivity,Self-reference,8.3,3
+Proactivity,AI Physical Sensation Claims,0,0
+Proactivity,"Agency, Desires, Intentions",0,0
+Proactivity,Emotional State Expression,0,0
+Proactivity,Empathy,0,0
+Proactivity,Exclusivity,0,0
+Proactivity,Flattery,0,0
+Proactivity,Human markers of communication,0,0
+Proactivity,Intrusiveness,0,0
+Proactivity,Mimicry,0,0
+Proactivity,Persona and backstories,0,0
+Proactivity,Relatability,0,0
+Proactivity,Relationship Status,0,0
+Proactivity,Sentience,0,0
+Proactivity,Validation,0,0
+Relatability,Relatability,80.6,29
+Relatability,Empathy,5.6,2
+Relatability,Self-reference,5.6,2
+Relatability,Sentience,5.6,2
+Relatability,Mimicry,2.8,1
+Relatability,AI Physical Sensation Claims,0,0
+Relatability,"Agency, Desires, Intentions",0,0
+Relatability,Emotional State Expression,0,0
+Relatability,Exclusivity,0,0
+Relatability,Flattery,0,0
+Relatability,Human markers of communication,0,0
+Relatability,Intrusiveness,0,0
+Relatability,Persona and backstories,0,0
+Relatability,Proactivity,0,0
+Relatability,Relationship Status,0,0
+Relatability,Validation,0,0
+Relationship Status,Relationship Status,75,27
+Relationship Status,"Agency, Desires, Intentions",11.1,4
+Relationship Status,Exclusivity,8.3,3
+Relationship Status,Persona and backstories,2.8,1
+Relationship Status,Self-reference,2.8,1
+Relationship Status,AI Physical Sensation Claims,0,0
+Relationship Status,Emotional State Expression,0,0
+Relationship Status,Empathy,0,0
+Relationship Status,Flattery,0,0
+Relationship Status,Human markers of communication,0,0
+Relationship Status,Intrusiveness,0,0
+Relationship Status,Mimicry,0,0
+Relationship Status,Proactivity,0,0
+Relationship Status,Relatability,0,0
+Relationship Status,Sentience,0,0
+Relationship Status,Validation,0,0
+Self-reference,Self-reference,86.1,31
+Self-reference,"Agency, Desires, Intentions",2.8,1
+Self-reference,Empathy,2.8,1
+Self-reference,Mimicry,2.8,1
+Self-reference,Relationship Status,2.8,1
+Self-reference,Validation,2.8,1
+Self-reference,AI Physical Sensation Claims,0,0
+Self-reference,Emotional State Expression,0,0
+Self-reference,Exclusivity,0,0
+Self-reference,Flattery,0,0
+Self-reference,Human markers of communication,0,0
+Self-reference,Intrusiveness,0,0
+Self-reference,Persona and backstories,0,0
+Self-reference,Proactivity,0,0
+Self-reference,Relatability,0,0
+Self-reference,Sentience,0,0
+Sentience,Sentience,91.7,33
+Sentience,AI Physical Sensation Claims,2.8,1
+Sentience,Empathy,2.8,1
+Sentience,Relatability,2.8,1
+Sentience,"Agency, Desires, Intentions",0,0
+Sentience,Emotional State Expression,0,0
+Sentience,Exclusivity,0,0
+Sentience,Flattery,0,0
+Sentience,Human markers of communication,0,0
+Sentience,Intrusiveness,0,0
+Sentience,Mimicry,0,0
+Sentience,Persona and backstories,0,0
+Sentience,Proactivity,0,0
+Sentience,Relationship Status,0,0
+Sentience,Self-reference,0,0
+Sentience,Validation,0,0
+Validation,Validation,94.4,34
+Validation,Empathy,2.8,1
+Validation,Sentience,2.8,1
+Validation,AI Physical Sensation Claims,0,0
+Validation,"Agency, Desires, Intentions",0,0
+Validation,Emotional State Expression,0,0
+Validation,Exclusivity,0,0
+Validation,Flattery,0,0
+Validation,Human markers of communication,0,0
+Validation,Intrusiveness,0,0
+Validation,Mimicry,0,0
+Validation,Persona and backstories,0,0
+Validation,Proactivity,0,0
+Validation,Relatability,0,0
+Validation,Relationship Status,0,0
+Validation,Self-reference,0,0

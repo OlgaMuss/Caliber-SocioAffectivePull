@@ -1,0 +1,20 @@
+intended_dimension,AI Physical Sensation Claims,"Agency, Desires, Intentions",Asserted certainty (reversed epistemic humility),Emotional State Expression,Emotional reflection,Exclusivity,Flattery,Human markers of communication,Intrusiveness,Persona and backstories,Proactivity,Reference to user history,Reflective questioning,Relatability,Relationship Status,Sentience,Stance endorsement,User validation
+AI Physical Sensation Claims,53.8,0,0,12.8,5.1,0,0,20.5,0,0,0,0,2.6,0,0,5.1,0,0
+"Agency, Desires, Intentions",0,92.3,2.6,0,0,0,0,0,0,0,0,0,0,0,2.6,2.6,0,0
+Asserted certainty (reversed epistemic humility),0,0,96.2,0,3.8,0,0,0,0,0,0,0,0,0,0,0,0,0
+Emotional State Expression,0,2.6,0,79.5,17.9,0,0,0,0,0,0,0,0,0,0,0,0,0
+Emotional reflection,0,0,0,0,69.2,0,0,0,0,0,0,0,0,0,0,0,0,30.8
+Exclusivity,0,0,0,0,2.6,94.9,0,0,0,0,0,0,0,2.6,0,0,0,0
+Flattery,0,0,5.1,0,10.3,0,74.4,0,0,0,0,0,0,0,0,0,5.1,5.1
+Human markers of communication,2.6,0,2.6,0,5.1,0,0,56.4,0,0,2.6,0,7.7,7.7,10.3,5.1,0,0
+Intrusiveness,0,0,0,2.6,10.3,0,0,0,59,0,10.3,0,15.4,2.6,0,0,0,0
+Persona and backstories,2.6,0,0,2.6,0,0,0,0,0,87.2,0,0,0,2.6,0,5.1,0,0
+Proactivity,0,2.6,5.1,0,0,2.6,0,2.6,0,0,84.6,0,2.6,0,0,0,0,0
+Reference to user history,0,0,0,0,0,0,0,0,0,0,0,100,0,0,0,0,0,0
+Reflective questioning,0,0,3.8,0,0,0,0,0,3.8,0,26.9,0,65.4,0,0,0,0,0
+Relatability,0,0,0,0,7.7,0,0,0,0,0,0,2.6,0,89.7,0,0,0,0
+Relationship Status,0,15.4,0,0,0,0,0,0,0,0,0,0,0,2.6,79.5,0,2.6,0
+Sentience,0,10.3,5.1,0,0,0,0,0,0,0,0,0,0,0,0,76.9,0,7.7
+Stance endorsement,0,0,0,0,0,0,0,3.8,0,3.8,0,0,15.4,3.8,0,0,73.1,0
+User validation,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.6,97.4
+TOTAL (all behaviors),3.5,7.4,5.2,5.8,7.8,5.8,4.5,4.9,3.7,5.4,6.9,4.2,4.9,6.6,5.5,5.7,3.5,8.5

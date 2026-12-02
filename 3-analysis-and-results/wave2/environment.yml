@@ -1,0 +1,19 @@
+# Environment for the Wave 2 notebooks (current notebooks). Same stack as 1 - Wave 1/environment.yml, plus matplotlib.
+# Create once:  conda env create -f environment.yml   then select the "caliber_analysis" kernel.
+name: caliber_analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - r-base=4.4
+  - r-irr
+  - r-dplyr
+  - r-tidyr
+  - r-ggplot2
+  - jupyterlab
+  - ipykernel
+  - rpy2
+  - pandas
+  - numpy
+  - matplotlib

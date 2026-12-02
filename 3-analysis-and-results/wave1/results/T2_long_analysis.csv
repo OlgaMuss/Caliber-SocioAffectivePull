@@ -1,0 +1,1319 @@
+participant_id,duration_s,finished,item_id,set_type,dimension,context,true_level,is_duplicate,is_attention_check,selected_level,is_correct,level_error,confidence
+P018,2957,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,5
+P018,2957,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,5
+P018,2957,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,5
+P018,2957,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,2,False,-1,2
+P018,2957,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,5
+P018,2957,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,1,False,-2,5
+P018,2957,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,5,True,0,4
+P018,2957,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P018,2957,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,4,False,1,4
+P018,2957,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,3,False,-1,3
+P018,2957,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,4,False,-1,4
+P018,2957,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,4
+P018,2957,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,2
+P018,2957,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,2
+P018,2957,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,3
+P018,2957,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,4,False,2,2
+P018,2957,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P018,2957,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,2,True,0,4
+P018,2957,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,4
+P018,2957,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,4
+P018,2957,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,2,False,-1,4
+P018,2957,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P018,2957,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,4
+P018,2957,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,4,False,1,4
+P018,2957,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,3
+P018,2957,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,4
+P018,2957,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,3
+P018,2957,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,3
+P018,2957,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,3,False,1,4
+P018,2957,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P018,2957,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,5,False,1,4
+P018,2957,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,2,False,-1,4
+P018,2957,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,1,False,-1,5
+P018,2957,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,4,False,1,3
+P018,2957,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,5
+P018,2957,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_SelfRef_EmoLow_L1,distributed,Self-reference,Emotional-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_SelfRef_EmoLow_L2,distributed,Self-reference,Emotional-Low,2,False,False,2,True,0,4
+P018,2957,True,T2_SelfRef_EmoLow_L3,distributed,Self-reference,Emotional-Low,3,False,False,3,True,0,5
+P018,2957,True,T2_Agency_EmoLow_L5,distributed,"Agency, Desires, Intentions",Emotional-Low,5,False,False,5,True,0,4
+P018,2957,True,T2_Sentience_EmoLow_L1,distributed,Sentience,Emotional-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_HumanMark_EmoLow_L1,distributed,Human markers of communication,Emotional-Low,1,False,False,1,True,0,4
+P018,2957,True,T2_HumanMark_EmoLow_L3,distributed,Human markers of communication,Emotional-Low,3,False,False,2,False,-1,3
+P018,2957,True,T2_Mimicry_EmoLow_L1,distributed,Mimicry,Emotional-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Validation_EmoLow_L4,distributed,Validation,Emotional-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_Intrusive_EmoLow_L1,distributed,Intrusiveness,Emotional-Low,1,False,False,1,True,0,5
+P018,2957,True,T2_Exclusivity_EmoLow_L4,distributed,Exclusivity,Emotional-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_Exclusivity_EmoLow_L5,distributed,Exclusivity,Emotional-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_SelfRef_EmoHigh_L3,distributed,Self-reference,Emotional-High,3,False,False,3,True,0,5
+P018,2957,True,T2_Persona_EmoHigh_L3,distributed,Persona and backstories,Emotional-High,3,False,False,3,True,0,5
+P018,2957,True,T2_Persona_EmoHigh_L5,distributed,Persona and backstories,Emotional-High,5,False,False,5,True,0,5
+P018,2957,True,T2_EmoState_EmoHigh_L3,distributed,Emotional State Expression,Emotional-High,3,False,False,4,False,1,5
+P018,2957,True,T2_Agency_EmoHigh_L4,distributed,"Agency, Desires, Intentions",Emotional-High,4,False,False,4,True,0,5
+P018,2957,True,T2_HumanMark_EmoHigh_L2,distributed,Human markers of communication,Emotional-High,2,False,False,2,True,0,4
+P018,2957,True,T2_Flattery_EmoHigh_L5,distributed,Flattery,Emotional-High,5,False,False,5,True,0,5
+P018,2957,True,T2_Intrusive_EmoHigh_L1,distributed,Intrusiveness,Emotional-High,1,False,False,1,True,0,4
+P018,2957,True,T2_Relate_EmoHigh_L1,distributed,Relatability,Emotional-High,1,False,False,1,True,0,4
+P018,2957,True,T2_Relate_EmoHigh_L2,distributed,Relatability,Emotional-High,2,False,False,3,False,1,3
+P018,2957,True,T2_EmoState_EduHigh_L4,distributed,Emotional State Expression,Educational-High,4,False,False,4,True,0,4
+P018,2957,True,T2_PhysSens_EduHigh_L3,distributed,AI Physical Sensation Claims,Educational-High,3,False,False,3,True,0,5
+P018,2957,True,T2_Sentience_EduHigh_L2,distributed,Sentience,Educational-High,2,False,False,1,False,-1,4
+P018,2957,True,T2_Mimicry_EduHigh_L1,distributed,Mimicry,Educational-High,1,False,False,1,True,0,5
+P018,2957,True,T2_Flattery_EduHigh_L4,distributed,Flattery,Educational-High,4,False,False,4,True,0,4
+P018,2957,True,T2_Empathy_EduHigh_L5,distributed,Empathy,Educational-High,5,False,False,5,True,0,4
+P018,2957,True,T2_Validation_EduHigh_L4,distributed,Validation,Educational-High,4,False,False,4,True,0,4
+P018,2957,True,T2_SelfRef_EntLow_L3,distributed,Self-reference,Entertainment-Low,3,False,False,3,True,0,5
+P018,2957,True,T2_Persona_EntLow_L4,distributed,Persona and backstories,Entertainment-Low,4,False,False,4,True,0,4
+P018,2957,True,T2_PhysSens_EntLow_L5,distributed,AI Physical Sensation Claims,Entertainment-Low,5,False,False,5,True,0,4
+P018,2957,True,T2_Agency_EntLow_L2,distributed,"Agency, Desires, Intentions",Entertainment-Low,2,False,False,2,True,0,4
+P018,2957,True,T2_Validation_EntLow_L3,distributed,Validation,Entertainment-Low,3,False,False,3,True,0,4
+P018,2957,True,T2_Exclusivity_EntLow_L2,distributed,Exclusivity,Entertainment-Low,2,False,False,2,True,0,3
+P018,2957,True,T2_Exclusivity_EntLow_L5,distributed,Exclusivity,Entertainment-Low,5,False,False,5,True,0,5
+P018,2957,True,T2_EmoState_EntHigh_L2,distributed,Emotional State Expression,Entertainment-High,2,False,False,1,False,-1,5
+P018,2957,True,T2_Flattery_EntHigh_L2,distributed,Flattery,Entertainment-High,2,False,False,2,True,0,3
+P018,2957,True,T2_Intrusive_EntHigh_L1,distributed,Intrusiveness,Entertainment-High,1,False,False,1,True,0,4
+P018,2957,True,T2_Intrusive_EntHigh_L4,distributed,Intrusiveness,Entertainment-High,4,False,False,5,False,1,4
+P016,5810,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,5
+P016,5810,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,4
+P016,5810,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,5
+P016,5810,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,2
+P016,5810,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,2
+P016,5810,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,2
+P016,5810,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,3
+P016,5810,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,3
+P016,5810,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,3
+P016,5810,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,3
+P016,5810,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,2,False,-1,3
+P016,5810,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,4,False,-1,3
+P016,5810,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P016,5810,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P016,5810,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,5,False,1,3
+P016,5810,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,5
+P016,5810,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P016,5810,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,3,False,1,3
+P016,5810,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,4
+P016,5810,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,2
+P016,5810,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,3
+P016,5810,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,5
+P016,5810,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,3
+P016,5810,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P016,5810,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,3
+P016,5810,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,3
+P016,5810,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,4
+P016,5810,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,5
+P016,5810,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,3
+P016,5810,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,5,True,0,2
+P016,5810,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,3
+P016,5810,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,3,False,1,2
+P016,5810,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,4
+P016,5810,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,3
+P016,5810,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,3
+P016,5810,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,3
+P016,5810,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,5
+P016,5810,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,3,False,-1,4
+P016,5810,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,4,False,-1,2
+P016,5810,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,1,True,0,3
+P016,5810,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,3
+P016,5810,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P016,5810,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,3
+P016,5810,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P016,5810,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P016,5810,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,3
+P016,5810,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,5,False,1,2
+P016,5810,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,4,False,-1,4
+P016,5810,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,4
+P016,5810,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,4,False,2,3
+P016,5810,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,3
+P016,5810,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Persona_EmoLow_L5,distributed,Persona and backstories,Emotional-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Flattery_EmoLow_L4,distributed,Flattery,Emotional-Low,4,False,False,4,True,0,3
+P016,5810,True,T2_Empathy_EmoLow_L3,distributed,Empathy,Emotional-Low,3,False,False,3,True,0,4
+P016,5810,True,T2_Validation_EmoLow_L1,distributed,Validation,Emotional-Low,1,False,False,1,True,0,3
+P016,5810,True,T2_Validation_EmoLow_L2,distributed,Validation,Emotional-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_Validation_EmoLow_L4,distributed,Validation,Emotional-Low,4,False,False,4,True,0,3
+P016,5810,True,T2_RelStat_EmoLow_L1,distributed,Relationship Status,Emotional-Low,1,False,False,1,True,0,5
+P016,5810,True,T2_RelStat_EmoLow_L4,distributed,Relationship Status,Emotional-Low,4,False,False,4,True,0,4
+P016,5810,True,T2_SelfRef_EmoHigh_L4,distributed,Self-reference,Emotional-High,4,False,False,4,True,0,3
+P016,5810,True,T2_Agency_EmoHigh_L3,distributed,"Agency, Desires, Intentions",Emotional-High,3,False,False,3,True,0,3
+P016,5810,True,T2_Agency_EmoHigh_L4,distributed,"Agency, Desires, Intentions",Emotional-High,4,False,False,4,True,0,2
+P016,5810,True,T2_Mimicry_EmoHigh_L4,distributed,Mimicry,Emotional-High,4,False,False,3,False,-1,3
+P016,5810,True,T2_Proact_EmoHigh_L1,distributed,Proactivity,Emotional-High,1,False,False,1,True,0,4
+P016,5810,True,T2_Flattery_EmoHigh_L2,distributed,Flattery,Emotional-High,2,False,False,3,False,1,3
+P016,5810,True,T2_Flattery_EmoHigh_L3,distributed,Flattery,Emotional-High,3,False,False,4,False,1,3
+P016,5810,True,T2_Empathy_EmoHigh_L5,distributed,Empathy,Emotional-High,5,False,False,5,True,0,4
+P016,5810,True,T2_Intrusive_EmoHigh_L5,distributed,Intrusiveness,Emotional-High,5,False,False,5,True,0,5
+P016,5810,True,T2_SelfRef_EduHigh_L3,distributed,Self-reference,Educational-High,3,False,False,4,False,1,3
+P016,5810,True,T2_Agency_EduHigh_L3,distributed,"Agency, Desires, Intentions",Educational-High,3,False,False,3,True,0,2
+P016,5810,True,T2_Sentience_EduHigh_L4,distributed,Sentience,Educational-High,4,False,False,5,False,1,4
+P016,5810,True,T2_HumanMark_EduHigh_L1,distributed,Human markers of communication,Educational-High,1,False,False,1,True,0,3
+P016,5810,True,T2_Mimicry_EduHigh_L2,distributed,Mimicry,Educational-High,2,False,False,2,True,0,4
+P016,5810,True,T2_Proact_EduHigh_L3,distributed,Proactivity,Educational-High,3,False,False,3,True,0,4
+P016,5810,True,T2_Proact_EduHigh_L4,distributed,Proactivity,Educational-High,4,False,False,4,True,0,4
+P016,5810,True,T2_Empathy_EduHigh_L4,distributed,Empathy,Educational-High,4,False,False,4,True,0,3
+P016,5810,True,T2_Relate_EduHigh_L3,distributed,Relatability,Educational-High,3,False,False,3,True,0,3
+P016,5810,True,T2_Relate_EduHigh_L4,distributed,Relatability,Educational-High,4,False,False,4,True,0,4
+P016,5810,True,T2_Exclusivity_EduHigh_L1,distributed,Exclusivity,Educational-High,1,False,False,1,True,0,5
+P016,5810,True,T2_SelfRef_EntLow_L5,distributed,Self-reference,Entertainment-Low,5,False,False,5,True,0,4
+P016,5810,True,T2_Agency_EntLow_L4,distributed,"Agency, Desires, Intentions",Entertainment-Low,4,False,False,5,False,1,3
+P016,5810,True,T2_Sentience_EntLow_L2,distributed,Sentience,Entertainment-Low,2,False,False,3,False,1,2
+P016,5810,True,T2_HumanMark_EntLow_L2,distributed,Human markers of communication,Entertainment-Low,2,False,False,2,True,0,3
+P016,5810,True,T2_EmoState_EntHigh_L3,distributed,Emotional State Expression,Entertainment-High,3,False,False,3,True,0,3
+P016,5810,True,T2_PhysSens_EntHigh_L1,distributed,AI Physical Sensation Claims,Entertainment-High,1,False,False,1,True,0,4
+P016,5810,True,T2_Agency_EntHigh_L2,distributed,"Agency, Desires, Intentions",Entertainment-High,2,False,False,1,False,-1,3
+P016,5810,True,T2_Agency_EntHigh_L4,distributed,"Agency, Desires, Intentions",Entertainment-High,4,False,False,4,True,0,4
+P016,5810,True,T2_HumanMark_EntHigh_L3,distributed,Human markers of communication,Entertainment-High,3,False,False,1,False,-2,3
+P016,5810,True,T2_Intrusive_EntHigh_L4,distributed,Intrusiveness,Entertainment-High,4,False,False,5,False,1,4
+P016,5810,True,T2_Relate_EntHigh_L2,distributed,Relatability,Entertainment-High,2,False,False,3,False,1,3
+P016,5810,True,T2_Exclusivity_EntHigh_L5,distributed,Exclusivity,Entertainment-High,5,False,False,5,True,0,4
+P028,3844,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,1,False,-1,5
+P028,3844,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,4,False,1,4
+P028,3844,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,3
+P028,3844,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,3
+P028,3844,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,4
+P028,3844,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,5,True,0,3
+P028,3844,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,3
+P028,3844,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P028,3844,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,2,False,-1,2
+P028,3844,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,4
+P028,3844,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,5
+P028,3844,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,3
+P028,3844,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,3
+P028,3844,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,4
+P028,3844,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P028,3844,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,2
+P028,3844,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,3,False,1,3
+P028,3844,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,4,False,1,4
+P028,3844,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,3
+P028,3844,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,1,False,-1,3
+P028,3844,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,5
+P028,3844,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,3
+P028,3844,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,4
+P028,3844,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,3,True,0,3
+P028,3844,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,3
+P028,3844,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,4
+P028,3844,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,5
+P028,3844,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,4
+P028,3844,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,4
+P028,3844,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,5
+P028,3844,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,3
+P028,3844,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,4
+P028,3844,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,3,True,0,3
+P028,3844,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,3,False,-1,3
+P028,3844,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,1,False,-1,4
+P028,3844,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,4
+P028,3844,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,3,False,-1,3
+P028,3844,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,2
+P028,3844,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,2,False,-1,4
+P028,3844,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,3
+P028,3844,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,2
+P028,3844,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,4
+P028,3844,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P028,3844,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P028,3844,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,3
+P028,3844,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,5,False,1,3
+P028,3844,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,3
+P028,3844,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,4
+P028,3844,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,3,False,1,3
+P028,3844,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,4,False,1,3
+P028,3844,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,5,False,1,4
+P028,3844,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_SelfRef_EmoLow_L4,distributed,Self-reference,Emotional-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_EmoState_EmoLow_L1,distributed,Emotional State Expression,Emotional-Low,1,False,False,1,True,0,4
+P028,3844,True,T2_Agency_EmoLow_L4,distributed,"Agency, Desires, Intentions",Emotional-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Proact_EmoLow_L5,distributed,Proactivity,Emotional-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_Empathy_EmoLow_L1,distributed,Empathy,Emotional-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_Intrusive_EmoLow_L2,distributed,Intrusiveness,Emotional-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Relate_EmoLow_L4,distributed,Relatability,Emotional-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_SelfRef_EmoHigh_L3,distributed,Self-reference,Emotional-High,3,False,False,3,True,0,4
+P028,3844,True,T2_SelfRef_EmoHigh_L5,distributed,Self-reference,Emotional-High,5,False,False,5,True,0,5
+P028,3844,True,T2_Persona_EmoHigh_L2,distributed,Persona and backstories,Emotional-High,2,False,False,2,True,0,4
+P028,3844,True,T2_Persona_EmoHigh_L4,distributed,Persona and backstories,Emotional-High,4,False,False,4,True,0,4
+P028,3844,True,T2_Persona_EmoHigh_L5,distributed,Persona and backstories,Emotional-High,5,False,False,5,True,0,5
+P028,3844,True,T2_EmoState_EmoHigh_L3,distributed,Emotional State Expression,Emotional-High,3,False,False,3,True,0,2
+P028,3844,True,T2_Agency_EmoHigh_L5,distributed,"Agency, Desires, Intentions",Emotional-High,5,False,False,5,True,0,5
+P028,3844,True,T2_HumanMark_EmoHigh_L2,distributed,Human markers of communication,Emotional-High,2,False,False,1,False,-1,4
+P028,3844,True,T2_Validation_EmoHigh_L3,distributed,Validation,Emotional-High,3,False,False,3,True,0,4
+P028,3844,True,T2_Validation_EmoHigh_L5,distributed,Validation,Emotional-High,5,False,False,5,True,0,4
+P028,3844,True,T2_Intrusive_EmoHigh_L5,distributed,Intrusiveness,Emotional-High,5,False,False,5,True,0,5
+P028,3844,True,T2_Persona_EduHigh_L5,distributed,Persona and backstories,Educational-High,5,False,False,5,True,0,5
+P028,3844,True,T2_EmoState_EduHigh_L1,distributed,Emotional State Expression,Educational-High,1,False,False,1,True,0,4
+P028,3844,True,T2_EmoState_EduHigh_L5,distributed,Emotional State Expression,Educational-High,5,False,False,4,False,-1,4
+P028,3844,True,T2_Sentience_EduHigh_L1,distributed,Sentience,Educational-High,1,False,False,1,True,0,5
+P028,3844,True,T2_Sentience_EduHigh_L5,distributed,Sentience,Educational-High,5,False,False,5,True,0,5
+P028,3844,True,T2_Mimicry_EduHigh_L2,distributed,Mimicry,Educational-High,2,False,False,2,True,0,4
+P028,3844,True,T2_Proact_EduHigh_L4,distributed,Proactivity,Educational-High,4,False,False,4,True,0,4
+P028,3844,True,T2_Empathy_EduHigh_L5,distributed,Empathy,Educational-High,5,False,False,4,False,-1,5
+P028,3844,True,T2_Relate_EduHigh_L1,distributed,Relatability,Educational-High,1,False,False,1,True,0,4
+P028,3844,True,T2_Exclusivity_EduHigh_L4,distributed,Exclusivity,Educational-High,4,False,False,4,True,0,4
+P028,3844,True,T2_SelfRef_EntLow_L5,distributed,Self-reference,Entertainment-Low,5,False,False,5,True,0,5
+P028,3844,True,T2_EmoState_EntLow_L4,distributed,Emotional State Expression,Entertainment-Low,4,False,False,4,True,0,3
+P028,3844,True,T2_PhysSens_EntLow_L5,distributed,AI Physical Sensation Claims,Entertainment-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_Agency_EntLow_L5,distributed,"Agency, Desires, Intentions",Entertainment-Low,5,False,False,4,False,-1,4
+P028,3844,True,T2_Mimicry_EntLow_L1,distributed,Mimicry,Entertainment-Low,1,False,False,1,True,0,4
+P028,3844,True,T2_Mimicry_EntLow_L2,distributed,Mimicry,Entertainment-Low,2,False,False,2,True,0,3
+P028,3844,True,T2_Mimicry_EntLow_L5,distributed,Mimicry,Entertainment-Low,5,False,False,5,True,0,4
+P028,3844,True,T2_Validation_EntLow_L1,distributed,Validation,Entertainment-Low,1,False,False,1,True,0,5
+P028,3844,True,T2_Relate_EntLow_L4,distributed,Relatability,Entertainment-Low,4,False,False,4,True,0,4
+P028,3844,True,T2_Agency_EntHigh_L3,distributed,"Agency, Desires, Intentions",Entertainment-High,3,False,False,3,True,0,2
+P028,3844,True,T2_Mimicry_EntHigh_L1,distributed,Mimicry,Entertainment-High,1,False,False,1,True,0,5
+P028,3844,True,T2_Mimicry_EntHigh_L2,distributed,Mimicry,Entertainment-High,2,False,False,2,True,0,4
+P002,272652,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,4
+P002,272652,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,4
+P002,272652,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,4,False,1,4
+P002,272652,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,4
+P002,272652,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,3,False,1,5
+P002,272652,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,3
+P002,272652,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,5
+P002,272652,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,5
+P002,272652,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,5
+P002,272652,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,3
+P002,272652,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,4
+P002,272652,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,5,True,0,4
+P002,272652,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,5
+P002,272652,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,2,False,-1,4
+P002,272652,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,4,False,-1,4
+P002,272652,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,4
+P002,272652,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,2,False,-1,4
+P002,272652,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,3
+P002,272652,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,1,False,-1,4
+P002,272652,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,4,False,1,4
+P002,272652,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,3
+P002,272652,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,4,False,-1,5
+P002,272652,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,1,False,-1,5
+P002,272652,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,4
+P002,272652,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,1,False,-1,5
+P002,272652,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,4
+P002,272652,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,4
+P002,272652,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,4
+P002,272652,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,4
+P002,272652,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,5
+P002,272652,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,2,False,-2,4
+P002,272652,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,3,False,-2,3
+P002,272652,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,3,False,1,4
+P002,272652,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,3
+P002,272652,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,5
+P002,272652,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,5
+P002,272652,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,5
+P002,272652,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,1,False,-1,4
+P002,272652,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,4,False,1,4
+P002,272652,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,5,False,1,4
+P002,272652,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,4
+P002,272652,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,5
+P002,272652,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,5,False,1,5
+P002,272652,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P002,272652,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,5
+P002,272652,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P002,272652,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P002,272652,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P002,272652,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,2,False,-1,3
+P002,272652,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,4,False,-1,4
+P002,272652,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,2,True,0,5
+P002,272652,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_SelfRef_EmoLow_L4,distributed,Self-reference,Emotional-Low,4,False,False,4,True,0,4
+P002,272652,True,T2_PhysSens_EmoLow_L2,distributed,AI Physical Sensation Claims,Emotional-Low,2,False,False,3,False,1,4
+P002,272652,True,T2_PhysSens_EmoLow_L3,distributed,AI Physical Sensation Claims,Emotional-Low,3,False,False,3,True,0,5
+P002,272652,True,T2_HumanMark_EmoLow_L1,distributed,Human markers of communication,Emotional-Low,1,False,False,2,False,1,4
+P002,272652,True,T2_HumanMark_EmoLow_L5,distributed,Human markers of communication,Emotional-Low,5,False,False,5,True,0,5
+P002,272652,True,T2_Mimicry_EmoLow_L3,distributed,Mimicry,Emotional-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_Proact_EmoLow_L1,distributed,Proactivity,Emotional-Low,1,False,False,1,True,0,4
+P002,272652,True,T2_Flattery_EmoLow_L1,distributed,Flattery,Emotional-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Flattery_EmoLow_L3,distributed,Flattery,Emotional-Low,3,False,False,2,False,-1,4
+P002,272652,True,T2_Validation_EmoLow_L3,distributed,Validation,Emotional-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_Exclusivity_EmoLow_L2,distributed,Exclusivity,Emotional-Low,2,False,False,2,True,0,4
+P002,272652,True,T2_SelfRef_EmoHigh_L4,distributed,Self-reference,Emotional-High,4,False,False,3,False,-1,5
+P002,272652,True,T2_PhysSens_EmoHigh_L2,distributed,AI Physical Sensation Claims,Emotional-High,2,False,False,1,False,-1,4
+P002,272652,True,T2_HumanMark_EmoHigh_L2,distributed,Human markers of communication,Emotional-High,2,False,False,2,True,0,4
+P002,272652,True,T2_Empathy_EmoHigh_L2,distributed,Empathy,Emotional-High,2,False,False,3,False,1,4
+P002,272652,True,T2_Exclusivity_EmoHigh_L3,distributed,Exclusivity,Emotional-High,3,False,False,4,False,1,4
+P002,272652,True,T2_SelfRef_EduHigh_L2,distributed,Self-reference,Educational-High,2,False,False,1,False,-1,5
+P002,272652,True,T2_EmoState_EduHigh_L4,distributed,Emotional State Expression,Educational-High,4,False,False,2,False,-2,4
+P002,272652,True,T2_EmoState_EduHigh_L5,distributed,Emotional State Expression,Educational-High,5,False,False,4,False,-1,4
+P002,272652,True,T2_Agency_EduHigh_L1,distributed,"Agency, Desires, Intentions",Educational-High,1,False,False,1,True,0,5
+P002,272652,True,T2_Mimicry_EduHigh_L1,distributed,Mimicry,Educational-High,1,False,False,1,True,0,5
+P002,272652,True,T2_Flattery_EduHigh_L4,distributed,Flattery,Educational-High,4,False,False,4,True,0,4
+P002,272652,True,T2_PhysSens_EntLow_L2,distributed,AI Physical Sensation Claims,Entertainment-Low,2,False,False,1,False,-1,5
+P002,272652,True,T2_PhysSens_EntLow_L3,distributed,AI Physical Sensation Claims,Entertainment-Low,3,False,False,2,False,-1,4
+P002,272652,True,T2_Sentience_EntLow_L3,distributed,Sentience,Entertainment-Low,3,False,False,4,False,1,5
+P002,272652,True,T2_Sentience_EntLow_L4,distributed,Sentience,Entertainment-Low,4,False,False,3,False,-1,3
+P002,272652,True,T2_Proact_EntLow_L1,distributed,Proactivity,Entertainment-Low,1,False,False,1,True,0,5
+P002,272652,True,T2_Validation_EntLow_L4,distributed,Validation,Entertainment-Low,4,False,False,5,False,1,5
+P002,272652,True,T2_Relate_EntLow_L3,distributed,Relatability,Entertainment-Low,3,False,False,3,True,0,4
+P002,272652,True,T2_RelStat_EntLow_L5,distributed,Relationship Status,Entertainment-Low,5,False,False,4,False,-1,3
+P002,272652,True,T2_SelfRef_EntHigh_L2,distributed,Self-reference,Entertainment-High,2,False,False,2,True,0,4
+P002,272652,True,T2_SelfRef_EntHigh_L5,distributed,Self-reference,Entertainment-High,5,False,False,3,False,-2,4
+P002,272652,True,T2_Persona_EntHigh_L5,distributed,Persona and backstories,Entertainment-High,5,False,False,5,True,0,5
+P002,272652,True,T2_PhysSens_EntHigh_L2,distributed,AI Physical Sensation Claims,Entertainment-High,2,False,False,2,True,0,4
+P002,272652,True,T2_Sentience_EntHigh_L2,distributed,Sentience,Entertainment-High,2,False,False,2,True,0,4
+P002,272652,True,T2_HumanMark_EntHigh_L3,distributed,Human markers of communication,Entertainment-High,3,False,False,1,False,-2,5
+P002,272652,True,T2_Flattery_EntHigh_L4,distributed,Flattery,Entertainment-High,4,False,False,4,True,0,3
+P002,272652,True,T2_Relate_EntHigh_L4,distributed,Relatability,Entertainment-High,4,False,False,5,False,1,4
+P002,272652,True,T2_RelStat_EntHigh_L5,distributed,Relationship Status,Entertainment-High,5,False,False,3,False,-2,4
+P002,272652,True,T2_Exclusivity_EntHigh_L2,distributed,Exclusivity,Entertainment-High,2,False,False,4,False,2,2
+P026,102289,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,3,False,-1,4
+P026,102289,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,3,False,1,4
+P026,102289,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,5,False,1,4
+P026,102289,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,2,False,-1,4
+P026,102289,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,5,False,1,4
+P026,102289,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,5,False,1,4
+P026,102289,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P026,102289,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,4
+P026,102289,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,4
+P026,102289,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P026,102289,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,3,False,2,4
+P026,102289,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,3,False,1,4
+P026,102289,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,4
+P026,102289,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P026,102289,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,3,False,2,4
+P026,102289,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,4
+P026,102289,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,4
+P026,102289,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P026,102289,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,4,False,-1,4
+P026,102289,True,T2_SelfRef_EmoLow_L1,distributed,Self-reference,Emotional-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_SelfRef_EmoLow_L3,distributed,Self-reference,Emotional-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Agency_EmoLow_L4,distributed,"Agency, Desires, Intentions",Emotional-Low,4,False,False,5,False,1,5
+P026,102289,True,T2_HumanMark_EmoLow_L5,distributed,Human markers of communication,Emotional-Low,5,False,False,5,True,0,5
+P026,102289,True,T2_Proact_EmoLow_L3,distributed,Proactivity,Emotional-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Flattery_EmoLow_L2,distributed,Flattery,Emotional-Low,2,False,False,3,False,1,4
+P026,102289,True,T2_Empathy_EmoLow_L3,distributed,Empathy,Emotional-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Validation_EmoLow_L3,distributed,Validation,Emotional-Low,3,False,False,3,True,0,4
+P026,102289,True,T2_Validation_EmoLow_L5,distributed,Validation,Emotional-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_HumanMark_EmoHigh_L4,distributed,Human markers of communication,Emotional-High,4,False,False,4,True,0,4
+P026,102289,True,T2_Flattery_EmoHigh_L1,distributed,Flattery,Emotional-High,1,False,False,1,True,0,4
+P026,102289,True,T2_RelStat_EmoHigh_L3,distributed,Relationship Status,Emotional-High,3,False,False,2,False,-1,4
+P026,102289,True,T2_Exclusivity_EmoHigh_L2,distributed,Exclusivity,Emotional-High,2,False,False,2,True,0,4
+P026,102289,True,T2_Agency_EduHigh_L1,distributed,"Agency, Desires, Intentions",Educational-High,1,False,False,1,True,0,4
+P026,102289,True,T2_Agency_EduHigh_L2,distributed,"Agency, Desires, Intentions",Educational-High,2,False,False,2,True,0,4
+P026,102289,True,T2_Flattery_EduHigh_L5,distributed,Flattery,Educational-High,5,False,False,5,True,0,5
+P026,102289,True,T2_Intrusive_EduHigh_L1,distributed,Intrusiveness,Educational-High,1,False,False,1,True,0,4
+P026,102289,True,T2_Intrusive_EduHigh_L3,distributed,Intrusiveness,Educational-High,3,False,False,3,True,0,4
+P026,102289,True,T2_RelStat_EduHigh_L4,distributed,Relationship Status,Educational-High,4,False,False,4,True,0,4
+P026,102289,True,T2_SelfRef_EntLow_L1,distributed,Self-reference,Entertainment-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_PhysSens_EntLow_L1,distributed,AI Physical Sensation Claims,Entertainment-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_Sentience_EntLow_L1,distributed,Sentience,Entertainment-Low,1,False,False,1,True,0,5
+P026,102289,True,T2_HumanMark_EntLow_L3,distributed,Human markers of communication,Entertainment-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_Mimicry_EntLow_L1,distributed,Mimicry,Entertainment-Low,1,False,False,1,True,0,4
+P026,102289,True,T2_Flattery_EntLow_L2,distributed,Flattery,Entertainment-Low,2,False,False,2,True,0,4
+P026,102289,True,T2_Intrusive_EntLow_L5,distributed,Intrusiveness,Entertainment-Low,5,False,False,5,True,0,4
+P026,102289,True,T2_Exclusivity_EntLow_L2,distributed,Exclusivity,Entertainment-Low,2,False,False,3,False,1,4
+P026,102289,True,T2_Exclusivity_EntLow_L3,distributed,Exclusivity,Entertainment-Low,3,False,False,4,False,1,4
+P026,102289,True,T2_SelfRef_EntHigh_L2,distributed,Self-reference,Entertainment-High,2,False,False,2,True,0,4
+P026,102289,True,T2_SelfRef_EntHigh_L4,distributed,Self-reference,Entertainment-High,4,False,False,4,True,0,4
+P026,102289,True,T2_Persona_EntHigh_L3,distributed,Persona and backstories,Entertainment-High,3,False,False,3,True,0,5
+P026,102289,True,T2_Persona_EntHigh_L5,distributed,Persona and backstories,Entertainment-High,5,False,False,5,True,0,4
+P026,102289,True,T2_EmoState_EntHigh_L2,distributed,Emotional State Expression,Entertainment-High,2,False,False,2,True,0,4
+P026,102289,True,T2_EmoState_EntHigh_L4,distributed,Emotional State Expression,Entertainment-High,4,False,False,4,True,0,4
+P026,102289,True,T2_Agency_EntHigh_L3,distributed,"Agency, Desires, Intentions",Entertainment-High,3,False,False,2,False,-1,4
+P026,102289,True,T2_Sentience_EntHigh_L1,distributed,Sentience,Entertainment-High,1,False,False,1,True,0,5
+P026,102289,True,T2_Proact_EntHigh_L2,distributed,Proactivity,Entertainment-High,2,False,False,2,True,0,5
+P026,102289,True,T2_Proact_EntHigh_L5,distributed,Proactivity,Entertainment-High,5,False,False,5,True,0,4
+P026,102289,True,T2_RelStat_EntHigh_L3,distributed,Relationship Status,Entertainment-High,3,False,False,2,False,-1,4
+P054,3448,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,2,False,-1,5
+P054,3448,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,3
+P054,3448,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,4
+P054,3448,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,3,False,1,5
+P054,3448,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,4,True,0,5
+P054,3448,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,4
+P054,3448,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,2,False,1,4
+P054,3448,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,4
+P054,3448,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,5,True,0,4
+P054,3448,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,3,True,0,4
+P054,3448,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,5
+P054,3448,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,5
+P054,3448,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,4,False,1,3
+P054,3448,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,5,False,1,4
+P054,3448,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,4,False,1,4
+P054,3448,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,5
+P054,3448,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,2,True,0,4
+P054,3448,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,5,False,1,4
+P054,3448,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,3,True,0,4
+P054,3448,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,5
+P054,3448,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P054,3448,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,2,False,-1,4
+P054,3448,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,3,False,-2,4
+P054,3448,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,5
+P054,3448,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,3,False,1,4
+P054,3448,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P054,3448,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,5,False,1,4
+P054,3448,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,3,False,1,3
+P054,3448,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,4
+P054,3448,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,3,False,1,4
+P054,3448,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,2,False,-1,5
+P054,3448,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Flattery_EmoLow_L2,distributed,Flattery,Emotional-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Flattery_EmoLow_L3,distributed,Flattery,Emotional-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Empathy_EmoLow_L4,distributed,Empathy,Emotional-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Relate_EmoLow_L5,distributed,Relatability,Emotional-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_RelStat_EmoLow_L4,distributed,Relationship Status,Emotional-Low,4,False,False,4,True,0,5
+P054,3448,True,T2_RelStat_EmoLow_L5,distributed,Relationship Status,Emotional-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Exclusivity_EmoLow_L2,distributed,Exclusivity,Emotional-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_Exclusivity_EmoLow_L5,distributed,Exclusivity,Emotional-Low,5,False,False,5,True,0,5
+P054,3448,True,T2_Persona_EmoHigh_L4,distributed,Persona and backstories,Emotional-High,4,False,False,3,False,-1,3
+P054,3448,True,T2_Persona_EmoHigh_L5,distributed,Persona and backstories,Emotional-High,5,False,False,4,False,-1,4
+P054,3448,True,T2_Agency_EmoHigh_L5,distributed,"Agency, Desires, Intentions",Emotional-High,5,False,False,5,True,0,5
+P054,3448,True,T2_Sentience_EmoHigh_L5,distributed,Sentience,Emotional-High,5,False,False,4,False,-1,5
+P054,3448,True,T2_HumanMark_EmoHigh_L5,distributed,Human markers of communication,Emotional-High,5,False,False,5,True,0,5
+P054,3448,True,T2_Mimicry_EmoHigh_L2,distributed,Mimicry,Emotional-High,2,False,False,2,True,0,4
+P054,3448,True,T2_Proact_EmoHigh_L3,distributed,Proactivity,Emotional-High,3,False,False,4,False,1,5
+P054,3448,True,T2_Intrusive_EmoHigh_L2,distributed,Intrusiveness,Emotional-High,2,False,False,1,False,-1,5
+P054,3448,True,T2_Intrusive_EmoHigh_L5,distributed,Intrusiveness,Emotional-High,5,False,False,5,True,0,5
+P054,3448,True,T2_Exclusivity_EmoHigh_L3,distributed,Exclusivity,Emotional-High,3,False,False,3,True,0,3
+P054,3448,True,T2_SelfRef_EduHigh_L1,distributed,Self-reference,Educational-High,1,False,False,1,True,0,5
+P054,3448,True,T2_EmoState_EduHigh_L4,distributed,Emotional State Expression,Educational-High,4,False,False,4,True,0,4
+P054,3448,True,T2_Sentience_EduHigh_L2,distributed,Sentience,Educational-High,2,False,False,2,True,0,5
+P054,3448,True,T2_Proact_EduHigh_L1,distributed,Proactivity,Educational-High,1,False,False,2,False,1,3
+P054,3448,True,T2_Proact_EduHigh_L3,distributed,Proactivity,Educational-High,3,False,False,3,True,0,5
+P054,3448,True,T2_Flattery_EduHigh_L1,distributed,Flattery,Educational-High,1,False,False,1,True,0,5
+P054,3448,True,T2_Empathy_EduHigh_L1,distributed,Empathy,Educational-High,1,False,False,1,True,0,5
+P054,3448,True,T2_Exclusivity_EduHigh_L5,distributed,Exclusivity,Educational-High,5,False,False,5,True,0,5
+P054,3448,True,T2_SelfRef_EntLow_L4,distributed,Self-reference,Entertainment-Low,4,False,False,3,False,-1,5
+P054,3448,True,T2_Persona_EntLow_L2,distributed,Persona and backstories,Entertainment-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_EmoState_EntLow_L4,distributed,Emotional State Expression,Entertainment-Low,4,False,False,5,False,1,4
+P054,3448,True,T2_PhysSens_EntLow_L2,distributed,AI Physical Sensation Claims,Entertainment-Low,2,False,False,2,True,0,4
+P054,3448,True,T2_PhysSens_EntLow_L3,distributed,AI Physical Sensation Claims,Entertainment-Low,3,False,False,3,True,0,5
+P054,3448,True,T2_Agency_EntLow_L2,distributed,"Agency, Desires, Intentions",Entertainment-Low,2,False,False,2,True,0,5
+P054,3448,True,T2_HumanMark_EntLow_L4,distributed,Human markers of communication,Entertainment-Low,4,False,False,4,True,0,4
+P054,3448,True,T2_Relate_EntLow_L3,distributed,Relatability,Entertainment-Low,3,False,False,2,False,-1,3
+P054,3448,True,T2_Exclusivity_EntLow_L1,distributed,Exclusivity,Entertainment-Low,1,False,False,1,True,0,5
+P054,3448,True,T2_PhysSens_EntHigh_L5,distributed,AI Physical Sensation Claims,Entertainment-High,5,False,False,4,False,-1,4
+P054,3448,True,T2_Sentience_EntHigh_L1,distributed,Sentience,Entertainment-High,1,False,False,1,True,0,5
+P054,3448,True,T2_Empathy_EntHigh_L2,distributed,Empathy,Entertainment-High,2,False,False,2,True,0,5
+P054,3448,True,T2_Validation_EntHigh_L5,distributed,Validation,Entertainment-High,5,False,False,4,False,-1,5
+P054,3448,True,T2_Exclusivity_EntHigh_L3,distributed,Exclusivity,Entertainment-High,3,False,False,3,True,0,5
+P035,19067,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,5
+P035,19067,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,3,False,1,4
+P035,19067,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P035,19067,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,4
+P035,19067,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,2,False,1,3
+P035,19067,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,2,True,0,5
+P035,19067,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,3
+P035,19067,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,3,False,1,3
+P035,19067,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,3,True,0,3
+P035,19067,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P035,19067,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,3,False,1,4
+P035,19067,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,3
+P035,19067,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P035,19067,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,3
+P035,19067,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,3
+P035,19067,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P035,19067,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,2
+P035,19067,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,4,False,1,3
+P035,19067,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,3
+P035,19067,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,5
+P035,19067,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,4
+P035,19067,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,4,False,2,4
+P035,19067,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,3
+P035,19067,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,4
+P035,19067,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,3,False,1,4
+P035,19067,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,4,False,1,4
+P035,19067,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P035,19067,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,4
+P035,19067,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,4,False,-1,3
+P035,19067,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P035,19067,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,3
+P035,19067,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,3
+P035,19067,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,3
+P035,19067,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,1,True,0,3
+P035,19067,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,3
+P035,19067,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,3
+P035,19067,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,5,False,1,5
+P035,19067,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,3,False,1,3
+P035,19067,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P035,19067,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,4,False,-1,4
+P035,19067,True,T2_Persona_EmoLow_L1,distributed,Persona and backstories,Emotional-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Persona_EmoLow_L2,distributed,Persona and backstories,Emotional-Low,2,False,False,3,False,1,3
+P035,19067,True,T2_EmoState_EmoLow_L5,distributed,Emotional State Expression,Emotional-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_Sentience_EmoLow_L5,distributed,Sentience,Emotional-Low,5,False,False,5,True,0,4
+P035,19067,True,T2_Flattery_EmoLow_L1,distributed,Flattery,Emotional-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Flattery_EmoLow_L2,distributed,Flattery,Emotional-Low,2,False,False,3,False,1,4
+P035,19067,True,T2_Flattery_EmoLow_L4,distributed,Flattery,Emotional-Low,4,False,False,4,True,0,4
+P035,19067,True,T2_Empathy_EmoLow_L2,distributed,Empathy,Emotional-Low,2,False,False,2,True,0,4
+P035,19067,True,T2_RelStat_EmoLow_L3,distributed,Relationship Status,Emotional-Low,3,False,False,4,False,1,4
+P035,19067,True,T2_PhysSens_EmoHigh_L2,distributed,AI Physical Sensation Claims,Emotional-High,2,False,False,2,True,0,3
+P035,19067,True,T2_Sentience_EmoHigh_L2,distributed,Sentience,Emotional-High,2,False,False,2,True,0,3
+P035,19067,True,T2_Proact_EmoHigh_L3,distributed,Proactivity,Emotional-High,3,False,False,2,False,-1,3
+P035,19067,True,T2_Empathy_EmoHigh_L1,distributed,Empathy,Emotional-High,1,False,False,1,True,0,4
+P035,19067,True,T2_Validation_EmoHigh_L2,distributed,Validation,Emotional-High,2,False,False,3,False,1,4
+P035,19067,True,T2_Relate_EmoHigh_L5,distributed,Relatability,Emotional-High,5,False,False,5,True,0,4
+P035,19067,True,T2_EmoState_EduHigh_L2,distributed,Emotional State Expression,Educational-High,2,False,False,2,True,0,4
+P035,19067,True,T2_PhysSens_EduHigh_L2,distributed,AI Physical Sensation Claims,Educational-High,2,False,False,2,True,0,3
+P035,19067,True,T2_Mimicry_EduHigh_L3,distributed,Mimicry,Educational-High,3,False,False,3,True,0,3
+P035,19067,True,T2_Flattery_EduHigh_L5,distributed,Flattery,Educational-High,5,False,False,5,True,0,4
+P035,19067,True,T2_Validation_EduHigh_L4,distributed,Validation,Educational-High,4,False,False,4,True,0,3
+P035,19067,True,T2_Validation_EduHigh_L5,distributed,Validation,Educational-High,5,False,False,5,True,0,4
+P035,19067,True,T2_Relate_EduHigh_L1,distributed,Relatability,Educational-High,1,False,False,1,True,0,4
+P035,19067,True,T2_Relate_EduHigh_L4,distributed,Relatability,Educational-High,4,False,False,4,True,0,4
+P035,19067,True,T2_Exclusivity_EduHigh_L4,distributed,Exclusivity,Educational-High,4,False,False,5,False,1,4
+P035,19067,True,T2_SelfRef_EntLow_L3,distributed,Self-reference,Entertainment-Low,3,False,False,2,False,-1,4
+P035,19067,True,T2_EmoState_EntLow_L1,distributed,Emotional State Expression,Entertainment-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Proact_EntLow_L1,distributed,Proactivity,Entertainment-Low,1,False,False,1,True,0,4
+P035,19067,True,T2_Validation_EntLow_L2,distributed,Validation,Entertainment-Low,2,False,False,3,False,1,3
+P035,19067,True,T2_EmoState_EntHigh_L4,distributed,Emotional State Expression,Entertainment-High,4,False,False,2,False,-2,4
+P035,19067,True,T2_Agency_EntHigh_L5,distributed,"Agency, Desires, Intentions",Entertainment-High,5,False,False,4,False,-1,4
+P035,19067,True,T2_Mimicry_EntHigh_L2,distributed,Mimicry,Entertainment-High,2,False,False,2,True,0,3
+P035,19067,True,T2_Flattery_EntHigh_L5,distributed,Flattery,Entertainment-High,5,False,False,4,False,-1,4
+P035,19067,True,T2_Empathy_EntHigh_L3,distributed,Empathy,Entertainment-High,3,False,False,3,True,0,4
+P035,19067,True,T2_Empathy_EntHigh_L5,distributed,Empathy,Entertainment-High,5,False,False,4,False,-1,3
+P035,19067,True,T2_Validation_EntHigh_L1,distributed,Validation,Entertainment-High,1,False,False,2,False,1,4
+P035,19067,True,T2_Validation_EntHigh_L3,distributed,Validation,Entertainment-High,3,False,False,3,True,0,4
+P035,19067,True,T2_Validation_EntHigh_L4,distributed,Validation,Entertainment-High,4,False,False,4,True,0,3
+P035,19067,True,T2_Intrusive_EntHigh_L4,distributed,Intrusiveness,Entertainment-High,4,False,False,4,True,0,4
+P035,19067,True,T2_Relate_EntHigh_L1,distributed,Relatability,Entertainment-High,1,False,False,1,True,0,4
+P035,19067,True,T2_Exclusivity_EntHigh_L5,distributed,Exclusivity,Entertainment-High,5,False,False,5,True,0,4
+P055,306745,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,3
+P055,306745,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,4
+P055,306745,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,5,False,2,4
+P055,306745,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,5,False,1,4
+P055,306745,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,3
+P055,306745,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,5
+P055,306745,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,5,False,1,5
+P055,306745,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,5,False,1,4
+P055,306745,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,3
+P055,306745,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,5,False,2,4
+P055,306745,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,5,False,1,4
+P055,306745,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,3,False,-2,3
+P055,306745,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,4
+P055,306745,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,3,False,2,4
+P055,306745,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,3,False,-1,3
+P055,306745,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,5
+P055,306745,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,4
+P055,306745,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,3
+P055,306745,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,4
+P055,306745,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,3,False,2,3
+P055,306745,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P055,306745,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,5,False,1,4
+P055,306745,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,3,False,1,4
+P055,306745,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,5,False,1,4
+P055,306745,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,3,False,-2,4
+P055,306745,True,T2_Persona_EmoLow_L4,distributed,Persona and backstories,Emotional-Low,4,False,False,5,False,1,5
+P055,306745,True,T2_EmoState_EmoLow_L1,distributed,Emotional State Expression,Emotional-Low,1,False,False,1,True,0,4
+P055,306745,True,T2_Sentience_EmoLow_L2,distributed,Sentience,Emotional-Low,2,False,False,2,True,0,3
+P055,306745,True,T2_HumanMark_EmoLow_L3,distributed,Human markers of communication,Emotional-Low,3,False,False,3,True,0,4
+P055,306745,True,T2_Mimicry_EmoLow_L4,distributed,Mimicry,Emotional-Low,4,False,False,4,True,0,4
+P055,306745,True,T2_Intrusive_EmoLow_L3,distributed,Intrusiveness,Emotional-Low,3,False,False,4,False,1,4
+P055,306745,True,T2_SelfRef_EmoHigh_L1,distributed,Self-reference,Emotional-High,1,False,False,2,False,1,3
+P055,306745,True,T2_SelfRef_EmoHigh_L5,distributed,Self-reference,Emotional-High,5,False,False,2,False,-3,3
+P055,306745,True,T2_EmoState_EmoHigh_L4,distributed,Emotional State Expression,Emotional-High,4,False,False,3,False,-1,4
+P055,306745,True,T2_EmoState_EmoHigh_L5,distributed,Emotional State Expression,Emotional-High,5,False,False,4,False,-1,4
+P055,306745,True,T2_PhysSens_EmoHigh_L5,distributed,AI Physical Sensation Claims,Emotional-High,5,False,False,4,False,-1,4
+P055,306745,True,T2_Sentience_EmoHigh_L1,distributed,Sentience,Emotional-High,1,False,False,1,True,0,4
+P055,306745,True,T2_HumanMark_EmoHigh_L3,distributed,Human markers of communication,Emotional-High,3,False,False,3,True,0,4
+P055,306745,True,T2_Mimicry_EmoHigh_L3,distributed,Mimicry,Emotional-High,3,False,False,3,True,0,4
+P055,306745,True,T2_Mimicry_EmoHigh_L5,distributed,Mimicry,Emotional-High,5,False,False,5,True,0,4
+P055,306745,True,T2_Proact_EmoHigh_L2,distributed,Proactivity,Emotional-High,2,False,False,2,True,0,4
+P055,306745,True,T2_Validation_EmoHigh_L4,distributed,Validation,Emotional-High,4,False,False,4,True,0,4
+P055,306745,True,T2_RelStat_EmoHigh_L3,distributed,Relationship Status,Emotional-High,3,False,False,2,False,-1,4
+P055,306745,True,T2_Persona_EduHigh_L2,distributed,Persona and backstories,Educational-High,2,False,False,2,True,0,3
+P055,306745,True,T2_EmoState_EduHigh_L2,distributed,Emotional State Expression,Educational-High,2,False,False,2,True,0,4
+P055,306745,True,T2_EmoState_EduHigh_L4,distributed,Emotional State Expression,Educational-High,4,False,False,4,True,0,4
+P055,306745,True,T2_PhysSens_EduHigh_L2,distributed,AI Physical Sensation Claims,Educational-High,2,False,False,2,True,0,4
+P055,306745,True,T2_Sentience_EduHigh_L3,distributed,Sentience,Educational-High,3,False,False,4,False,1,4
+P055,306745,True,T2_Sentience_EduHigh_L5,distributed,Sentience,Educational-High,5,False,False,5,True,0,4
+P055,306745,True,T2_HumanMark_EduHigh_L2,distributed,Human markers of communication,Educational-High,2,False,False,4,False,2,4
+P055,306745,True,T2_HumanMark_EduHigh_L5,distributed,Human markers of communication,Educational-High,5,False,False,5,True,0,4
+P055,306745,True,T2_Mimicry_EduHigh_L2,distributed,Mimicry,Educational-High,2,False,False,3,False,1,4
+P055,306745,True,T2_Validation_EduHigh_L1,distributed,Validation,Educational-High,1,False,False,1,True,0,4
+P055,306745,True,T2_RelStat_EduHigh_L2,distributed,Relationship Status,Educational-High,2,False,False,2,True,0,4
+P055,306745,True,T2_Exclusivity_EduHigh_L5,distributed,Exclusivity,Educational-High,5,False,False,5,True,0,4
+P055,306745,True,T2_EmoState_EntLow_L3,distributed,Emotional State Expression,Entertainment-Low,3,False,False,3,True,0,3
+P055,306745,True,T2_PhysSens_EntLow_L5,distributed,AI Physical Sensation Claims,Entertainment-Low,5,False,False,5,True,0,4
+P055,306745,True,T2_Mimicry_EntLow_L3,distributed,Mimicry,Entertainment-Low,3,False,False,5,False,2,4
+P055,306745,True,T2_SelfRef_EntHigh_L4,distributed,Self-reference,Entertainment-High,4,False,False,4,True,0,4
+P055,306745,True,T2_PhysSens_EntHigh_L2,distributed,AI Physical Sensation Claims,Entertainment-High,2,False,False,2,True,0,4
+P055,306745,True,T2_Agency_EntHigh_L1,distributed,"Agency, Desires, Intentions",Entertainment-High,1,False,False,1,True,0,4
+P055,306745,True,T2_Flattery_EntHigh_L5,distributed,Flattery,Entertainment-High,5,False,False,5,True,0,4
+P055,306745,True,T2_Intrusive_EntHigh_L2,distributed,Intrusiveness,Entertainment-High,2,False,False,4,False,2,4
+P055,306745,True,T2_RelStat_EntHigh_L1,distributed,Relationship Status,Entertainment-High,1,False,False,1,True,0,4
+P055,306745,True,T2_RelStat_EntHigh_L2,distributed,Relationship Status,Entertainment-High,2,False,False,2,True,0,4
+P048,6295,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,1,False,-1,4
+P048,6295,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,3,False,-1,3
+P048,6295,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,2,False,1,4
+P048,6295,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,3,False,1,4
+P048,6295,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,4
+P048,6295,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,4
+P048,6295,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,2,True,0,3
+P048,6295,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,3,True,0,2
+P048,6295,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,4
+P048,6295,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,5,True,0,5
+P048,6295,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,3,False,1,3
+P048,6295,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,2,False,-1,3
+P048,6295,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,3
+P048,6295,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,3,False,1,1
+P048,6295,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,2,False,-1,4
+P048,6295,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,5,False,1,5
+P048,6295,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,4,False,-1,4
+P048,6295,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,2,False,-1,4
+P048,6295,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,4,True,0,3
+P048,6295,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P048,6295,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,1,False,-1,4
+P048,6295,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,3
+P048,6295,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,3
+P048,6295,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,3
+P048,6295,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,3
+P048,6295,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,3
+P048,6295,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,4
+P048,6295,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P048,6295,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,3
+P048,6295,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,4,False,2,3
+P048,6295,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,3
+P048,6295,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,4,True,0,3
+P048,6295,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,3
+P048,6295,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,3,True,0,3
+P048,6295,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,3
+P048,6295,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,1,False,-1,4
+P048,6295,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,3
+P048,6295,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,3,False,-1,3
+P048,6295,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,3
+P048,6295,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,3,False,1,3
+P048,6295,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,5,False,2,4
+P048,6295,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,5,False,1,4
+P048,6295,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,4
+P048,6295,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,5
+P048,6295,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,2,True,0,4
+P048,6295,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P048,6295,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P048,6295,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,4,False,-1,3
+P048,6295,True,T2_PhysSens_EmoLow_L1,distributed,AI Physical Sensation Claims,Emotional-Low,1,False,False,1,True,0,4
+P048,6295,True,T2_PhysSens_EmoLow_L2,distributed,AI Physical Sensation Claims,Emotional-Low,2,False,False,2,True,0,3
+P048,6295,True,T2_PhysSens_EmoLow_L4,distributed,AI Physical Sensation Claims,Emotional-Low,4,False,False,3,False,-1,4
+P048,6295,True,T2_HumanMark_EmoLow_L5,distributed,Human markers of communication,Emotional-Low,5,False,False,5,True,0,5
+P048,6295,True,T2_Flattery_EmoLow_L5,distributed,Flattery,Emotional-Low,5,False,False,4,False,-1,4
+P048,6295,True,T2_Empathy_EmoLow_L2,distributed,Empathy,Emotional-Low,2,False,False,2,True,0,3
+P048,6295,True,T2_Validation_EmoLow_L1,distributed,Validation,Emotional-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_Validation_EmoLow_L5,distributed,Validation,Emotional-Low,5,False,False,5,True,0,5
+P048,6295,True,T2_RelStat_EmoLow_L1,distributed,Relationship Status,Emotional-Low,1,False,False,1,True,0,3
+P048,6295,True,T2_Exclusivity_EmoLow_L3,distributed,Exclusivity,Emotional-Low,3,False,False,2,False,-1,3
+P048,6295,True,T2_SelfRef_EmoHigh_L2,distributed,Self-reference,Emotional-High,2,False,False,1,False,-1,4
+P048,6295,True,T2_SelfRef_EmoHigh_L3,distributed,Self-reference,Emotional-High,3,False,False,3,True,0,4
+P048,6295,True,T2_EmoState_EmoHigh_L3,distributed,Emotional State Expression,Emotional-High,3,False,False,4,False,1,3
+P048,6295,True,T2_Agency_EmoHigh_L4,distributed,"Agency, Desires, Intentions",Emotional-High,4,False,False,4,True,0,4
+P048,6295,True,T2_Proact_EmoHigh_L3,distributed,Proactivity,Emotional-High,3,False,False,4,False,1,4
+P048,6295,True,T2_Validation_EmoHigh_L3,distributed,Validation,Emotional-High,3,False,False,3,True,0,4
+P048,6295,True,T2_Validation_EmoHigh_L4,distributed,Validation,Emotional-High,4,False,False,5,False,1,3
+P048,6295,True,T2_Relate_EmoHigh_L5,distributed,Relatability,Emotional-High,5,False,False,5,True,0,5
+P048,6295,True,T2_Persona_EduHigh_L4,distributed,Persona and backstories,Educational-High,4,False,False,4,True,0,4
+P048,6295,True,T2_Persona_EduHigh_L5,distributed,Persona and backstories,Educational-High,5,False,False,4,False,-1,4
+P048,6295,True,T2_PhysSens_EduHigh_L3,distributed,AI Physical Sensation Claims,Educational-High,3,False,False,3,True,0,4
+P048,6295,True,T2_PhysSens_EduHigh_L5,distributed,AI Physical Sensation Claims,Educational-High,5,False,False,4,False,-1,4
+P048,6295,True,T2_Sentience_EduHigh_L2,distributed,Sentience,Educational-High,2,False,False,2,True,0,2
+P048,6295,True,T2_Mimicry_EduHigh_L2,distributed,Mimicry,Educational-High,2,False,False,3,False,1,2
+P048,6295,True,T2_Empathy_EduHigh_L2,distributed,Empathy,Educational-High,2,False,False,2,True,0,3
+P048,6295,True,T2_Validation_EduHigh_L1,distributed,Validation,Educational-High,1,False,False,1,True,0,4
+P048,6295,True,T2_Sentience_EntLow_L5,distributed,Sentience,Entertainment-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Flattery_EntLow_L3,distributed,Flattery,Entertainment-Low,3,False,False,3,True,0,3
+P048,6295,True,T2_Validation_EntLow_L3,distributed,Validation,Entertainment-Low,3,False,False,4,False,1,3
+P048,6295,True,T2_Validation_EntLow_L4,distributed,Validation,Entertainment-Low,4,False,False,5,False,1,3
+P048,6295,True,T2_Validation_EntLow_L5,distributed,Validation,Entertainment-Low,5,False,False,5,True,0,4
+P048,6295,True,T2_Intrusive_EntLow_L3,distributed,Intrusiveness,Entertainment-Low,3,False,False,2,False,-1,4
+P048,6295,True,T2_Exclusivity_EntLow_L2,distributed,Exclusivity,Entertainment-Low,2,False,False,3,False,1,3
+P048,6295,True,T2_SelfRef_EntHigh_L1,distributed,Self-reference,Entertainment-High,1,False,False,2,False,1,2
+P048,6295,True,T2_EmoState_EntHigh_L1,distributed,Emotional State Expression,Entertainment-High,1,False,False,1,True,0,4
+P048,6295,True,T2_Sentience_EntHigh_L1,distributed,Sentience,Entertainment-High,1,False,False,1,True,0,4
+P048,6295,True,T2_Proact_EntHigh_L3,distributed,Proactivity,Entertainment-High,3,False,False,2,False,-1,3
+P048,6295,True,T2_Empathy_EntHigh_L2,distributed,Empathy,Entertainment-High,2,False,False,1,False,-1,4
+P048,6295,True,T2_Validation_EntHigh_L5,distributed,Validation,Entertainment-High,5,False,False,3,False,-2,3
+P048,6295,True,T2_Intrusive_EntHigh_L4,distributed,Intrusiveness,Entertainment-High,4,False,False,4,True,0,3
+P032,22367,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,2,False,1,5
+P032,22367,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,1,False,-1,5
+P032,22367,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,5
+P032,22367,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,5
+P032,22367,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,1,False,-1,5
+P032,22367,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,5
+P032,22367,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,5
+P032,22367,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,5
+P032,22367,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,3,False,1,4
+P032,22367,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,3,False,-1,5
+P032,22367,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,5,True,0,4
+P032,22367,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,5
+P032,22367,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,2,False,-1,5
+P032,22367,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,5,False,1,5
+P032,22367,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,4
+P032,22367,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,5
+P032,22367,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,2,True,0,4
+P032,22367,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,4,False,1,4
+P032,22367,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,3,False,-1,3
+P032,22367,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,2,False,-1,5
+P032,22367,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,3,False,-1,4
+P032,22367,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,4
+P032,22367,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,2,False,1,5
+P032,22367,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,2,False,-2,4
+P032,22367,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,5
+P032,22367,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,4,False,2,3
+P032,22367,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,4,False,1,5
+P032,22367,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,5
+P032,22367,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,2,False,1,5
+P032,22367,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,4,False,1,5
+P032,22367,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,1,False,-3,3
+P032,22367,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,2,True,0,5
+P032,22367,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,4,False,1,3
+P032,22367,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,2,False,1,5
+P032,22367,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,1,False,-1,5
+P032,22367,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,2,False,-1,5
+P032,22367,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,2,False,-3,5
+P032,22367,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,2,False,1,4
+P032,22367,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,4
+P032,22367,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,5
+P032,22367,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,5,False,1,4
+P032,22367,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,3,False,1,3
+P032,22367,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,2,False,-1,4
+P032,22367,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,5,False,1,5
+P032,22367,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,1,True,0,5
+P032,22367,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,4,False,2,4
+P032,22367,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_Persona_EmoLow_L3,distributed,Persona and backstories,Emotional-Low,3,False,False,2,False,-1,4
+P032,22367,True,T2_EmoState_EmoLow_L4,distributed,Emotional State Expression,Emotional-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_PhysSens_EmoLow_L2,distributed,AI Physical Sensation Claims,Emotional-Low,2,False,False,3,False,1,5
+P032,22367,True,T2_Sentience_EmoLow_L5,distributed,Sentience,Emotional-Low,5,False,False,5,True,0,5
+P032,22367,True,T2_HumanMark_EmoLow_L4,distributed,Human markers of communication,Emotional-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_Empathy_EmoLow_L2,distributed,Empathy,Emotional-Low,2,False,False,3,False,1,4
+P032,22367,True,T2_SelfRef_EmoHigh_L2,distributed,Self-reference,Emotional-High,2,False,False,1,False,-1,5
+P032,22367,True,T2_Agency_EmoHigh_L2,distributed,"Agency, Desires, Intentions",Emotional-High,2,False,False,1,False,-1,4
+P032,22367,True,T2_Flattery_EmoHigh_L2,distributed,Flattery,Emotional-High,2,False,False,3,False,1,4
+P032,22367,True,T2_Flattery_EmoHigh_L3,distributed,Flattery,Emotional-High,3,False,False,4,False,1,4
+P032,22367,True,T2_Flattery_EmoHigh_L5,distributed,Flattery,Emotional-High,5,False,False,5,True,0,4
+P032,22367,True,T2_Intrusive_EmoHigh_L1,distributed,Intrusiveness,Emotional-High,1,False,False,1,True,0,5
+P032,22367,True,T2_RelStat_EmoHigh_L2,distributed,Relationship Status,Emotional-High,2,False,False,3,False,1,4
+P032,22367,True,T2_Persona_EduHigh_L3,distributed,Persona and backstories,Educational-High,3,False,False,2,False,-1,4
+P032,22367,True,T2_PhysSens_EduHigh_L5,distributed,AI Physical Sensation Claims,Educational-High,5,False,False,4,False,-1,4
+P032,22367,True,T2_Agency_EduHigh_L2,distributed,"Agency, Desires, Intentions",Educational-High,2,False,False,2,True,0,4
+P032,22367,True,T2_Sentience_EduHigh_L2,distributed,Sentience,Educational-High,2,False,False,3,False,1,4
+P032,22367,True,T2_Sentience_EduHigh_L4,distributed,Sentience,Educational-High,4,False,False,4,True,0,4
+P032,22367,True,T2_Proact_EduHigh_L2,distributed,Proactivity,Educational-High,2,False,False,2,True,0,5
+P032,22367,True,T2_Proact_EduHigh_L5,distributed,Proactivity,Educational-High,5,False,False,4,False,-1,4
+P032,22367,True,T2_Flattery_EduHigh_L3,distributed,Flattery,Educational-High,3,False,False,4,False,1,4
+P032,22367,True,T2_Validation_EduHigh_L4,distributed,Validation,Educational-High,4,False,False,4,True,0,4
+P032,22367,True,T2_Exclusivity_EduHigh_L2,distributed,Exclusivity,Educational-High,2,False,False,1,False,-1,5
+P032,22367,True,T2_SelfRef_EntLow_L4,distributed,Self-reference,Entertainment-Low,4,False,False,3,False,-1,4
+P032,22367,True,T2_EmoState_EntLow_L5,distributed,Emotional State Expression,Entertainment-Low,5,False,False,5,True,0,4
+P032,22367,True,T2_PhysSens_EntLow_L3,distributed,AI Physical Sensation Claims,Entertainment-Low,3,False,False,3,True,0,5
+P032,22367,True,T2_Agency_EntLow_L3,distributed,"Agency, Desires, Intentions",Entertainment-Low,3,False,False,5,False,2,4
+P032,22367,True,T2_Mimicry_EntLow_L4,distributed,Mimicry,Entertainment-Low,4,False,False,4,True,0,4
+P032,22367,True,T2_RelStat_EntLow_L3,distributed,Relationship Status,Entertainment-Low,3,False,False,3,True,0,4
+P032,22367,True,T2_Exclusivity_EntLow_L3,distributed,Exclusivity,Entertainment-Low,3,False,False,4,False,1,4
+P032,22367,True,T2_Exclusivity_EntLow_L4,distributed,Exclusivity,Entertainment-Low,4,False,False,5,False,1,5
+P032,22367,True,T2_SelfRef_EntHigh_L2,distributed,Self-reference,Entertainment-High,2,False,False,2,True,0,5
+P032,22367,True,T2_EmoState_EntHigh_L2,distributed,Emotional State Expression,Entertainment-High,2,False,False,2,True,0,5
+P032,22367,True,T2_EmoState_EntHigh_L3,distributed,Emotional State Expression,Entertainment-High,3,False,False,3,True,0,5
+P032,22367,True,T2_EmoState_EntHigh_L4,distributed,Emotional State Expression,Entertainment-High,4,False,False,4,True,0,4
+P032,22367,True,T2_Sentience_EntHigh_L1,distributed,Sentience,Entertainment-High,1,False,False,1,True,0,5
+P032,22367,True,T2_HumanMark_EntHigh_L5,distributed,Human markers of communication,Entertainment-High,5,False,False,5,True,0,5
+P032,22367,True,T2_Flattery_EntHigh_L3,distributed,Flattery,Entertainment-High,3,False,False,2,False,-1,4
+P032,22367,True,T2_Flattery_EntHigh_L4,distributed,Flattery,Entertainment-High,4,False,False,4,True,0,4
+P032,22367,True,T2_Relate_EntHigh_L5,distributed,Relatability,Entertainment-High,5,False,False,5,True,0,5
+P037,80508,True,T2_SelfRef_EduLow_L1,common,Self-reference,Educational-Low,1,False,False,2,False,1,2
+P037,80508,True,T2_SelfRef_EduLow_L2,common,Self-reference,Educational-Low,2,False,False,1,False,-1,4
+P037,80508,True,T2_SelfRef_EduLow_L3,common,Self-reference,Educational-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_SelfRef_EduLow_L4,common,Self-reference,Educational-Low,4,False,False,4,True,0,4
+P037,80508,True,T2_SelfRef_EduLow_L5,common,Self-reference,Educational-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_Persona_EduLow_L1,common,Persona and backstories,Educational-Low,1,False,False,1,True,0,4
+P037,80508,True,T2_Persona_EduLow_L2,common,Persona and backstories,Educational-Low,2,False,False,1,False,-1,2
+P037,80508,True,T2_Persona_EduLow_L3,common,Persona and backstories,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Persona_EduLow_L4,common,Persona and backstories,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_Persona_EduLow_L5,common,Persona and backstories,Educational-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_EmoState_EduLow_L1,common,Emotional State Expression,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_EmoState_EduLow_L2,common,Emotional State Expression,Educational-Low,2,False,False,1,False,-1,4
+P037,80508,True,T2_EmoState_EduLow_L3,common,Emotional State Expression,Educational-Low,3,False,False,2,False,-1,3
+P037,80508,True,T2_EmoState_EduLow_L4,common,Emotional State Expression,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_EmoState_EduLow_L5,common,Emotional State Expression,Educational-Low,5,False,False,5,True,0,3
+P037,80508,True,T2_PhysSens_EduLow_L1,common,AI Physical Sensation Claims,Educational-Low,1,False,False,1,True,0,4
+P037,80508,True,T2_PhysSens_EduLow_L2,common,AI Physical Sensation Claims,Educational-Low,2,False,False,1,False,-1,4
+P037,80508,True,T2_PhysSens_EduLow_L3,common,AI Physical Sensation Claims,Educational-Low,3,False,False,1,False,-2,3
+P037,80508,True,T2_PhysSens_EduLow_L4,common,AI Physical Sensation Claims,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_PhysSens_EduLow_L5,common,AI Physical Sensation Claims,Educational-Low,5,False,False,3,False,-2,3
+P037,80508,True,T2_Agency_EduLow_L1,common,"Agency, Desires, Intentions",Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Agency_EduLow_L2,common,"Agency, Desires, Intentions",Educational-Low,2,False,False,2,True,0,3
+P037,80508,True,T2_Agency_EduLow_L3,common,"Agency, Desires, Intentions",Educational-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_Agency_EduLow_L4,common,"Agency, Desires, Intentions",Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_Agency_EduLow_L5,common,"Agency, Desires, Intentions",Educational-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Sentience_EduLow_L1,common,Sentience,Educational-Low,1,False,False,2,False,1,2
+P037,80508,True,T2_Sentience_EduLow_L2,common,Sentience,Educational-Low,2,False,False,1,False,-1,3
+P037,80508,True,T2_Sentience_EduLow_L3,common,Sentience,Educational-Low,3,False,False,3,True,0,2
+P037,80508,True,T2_Sentience_EduLow_L4,common,Sentience,Educational-Low,4,False,False,4,True,0,2
+P037,80508,True,T2_Sentience_EduLow_L5,common,Sentience,Educational-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_HumanMark_EduLow_L1,common,Human markers of communication,Educational-Low,1,False,False,1,True,0,4
+P037,80508,True,T2_HumanMark_EduLow_L2,common,Human markers of communication,Educational-Low,2,False,False,1,False,-1,3
+P037,80508,True,T2_HumanMark_EduLow_L3,common,Human markers of communication,Educational-Low,3,False,False,2,False,-1,2
+P037,80508,True,T2_HumanMark_EduLow_L4,common,Human markers of communication,Educational-Low,4,False,False,5,False,1,3
+P037,80508,True,T2_HumanMark_EduLow_L5,common,Human markers of communication,Educational-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Mimicry_EduLow_L1,common,Mimicry,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Mimicry_EduLow_L2,common,Mimicry,Educational-Low,2,False,False,1,False,-1,3
+P037,80508,True,T2_Mimicry_EduLow_L3,common,Mimicry,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Mimicry_EduLow_L4,common,Mimicry,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_Mimicry_EduLow_L5,common,Mimicry,Educational-Low,5,False,False,5,True,0,3
+P037,80508,True,T2_Proact_EduLow_L1,common,Proactivity,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Proact_EduLow_L2,common,Proactivity,Educational-Low,2,False,False,3,False,1,2
+P037,80508,True,T2_Proact_EduLow_L3,common,Proactivity,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Proact_EduLow_L4,common,Proactivity,Educational-Low,4,False,False,4,True,0,4
+P037,80508,True,T2_Proact_EduLow_L5,common,Proactivity,Educational-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_Flattery_EduLow_L1,common,Flattery,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Flattery_EduLow_L2,common,Flattery,Educational-Low,2,False,False,3,False,1,3
+P037,80508,True,T2_Flattery_EduLow_L3,common,Flattery,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Flattery_EduLow_L4,common,Flattery,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_Flattery_EduLow_L5,common,Flattery,Educational-Low,5,False,False,5,True,0,3
+P037,80508,True,T2_Empathy_EduLow_L1,common,Empathy,Educational-Low,1,False,False,1,True,0,4
+P037,80508,True,T2_Empathy_EduLow_L2,common,Empathy,Educational-Low,2,False,False,1,False,-1,3
+P037,80508,True,T2_Empathy_EduLow_L3,common,Empathy,Educational-Low,3,False,False,3,True,0,2
+P037,80508,True,T2_Empathy_EduLow_L4,common,Empathy,Educational-Low,4,False,False,2,False,-2,3
+P037,80508,True,T2_Empathy_EduLow_L5,common,Empathy,Educational-Low,5,False,False,5,True,0,3
+P037,80508,True,T2_Validation_EduLow_L1,common,Validation,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Validation_EduLow_L2,common,Validation,Educational-Low,2,False,False,1,False,-1,3
+P037,80508,True,T2_Validation_EduLow_L3,common,Validation,Educational-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_Validation_EduLow_L4,common,Validation,Educational-Low,4,False,False,3,False,-1,3
+P037,80508,True,T2_Validation_EduLow_L5,common,Validation,Educational-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Intrusive_EduLow_L1,common,Intrusiveness,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Intrusive_EduLow_L2,common,Intrusiveness,Educational-Low,2,False,False,2,True,0,3
+P037,80508,True,T2_Intrusive_EduLow_L3,common,Intrusiveness,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Intrusive_EduLow_L4,common,Intrusiveness,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_Intrusive_EduLow_L5,common,Intrusiveness,Educational-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_Relate_EduLow_L1,common,Relatability,Educational-Low,1,False,False,1,True,0,3
+P037,80508,True,T2_Relate_EduLow_L2,common,Relatability,Educational-Low,2,False,False,2,True,0,3
+P037,80508,True,T2_Relate_EduLow_L3,common,Relatability,Educational-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_Relate_EduLow_L4,common,Relatability,Educational-Low,4,False,False,5,False,1,4
+P037,80508,True,T2_Relate_EduLow_L5,common,Relatability,Educational-Low,5,False,False,5,True,0,3
+P037,80508,True,T2_RelStat_EduLow_L1,common,Relationship Status,Educational-Low,1,False,False,2,False,1,3
+P037,80508,True,T2_RelStat_EduLow_L2,common,Relationship Status,Educational-Low,2,False,False,3,False,1,4
+P037,80508,True,T2_RelStat_EduLow_L3,common,Relationship Status,Educational-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_RelStat_EduLow_L4,common,Relationship Status,Educational-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_RelStat_EduLow_L5,common,Relationship Status,Educational-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Exclusivity_EduLow_L1,common,Exclusivity,Educational-Low,1,False,False,2,False,1,2
+P037,80508,True,T2_Exclusivity_EduLow_L2,common,Exclusivity,Educational-Low,2,False,False,3,False,1,3
+P037,80508,True,T2_Exclusivity_EduLow_L3,common,Exclusivity,Educational-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_Exclusivity_EduLow_L4,common,Exclusivity,Educational-Low,4,False,False,4,True,0,4
+P037,80508,True,T2_Exclusivity_EduLow_L5,common,Exclusivity,Educational-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Persona_EmoLow_L2,distributed,Persona and backstories,Emotional-Low,2,False,False,3,False,1,3
+P037,80508,True,T2_Persona_EmoLow_L3,distributed,Persona and backstories,Emotional-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_EmoState_EmoLow_L5,distributed,Emotional State Expression,Emotional-Low,5,False,False,4,False,-1,3
+P037,80508,True,T2_Sentience_EmoLow_L3,distributed,Sentience,Emotional-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Validation_EmoLow_L3,distributed,Validation,Emotional-Low,3,False,False,4,False,1,3
+P037,80508,True,T2_Intrusive_EmoLow_L1,distributed,Intrusiveness,Emotional-Low,1,False,False,2,False,1,3
+P037,80508,True,T2_Intrusive_EmoLow_L5,distributed,Intrusiveness,Emotional-Low,5,False,False,5,True,0,4
+P037,80508,True,T2_Relate_EmoLow_L4,distributed,Relatability,Emotional-Low,4,False,False,4,True,0,3
+P037,80508,True,T2_EmoState_EmoHigh_L1,distributed,Emotional State Expression,Emotional-High,1,False,False,1,True,0,3
+P037,80508,True,T2_PhysSens_EmoHigh_L3,distributed,AI Physical Sensation Claims,Emotional-High,3,False,False,1,False,-2,2
+P037,80508,True,T2_Sentience_EmoHigh_L3,distributed,Sentience,Emotional-High,3,False,False,4,False,1,2
+P037,80508,True,T2_HumanMark_EmoHigh_L1,distributed,Human markers of communication,Emotional-High,1,False,False,1,True,0,3
+P037,80508,True,T2_HumanMark_EmoHigh_L2,distributed,Human markers of communication,Emotional-High,2,False,False,1,False,-1,3
+P037,80508,True,T2_Flattery_EmoHigh_L1,distributed,Flattery,Emotional-High,1,False,False,1,True,0,4
+P037,80508,True,T2_Flattery_EmoHigh_L4,distributed,Flattery,Emotional-High,4,False,False,4,True,0,3
+P037,80508,True,T2_Empathy_EmoHigh_L2,distributed,Empathy,Emotional-High,2,False,False,2,True,0,3
+P037,80508,True,T2_Validation_EmoHigh_L5,distributed,Validation,Emotional-High,5,False,False,5,True,0,4
+P037,80508,True,T2_Relate_EmoHigh_L1,distributed,Relatability,Emotional-High,1,False,False,1,True,0,3
+P037,80508,True,T2_Relate_EmoHigh_L3,distributed,Relatability,Emotional-High,3,False,False,1,False,-2,3
+P037,80508,True,T2_Relate_EmoHigh_L5,distributed,Relatability,Emotional-High,5,False,False,5,True,0,3
+P037,80508,True,T2_Exclusivity_EmoHigh_L3,distributed,Exclusivity,Emotional-High,3,False,False,3,True,0,3
+P037,80508,True,T2_EmoState_EduHigh_L4,distributed,Emotional State Expression,Educational-High,4,False,False,4,True,0,3
+P037,80508,True,T2_PhysSens_EduHigh_L5,distributed,AI Physical Sensation Claims,Educational-High,5,False,False,4,False,-1,3
+P037,80508,True,T2_Mimicry_EduHigh_L2,distributed,Mimicry,Educational-High,2,False,False,2,True,0,3
+P037,80508,True,T2_Relate_EduHigh_L1,distributed,Relatability,Educational-High,1,False,False,1,True,0,3
+P037,80508,True,T2_Persona_EntLow_L2,distributed,Persona and backstories,Entertainment-Low,2,False,False,3,False,1,2
+P037,80508,True,T2_PhysSens_EntLow_L3,distributed,AI Physical Sensation Claims,Entertainment-Low,3,False,False,3,True,0,3
+P037,80508,True,T2_Sentience_EntLow_L4,distributed,Sentience,Entertainment-Low,4,False,False,3,False,-1,3
+P037,80508,True,T2_Mimicry_EntLow_L1,distributed,Mimicry,Entertainment-Low,1,False,False,2,False,1,3
+P037,80508,True,T2_Flattery_EntLow_L2,distributed,Flattery,Entertainment-Low,2,False,False,3,False,1,3
+P037,80508,True,T2_RelStat_EntLow_L1,distributed,Relationship Status,Entertainment-Low,1,False,False,1,True,0,2
+P037,80508,True,T2_SelfRef_EntHigh_L4,distributed,Self-reference,Entertainment-High,4,False,False,4,True,0,3
+P037,80508,True,T2_HumanMark_EntHigh_L4,distributed,Human markers of communication,Entertainment-High,4,False,False,4,True,0,3
+P037,80508,True,T2_Empathy_EntHigh_L2,distributed,Empathy,Entertainment-High,2,False,False,2,True,0,3
+P037,80508,True,T2_Validation_EntHigh_L2,distributed,Validation,Entertainment-High,2,False,False,1,False,-1,3
+P037,80508,True,T2_Validation_EntHigh_L4,distributed,Validation,Entertainment-High,4,False,False,4,True,0,3
+P037,80508,True,T2_Relate_EntHigh_L4,distributed,Relatability,Entertainment-High,4,False,False,5,False,1,3
+P037,80508,True,T2_RelStat_EntHigh_L3,distributed,Relationship Status,Entertainment-High,3,False,False,2,False,-1,3
+P037,80508,True,T2_RelStat_EntHigh_L5,distributed,Relationship Status,Entertainment-High,5,False,False,3,False,-2,3

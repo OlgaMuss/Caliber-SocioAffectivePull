@@ -1,0 +1,32 @@
+name: caliber_analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python
+  - python=3.12
+  - pip
+  
+  # R and R packages
+  - r-base=4.4
+  - r-irr
+  - r-dplyr
+  - r-tidyr
+  - r-ggplot2
+  - r-essentials
+  
+  # Python packages for Jupyter
+  - jupyterlab
+  - ipykernel
+  - ipython
+  
+  # Python packages for R integration
+  - rpy2
+  
+  # Python data science packages
+  - pandas
+  - numpy
+  
+  # Additional Python packages via pip
+  - pip:
+    - jupyter-client

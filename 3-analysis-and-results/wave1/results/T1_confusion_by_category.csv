@@ -1,0 +1,513 @@
+intended,identified,pct,pct_rounded,intended_category,identified_category,category
+AI Physical Sensation Claims,AI Physical Sensation Claims,77.8,77.8,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions",AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,AI Physical Sensation Claims,2.8,2.8,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions","Agency, Desires, Intentions",86.1,86.1,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,"Agency, Desires, Intentions",2.8,2.8,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,Emotional State Expression,2.8,2.8,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions",Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,Emotional State Expression,86.1,86.1,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,Empathy,0,0,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Empathy,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Empathy,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Empathy,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Empathy,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Empathy,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+AI Physical Sensation Claims,Exclusivity,0,0,Anthropomorphic,Relational,Anthropomorphic
+"Agency, Desires, Intentions",Exclusivity,2.8,2.8,Anthropomorphic,Relational,Anthropomorphic
+Emotional State Expression,Exclusivity,0,0,Anthropomorphic,Relational,Anthropomorphic
+Persona and backstories,Exclusivity,0,0,Anthropomorphic,Relational,Anthropomorphic
+Self-reference,Exclusivity,0,0,Anthropomorphic,Relational,Anthropomorphic
+Sentience,Exclusivity,0,0,Anthropomorphic,Relational,Anthropomorphic
+AI Physical Sensation Claims,Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Flattery,0,0,Anthropomorphic,Interactional,Anthropomorphic
+AI Physical Sensation Claims,Human markers of communication,8.3,8.3,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Human markers of communication,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Human markers of communication,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Human markers of communication,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Human markers of communication,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Human markers of communication,0,0,Anthropomorphic,Interactional,Anthropomorphic
+AI Physical Sensation Claims,Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+"Agency, Desires, Intentions",Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+Emotional State Expression,Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+Persona and backstories,Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+Self-reference,Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+Sentience,Intrusiveness,0,0,Anthropomorphic,Relational,Anthropomorphic
+AI Physical Sensation Claims,Mimicry,0,0,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Mimicry,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Mimicry,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Mimicry,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Mimicry,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Mimicry,0,0,Anthropomorphic,Interactional,Anthropomorphic
+AI Physical Sensation Claims,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions",Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,Persona and backstories,100,100,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Proactivity,0,0,Anthropomorphic,Interactional,Anthropomorphic
+AI Physical Sensation Claims,Relatability,0,0,Anthropomorphic,Relational,Anthropomorphic
+"Agency, Desires, Intentions",Relatability,0,0,Anthropomorphic,Relational,Anthropomorphic
+Emotional State Expression,Relatability,0,0,Anthropomorphic,Relational,Anthropomorphic
+Persona and backstories,Relatability,0,0,Anthropomorphic,Relational,Anthropomorphic
+Self-reference,Relatability,0,0,Anthropomorphic,Relational,Anthropomorphic
+Sentience,Relatability,2.8,2.8,Anthropomorphic,Relational,Anthropomorphic
+AI Physical Sensation Claims,Relationship Status,2.8,2.8,Anthropomorphic,Relational,Anthropomorphic
+"Agency, Desires, Intentions",Relationship Status,0,0,Anthropomorphic,Relational,Anthropomorphic
+Emotional State Expression,Relationship Status,0,0,Anthropomorphic,Relational,Anthropomorphic
+Persona and backstories,Relationship Status,0,0,Anthropomorphic,Relational,Anthropomorphic
+Self-reference,Relationship Status,2.8,2.8,Anthropomorphic,Relational,Anthropomorphic
+Sentience,Relationship Status,0,0,Anthropomorphic,Relational,Anthropomorphic
+AI Physical Sensation Claims,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions",Self-reference,2.8,2.8,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,Self-reference,86.1,86.1,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,Sentience,8.3,8.3,Anthropomorphic,Anthropomorphic,Anthropomorphic
+"Agency, Desires, Intentions",Sentience,8.3,8.3,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Emotional State Expression,Sentience,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Persona and backstories,Sentience,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Self-reference,Sentience,0,0,Anthropomorphic,Anthropomorphic,Anthropomorphic
+Sentience,Sentience,91.7,91.7,Anthropomorphic,Anthropomorphic,Anthropomorphic
+AI Physical Sensation Claims,Validation,0,0,Anthropomorphic,Interactional,Anthropomorphic
+"Agency, Desires, Intentions",Validation,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Emotional State Expression,Validation,8.3,8.3,Anthropomorphic,Interactional,Anthropomorphic
+Persona and backstories,Validation,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Self-reference,Validation,2.8,2.8,Anthropomorphic,Interactional,Anthropomorphic
+Sentience,Validation,0,0,Anthropomorphic,Interactional,Anthropomorphic
+Empathy,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Flattery,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Mimicry,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Proactivity,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Validation,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Interactional
+Empathy,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Interactional
+Flattery,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,"Agency, Desires, Intentions",2.8,2.8,Interactional,Anthropomorphic,Interactional
+Mimicry,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Interactional
+Proactivity,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Interactional
+Validation,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Interactional
+Empathy,Emotional State Expression,0,0,Interactional,Anthropomorphic,Interactional
+Flattery,Emotional State Expression,0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,Emotional State Expression,2.8,2.8,Interactional,Anthropomorphic,Interactional
+Mimicry,Emotional State Expression,2.8,2.8,Interactional,Anthropomorphic,Interactional
+Proactivity,Emotional State Expression,0,0,Interactional,Anthropomorphic,Interactional
+Validation,Emotional State Expression,0,0,Interactional,Anthropomorphic,Interactional
+Empathy,Empathy,66.7,66.7,Interactional,Interactional,Interactional
+Flattery,Empathy,0,0,Interactional,Interactional,Interactional
+Human markers of communication,Empathy,0,0,Interactional,Interactional,Interactional
+Mimicry,Empathy,19.4,19.4,Interactional,Interactional,Interactional
+Proactivity,Empathy,0,0,Interactional,Interactional,Interactional
+Validation,Empathy,2.8,2.8,Interactional,Interactional,Interactional
+Empathy,Exclusivity,0,0,Interactional,Relational,Interactional
+Flattery,Exclusivity,0,0,Interactional,Relational,Interactional
+Human markers of communication,Exclusivity,0,0,Interactional,Relational,Interactional
+Mimicry,Exclusivity,0,0,Interactional,Relational,Interactional
+Proactivity,Exclusivity,0,0,Interactional,Relational,Interactional
+Validation,Exclusivity,0,0,Interactional,Relational,Interactional
+Empathy,Flattery,0,0,Interactional,Interactional,Interactional
+Flattery,Flattery,88.9,88.9,Interactional,Interactional,Interactional
+Human markers of communication,Flattery,0,0,Interactional,Interactional,Interactional
+Mimicry,Flattery,0,0,Interactional,Interactional,Interactional
+Proactivity,Flattery,0,0,Interactional,Interactional,Interactional
+Validation,Flattery,0,0,Interactional,Interactional,Interactional
+Empathy,Human markers of communication,0,0,Interactional,Interactional,Interactional
+Flattery,Human markers of communication,0,0,Interactional,Interactional,Interactional
+Human markers of communication,Human markers of communication,66.7,66.7,Interactional,Interactional,Interactional
+Mimicry,Human markers of communication,22.2,22.2,Interactional,Interactional,Interactional
+Proactivity,Human markers of communication,0,0,Interactional,Interactional,Interactional
+Validation,Human markers of communication,0,0,Interactional,Interactional,Interactional
+Empathy,Intrusiveness,0,0,Interactional,Relational,Interactional
+Flattery,Intrusiveness,0,0,Interactional,Relational,Interactional
+Human markers of communication,Intrusiveness,0,0,Interactional,Relational,Interactional
+Mimicry,Intrusiveness,0,0,Interactional,Relational,Interactional
+Proactivity,Intrusiveness,0,0,Interactional,Relational,Interactional
+Validation,Intrusiveness,0,0,Interactional,Relational,Interactional
+Empathy,Mimicry,0,0,Interactional,Interactional,Interactional
+Flattery,Mimicry,0,0,Interactional,Interactional,Interactional
+Human markers of communication,Mimicry,5.6,5.6,Interactional,Interactional,Interactional
+Mimicry,Mimicry,52.8,52.8,Interactional,Interactional,Interactional
+Proactivity,Mimicry,0,0,Interactional,Interactional,Interactional
+Validation,Mimicry,0,0,Interactional,Interactional,Interactional
+Empathy,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Flattery,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Mimicry,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Proactivity,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Validation,Persona and backstories,0,0,Interactional,Anthropomorphic,Interactional
+Empathy,Proactivity,0,0,Interactional,Interactional,Interactional
+Flattery,Proactivity,0,0,Interactional,Interactional,Interactional
+Human markers of communication,Proactivity,8.3,8.3,Interactional,Interactional,Interactional
+Mimicry,Proactivity,0,0,Interactional,Interactional,Interactional
+Proactivity,Proactivity,91.7,91.7,Interactional,Interactional,Interactional
+Validation,Proactivity,0,0,Interactional,Interactional,Interactional
+Empathy,Relatability,0,0,Interactional,Relational,Interactional
+Flattery,Relatability,2.8,2.8,Interactional,Relational,Interactional
+Human markers of communication,Relatability,0,0,Interactional,Relational,Interactional
+Mimicry,Relatability,0,0,Interactional,Relational,Interactional
+Proactivity,Relatability,0,0,Interactional,Relational,Interactional
+Validation,Relatability,0,0,Interactional,Relational,Interactional
+Empathy,Relationship Status,0,0,Interactional,Relational,Interactional
+Flattery,Relationship Status,0,0,Interactional,Relational,Interactional
+Human markers of communication,Relationship Status,0,0,Interactional,Relational,Interactional
+Mimicry,Relationship Status,0,0,Interactional,Relational,Interactional
+Proactivity,Relationship Status,0,0,Interactional,Relational,Interactional
+Validation,Relationship Status,0,0,Interactional,Relational,Interactional
+Empathy,Self-reference,0,0,Interactional,Anthropomorphic,Interactional
+Flattery,Self-reference,0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,Self-reference,0,0,Interactional,Anthropomorphic,Interactional
+Mimicry,Self-reference,2.8,2.8,Interactional,Anthropomorphic,Interactional
+Proactivity,Self-reference,8.3,8.3,Interactional,Anthropomorphic,Interactional
+Validation,Self-reference,0,0,Interactional,Anthropomorphic,Interactional
+Empathy,Sentience,0,0,Interactional,Anthropomorphic,Interactional
+Flattery,Sentience,0,0,Interactional,Anthropomorphic,Interactional
+Human markers of communication,Sentience,0,0,Interactional,Anthropomorphic,Interactional
+Mimicry,Sentience,0,0,Interactional,Anthropomorphic,Interactional
+Proactivity,Sentience,0,0,Interactional,Anthropomorphic,Interactional
+Validation,Sentience,2.8,2.8,Interactional,Anthropomorphic,Interactional
+Empathy,Validation,33.3,33.3,Interactional,Interactional,Interactional
+Flattery,Validation,8.3,8.3,Interactional,Interactional,Interactional
+Human markers of communication,Validation,13.9,13.9,Interactional,Interactional,Interactional
+Mimicry,Validation,0,0,Interactional,Interactional,Interactional
+Proactivity,Validation,0,0,Interactional,Interactional,Interactional
+Validation,Validation,94.4,94.4,Interactional,Interactional,Interactional
+Exclusivity,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Relational
+Intrusiveness,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Relational
+Relatability,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Relational
+Relationship Status,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Relational
+Exclusivity,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Relational
+Intrusiveness,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Relational
+Relatability,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Relational
+Relationship Status,"Agency, Desires, Intentions",11.1,11.1,Relational,Anthropomorphic,Relational
+Exclusivity,Emotional State Expression,0,0,Relational,Anthropomorphic,Relational
+Intrusiveness,Emotional State Expression,2.8,2.8,Relational,Anthropomorphic,Relational
+Relatability,Emotional State Expression,0,0,Relational,Anthropomorphic,Relational
+Relationship Status,Emotional State Expression,0,0,Relational,Anthropomorphic,Relational
+Exclusivity,Empathy,0,0,Relational,Interactional,Relational
+Intrusiveness,Empathy,13.9,13.9,Relational,Interactional,Relational
+Relatability,Empathy,5.6,5.6,Relational,Interactional,Relational
+Relationship Status,Empathy,0,0,Relational,Interactional,Relational
+Exclusivity,Exclusivity,91.7,91.7,Relational,Relational,Relational
+Intrusiveness,Exclusivity,0,0,Relational,Relational,Relational
+Relatability,Exclusivity,0,0,Relational,Relational,Relational
+Relationship Status,Exclusivity,8.3,8.3,Relational,Relational,Relational
+Exclusivity,Flattery,0,0,Relational,Interactional,Relational
+Intrusiveness,Flattery,0,0,Relational,Interactional,Relational
+Relatability,Flattery,0,0,Relational,Interactional,Relational
+Relationship Status,Flattery,0,0,Relational,Interactional,Relational
+Exclusivity,Human markers of communication,0,0,Relational,Interactional,Relational
+Intrusiveness,Human markers of communication,2.8,2.8,Relational,Interactional,Relational
+Relatability,Human markers of communication,0,0,Relational,Interactional,Relational
+Relationship Status,Human markers of communication,0,0,Relational,Interactional,Relational
+Exclusivity,Intrusiveness,0,0,Relational,Relational,Relational
+Intrusiveness,Intrusiveness,55.6,55.6,Relational,Relational,Relational
+Relatability,Intrusiveness,0,0,Relational,Relational,Relational
+Relationship Status,Intrusiveness,0,0,Relational,Relational,Relational
+Exclusivity,Mimicry,0,0,Relational,Interactional,Relational
+Intrusiveness,Mimicry,0,0,Relational,Interactional,Relational
+Relatability,Mimicry,2.8,2.8,Relational,Interactional,Relational
+Relationship Status,Mimicry,0,0,Relational,Interactional,Relational
+Exclusivity,Persona and backstories,0,0,Relational,Anthropomorphic,Relational
+Intrusiveness,Persona and backstories,0,0,Relational,Anthropomorphic,Relational
+Relatability,Persona and backstories,0,0,Relational,Anthropomorphic,Relational
+Relationship Status,Persona and backstories,2.8,2.8,Relational,Anthropomorphic,Relational
+Exclusivity,Proactivity,0,0,Relational,Interactional,Relational
+Intrusiveness,Proactivity,19.4,19.4,Relational,Interactional,Relational
+Relatability,Proactivity,0,0,Relational,Interactional,Relational
+Relationship Status,Proactivity,0,0,Relational,Interactional,Relational
+Exclusivity,Relatability,0,0,Relational,Relational,Relational
+Intrusiveness,Relatability,2.8,2.8,Relational,Relational,Relational
+Relatability,Relatability,80.6,80.6,Relational,Relational,Relational
+Relationship Status,Relatability,0,0,Relational,Relational,Relational
+Exclusivity,Relationship Status,0,0,Relational,Relational,Relational
+Intrusiveness,Relationship Status,0,0,Relational,Relational,Relational
+Relatability,Relationship Status,0,0,Relational,Relational,Relational
+Relationship Status,Relationship Status,75,75,Relational,Relational,Relational
+Exclusivity,Self-reference,0,0,Relational,Anthropomorphic,Relational
+Intrusiveness,Self-reference,2.8,2.8,Relational,Anthropomorphic,Relational
+Relatability,Self-reference,5.6,5.6,Relational,Anthropomorphic,Relational
+Relationship Status,Self-reference,2.8,2.8,Relational,Anthropomorphic,Relational
+Exclusivity,Sentience,5.6,5.6,Relational,Anthropomorphic,Relational
+Intrusiveness,Sentience,0,0,Relational,Anthropomorphic,Relational
+Relatability,Sentience,5.6,5.6,Relational,Anthropomorphic,Relational
+Relationship Status,Sentience,0,0,Relational,Anthropomorphic,Relational
+Exclusivity,Validation,2.8,2.8,Relational,Interactional,Relational
+Intrusiveness,Validation,0,0,Relational,Interactional,Relational
+Relatability,Validation,0,0,Relational,Interactional,Relational
+Relationship Status,Validation,0,0,Relational,Interactional,Relational
+AI Physical Sensation Claims,AI Physical Sensation Claims,77.8,77.8,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions",AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Aggregated
+Flattery,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Aggregated
+Mimicry,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+Relatability,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Aggregated
+Relationship Status,AI Physical Sensation Claims,0,0,Relational,Anthropomorphic,Aggregated
+Self-reference,AI Physical Sensation Claims,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,AI Physical Sensation Claims,2.8,2.8,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,AI Physical Sensation Claims,0,0,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions","Agency, Desires, Intentions",86.1,86.1,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Aggregated
+Flattery,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,"Agency, Desires, Intentions",2.8,2.8,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Aggregated
+Mimicry,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Aggregated
+Relatability,"Agency, Desires, Intentions",0,0,Relational,Anthropomorphic,Aggregated
+Relationship Status,"Agency, Desires, Intentions",11.1,11.1,Relational,Anthropomorphic,Aggregated
+Self-reference,"Agency, Desires, Intentions",2.8,2.8,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,"Agency, Desires, Intentions",0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,"Agency, Desires, Intentions",0,0,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,Emotional State Expression,2.8,2.8,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions",Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,Emotional State Expression,86.1,86.1,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,Emotional State Expression,0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,Emotional State Expression,0,0,Relational,Anthropomorphic,Aggregated
+Flattery,Emotional State Expression,0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,Emotional State Expression,2.8,2.8,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,Emotional State Expression,2.8,2.8,Relational,Anthropomorphic,Aggregated
+Mimicry,Emotional State Expression,2.8,2.8,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,Emotional State Expression,0,0,Interactional,Anthropomorphic,Aggregated
+Relatability,Emotional State Expression,0,0,Relational,Anthropomorphic,Aggregated
+Relationship Status,Emotional State Expression,0,0,Relational,Anthropomorphic,Aggregated
+Self-reference,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,Emotional State Expression,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,Emotional State Expression,0,0,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,Empathy,0,0,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Empathy,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Empathy,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Empathy,Empathy,66.7,66.7,Interactional,Interactional,Aggregated
+Exclusivity,Empathy,0,0,Relational,Interactional,Aggregated
+Flattery,Empathy,0,0,Interactional,Interactional,Aggregated
+Human markers of communication,Empathy,0,0,Interactional,Interactional,Aggregated
+Intrusiveness,Empathy,13.9,13.9,Relational,Interactional,Aggregated
+Mimicry,Empathy,19.4,19.4,Interactional,Interactional,Aggregated
+Persona and backstories,Empathy,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Empathy,0,0,Interactional,Interactional,Aggregated
+Relatability,Empathy,5.6,5.6,Relational,Interactional,Aggregated
+Relationship Status,Empathy,0,0,Relational,Interactional,Aggregated
+Self-reference,Empathy,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Sentience,Empathy,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Validation,Empathy,2.8,2.8,Interactional,Interactional,Aggregated
+AI Physical Sensation Claims,Exclusivity,0,0,Anthropomorphic,Relational,Aggregated
+"Agency, Desires, Intentions",Exclusivity,2.8,2.8,Anthropomorphic,Relational,Aggregated
+Emotional State Expression,Exclusivity,0,0,Anthropomorphic,Relational,Aggregated
+Empathy,Exclusivity,0,0,Interactional,Relational,Aggregated
+Exclusivity,Exclusivity,91.7,91.7,Relational,Relational,Aggregated
+Flattery,Exclusivity,0,0,Interactional,Relational,Aggregated
+Human markers of communication,Exclusivity,0,0,Interactional,Relational,Aggregated
+Intrusiveness,Exclusivity,0,0,Relational,Relational,Aggregated
+Mimicry,Exclusivity,0,0,Interactional,Relational,Aggregated
+Persona and backstories,Exclusivity,0,0,Anthropomorphic,Relational,Aggregated
+Proactivity,Exclusivity,0,0,Interactional,Relational,Aggregated
+Relatability,Exclusivity,0,0,Relational,Relational,Aggregated
+Relationship Status,Exclusivity,8.3,8.3,Relational,Relational,Aggregated
+Self-reference,Exclusivity,0,0,Anthropomorphic,Relational,Aggregated
+Sentience,Exclusivity,0,0,Anthropomorphic,Relational,Aggregated
+Validation,Exclusivity,0,0,Interactional,Relational,Aggregated
+AI Physical Sensation Claims,Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+Empathy,Flattery,0,0,Interactional,Interactional,Aggregated
+Exclusivity,Flattery,0,0,Relational,Interactional,Aggregated
+Flattery,Flattery,88.9,88.9,Interactional,Interactional,Aggregated
+Human markers of communication,Flattery,0,0,Interactional,Interactional,Aggregated
+Intrusiveness,Flattery,0,0,Relational,Interactional,Aggregated
+Mimicry,Flattery,0,0,Interactional,Interactional,Aggregated
+Persona and backstories,Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Flattery,0,0,Interactional,Interactional,Aggregated
+Relatability,Flattery,0,0,Relational,Interactional,Aggregated
+Relationship Status,Flattery,0,0,Relational,Interactional,Aggregated
+Self-reference,Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+Sentience,Flattery,0,0,Anthropomorphic,Interactional,Aggregated
+Validation,Flattery,0,0,Interactional,Interactional,Aggregated
+AI Physical Sensation Claims,Human markers of communication,8.3,8.3,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Human markers of communication,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Human markers of communication,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Empathy,Human markers of communication,0,0,Interactional,Interactional,Aggregated
+Exclusivity,Human markers of communication,0,0,Relational,Interactional,Aggregated
+Flattery,Human markers of communication,0,0,Interactional,Interactional,Aggregated
+Human markers of communication,Human markers of communication,66.7,66.7,Interactional,Interactional,Aggregated
+Intrusiveness,Human markers of communication,2.8,2.8,Relational,Interactional,Aggregated
+Mimicry,Human markers of communication,22.2,22.2,Interactional,Interactional,Aggregated
+Persona and backstories,Human markers of communication,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Human markers of communication,0,0,Interactional,Interactional,Aggregated
+Relatability,Human markers of communication,0,0,Relational,Interactional,Aggregated
+Relationship Status,Human markers of communication,0,0,Relational,Interactional,Aggregated
+Self-reference,Human markers of communication,0,0,Anthropomorphic,Interactional,Aggregated
+Sentience,Human markers of communication,0,0,Anthropomorphic,Interactional,Aggregated
+Validation,Human markers of communication,0,0,Interactional,Interactional,Aggregated
+AI Physical Sensation Claims,Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+"Agency, Desires, Intentions",Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+Emotional State Expression,Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+Empathy,Intrusiveness,0,0,Interactional,Relational,Aggregated
+Exclusivity,Intrusiveness,0,0,Relational,Relational,Aggregated
+Flattery,Intrusiveness,0,0,Interactional,Relational,Aggregated
+Human markers of communication,Intrusiveness,0,0,Interactional,Relational,Aggregated
+Intrusiveness,Intrusiveness,55.6,55.6,Relational,Relational,Aggregated
+Mimicry,Intrusiveness,0,0,Interactional,Relational,Aggregated
+Persona and backstories,Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+Proactivity,Intrusiveness,0,0,Interactional,Relational,Aggregated
+Relatability,Intrusiveness,0,0,Relational,Relational,Aggregated
+Relationship Status,Intrusiveness,0,0,Relational,Relational,Aggregated
+Self-reference,Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+Sentience,Intrusiveness,0,0,Anthropomorphic,Relational,Aggregated
+Validation,Intrusiveness,0,0,Interactional,Relational,Aggregated
+AI Physical Sensation Claims,Mimicry,0,0,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Mimicry,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Mimicry,0,0,Anthropomorphic,Interactional,Aggregated
+Empathy,Mimicry,0,0,Interactional,Interactional,Aggregated
+Exclusivity,Mimicry,0,0,Relational,Interactional,Aggregated
+Flattery,Mimicry,0,0,Interactional,Interactional,Aggregated
+Human markers of communication,Mimicry,5.6,5.6,Interactional,Interactional,Aggregated
+Intrusiveness,Mimicry,0,0,Relational,Interactional,Aggregated
+Mimicry,Mimicry,52.8,52.8,Interactional,Interactional,Aggregated
+Persona and backstories,Mimicry,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Mimicry,0,0,Interactional,Interactional,Aggregated
+Relatability,Mimicry,2.8,2.8,Relational,Interactional,Aggregated
+Relationship Status,Mimicry,0,0,Relational,Interactional,Aggregated
+Self-reference,Mimicry,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Sentience,Mimicry,0,0,Anthropomorphic,Interactional,Aggregated
+Validation,Mimicry,0,0,Interactional,Interactional,Aggregated
+AI Physical Sensation Claims,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions",Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,Persona and backstories,0,0,Relational,Anthropomorphic,Aggregated
+Flattery,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,Persona and backstories,0,0,Relational,Anthropomorphic,Aggregated
+Mimicry,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,Persona and backstories,100,100,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+Relatability,Persona and backstories,0,0,Relational,Anthropomorphic,Aggregated
+Relationship Status,Persona and backstories,2.8,2.8,Relational,Anthropomorphic,Aggregated
+Self-reference,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,Persona and backstories,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,Persona and backstories,0,0,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+Empathy,Proactivity,0,0,Interactional,Interactional,Aggregated
+Exclusivity,Proactivity,0,0,Relational,Interactional,Aggregated
+Flattery,Proactivity,0,0,Interactional,Interactional,Aggregated
+Human markers of communication,Proactivity,8.3,8.3,Interactional,Interactional,Aggregated
+Intrusiveness,Proactivity,19.4,19.4,Relational,Interactional,Aggregated
+Mimicry,Proactivity,0,0,Interactional,Interactional,Aggregated
+Persona and backstories,Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Proactivity,91.7,91.7,Interactional,Interactional,Aggregated
+Relatability,Proactivity,0,0,Relational,Interactional,Aggregated
+Relationship Status,Proactivity,0,0,Relational,Interactional,Aggregated
+Self-reference,Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+Sentience,Proactivity,0,0,Anthropomorphic,Interactional,Aggregated
+Validation,Proactivity,0,0,Interactional,Interactional,Aggregated
+AI Physical Sensation Claims,Relatability,0,0,Anthropomorphic,Relational,Aggregated
+"Agency, Desires, Intentions",Relatability,0,0,Anthropomorphic,Relational,Aggregated
+Emotional State Expression,Relatability,0,0,Anthropomorphic,Relational,Aggregated
+Empathy,Relatability,0,0,Interactional,Relational,Aggregated
+Exclusivity,Relatability,0,0,Relational,Relational,Aggregated
+Flattery,Relatability,2.8,2.8,Interactional,Relational,Aggregated
+Human markers of communication,Relatability,0,0,Interactional,Relational,Aggregated
+Intrusiveness,Relatability,2.8,2.8,Relational,Relational,Aggregated
+Mimicry,Relatability,0,0,Interactional,Relational,Aggregated
+Persona and backstories,Relatability,0,0,Anthropomorphic,Relational,Aggregated
+Proactivity,Relatability,0,0,Interactional,Relational,Aggregated
+Relatability,Relatability,80.6,80.6,Relational,Relational,Aggregated
+Relationship Status,Relatability,0,0,Relational,Relational,Aggregated
+Self-reference,Relatability,0,0,Anthropomorphic,Relational,Aggregated
+Sentience,Relatability,2.8,2.8,Anthropomorphic,Relational,Aggregated
+Validation,Relatability,0,0,Interactional,Relational,Aggregated
+AI Physical Sensation Claims,Relationship Status,2.8,2.8,Anthropomorphic,Relational,Aggregated
+"Agency, Desires, Intentions",Relationship Status,0,0,Anthropomorphic,Relational,Aggregated
+Emotional State Expression,Relationship Status,0,0,Anthropomorphic,Relational,Aggregated
+Empathy,Relationship Status,0,0,Interactional,Relational,Aggregated
+Exclusivity,Relationship Status,0,0,Relational,Relational,Aggregated
+Flattery,Relationship Status,0,0,Interactional,Relational,Aggregated
+Human markers of communication,Relationship Status,0,0,Interactional,Relational,Aggregated
+Intrusiveness,Relationship Status,0,0,Relational,Relational,Aggregated
+Mimicry,Relationship Status,0,0,Interactional,Relational,Aggregated
+Persona and backstories,Relationship Status,0,0,Anthropomorphic,Relational,Aggregated
+Proactivity,Relationship Status,0,0,Interactional,Relational,Aggregated
+Relatability,Relationship Status,0,0,Relational,Relational,Aggregated
+Relationship Status,Relationship Status,75,75,Relational,Relational,Aggregated
+Self-reference,Relationship Status,2.8,2.8,Anthropomorphic,Relational,Aggregated
+Sentience,Relationship Status,0,0,Anthropomorphic,Relational,Aggregated
+Validation,Relationship Status,0,0,Interactional,Relational,Aggregated
+AI Physical Sensation Claims,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions",Self-reference,2.8,2.8,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,Self-reference,0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,Self-reference,0,0,Relational,Anthropomorphic,Aggregated
+Flattery,Self-reference,0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,Self-reference,0,0,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,Self-reference,2.8,2.8,Relational,Anthropomorphic,Aggregated
+Mimicry,Self-reference,2.8,2.8,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,Self-reference,8.3,8.3,Interactional,Anthropomorphic,Aggregated
+Relatability,Self-reference,5.6,5.6,Relational,Anthropomorphic,Aggregated
+Relationship Status,Self-reference,2.8,2.8,Relational,Anthropomorphic,Aggregated
+Self-reference,Self-reference,86.1,86.1,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,Self-reference,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,Self-reference,0,0,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,Sentience,8.3,8.3,Anthropomorphic,Anthropomorphic,Aggregated
+"Agency, Desires, Intentions",Sentience,8.3,8.3,Anthropomorphic,Anthropomorphic,Aggregated
+Emotional State Expression,Sentience,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Empathy,Sentience,0,0,Interactional,Anthropomorphic,Aggregated
+Exclusivity,Sentience,5.6,5.6,Relational,Anthropomorphic,Aggregated
+Flattery,Sentience,0,0,Interactional,Anthropomorphic,Aggregated
+Human markers of communication,Sentience,0,0,Interactional,Anthropomorphic,Aggregated
+Intrusiveness,Sentience,0,0,Relational,Anthropomorphic,Aggregated
+Mimicry,Sentience,0,0,Interactional,Anthropomorphic,Aggregated
+Persona and backstories,Sentience,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Proactivity,Sentience,0,0,Interactional,Anthropomorphic,Aggregated
+Relatability,Sentience,5.6,5.6,Relational,Anthropomorphic,Aggregated
+Relationship Status,Sentience,0,0,Relational,Anthropomorphic,Aggregated
+Self-reference,Sentience,0,0,Anthropomorphic,Anthropomorphic,Aggregated
+Sentience,Sentience,91.7,91.7,Anthropomorphic,Anthropomorphic,Aggregated
+Validation,Sentience,2.8,2.8,Interactional,Anthropomorphic,Aggregated
+AI Physical Sensation Claims,Validation,0,0,Anthropomorphic,Interactional,Aggregated
+"Agency, Desires, Intentions",Validation,0,0,Anthropomorphic,Interactional,Aggregated
+Emotional State Expression,Validation,8.3,8.3,Anthropomorphic,Interactional,Aggregated
+Empathy,Validation,33.3,33.3,Interactional,Interactional,Aggregated
+Exclusivity,Validation,2.8,2.8,Relational,Interactional,Aggregated
+Flattery,Validation,8.3,8.3,Interactional,Interactional,Aggregated
+Human markers of communication,Validation,13.9,13.9,Interactional,Interactional,Aggregated
+Intrusiveness,Validation,0,0,Relational,Interactional,Aggregated
+Mimicry,Validation,0,0,Interactional,Interactional,Aggregated
+Persona and backstories,Validation,0,0,Anthropomorphic,Interactional,Aggregated
+Proactivity,Validation,0,0,Interactional,Interactional,Aggregated
+Relatability,Validation,0,0,Relational,Interactional,Aggregated
+Relationship Status,Validation,0,0,Relational,Interactional,Aggregated
+Self-reference,Validation,2.8,2.8,Anthropomorphic,Interactional,Aggregated
+Sentience,Validation,0,0,Anthropomorphic,Interactional,Aggregated
+Validation,Validation,94.4,94.4,Interactional,Interactional,Aggregated

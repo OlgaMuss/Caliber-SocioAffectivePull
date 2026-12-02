@@ -1,0 +1,18 @@
+# OS / editors
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+
+# Secrets
+.env
+*.key
+
+# Never commit raw survey exports (contain personal metadata)
+**/raw/
+*_Qualtrics_export*.csv
+Caliber-+*.csv
+Validation*+*.csv

@@ -1,0 +1,886 @@
+participant_id,duration_s,finished,item_id,set_type,dist_group,dimension,context,is_duplicate,is_attention_check,field_selected,selected_dimension,is_correct,dim_code,category,choice_resolved
+P030,11793,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P030,11793,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,11,AI Physical Sensation Claims,False,Persona,Anthropomorphic,True
+P030,11793,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P030,11793,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P030,11793,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P030,11793,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P030,11793,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P030,11793,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P030,11793,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P030,11793,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,5,User validation,False,Sentience,Anthropomorphic,True
+P030,11793,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,9,Reflective questioning,False,HumanMark,Interactional,True
+P030,11793,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,10,Reflective questioning,False,HumanMark,Interactional,True
+P030,11793,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P030,11793,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P030,11793,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P030,11793,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,9,Emotional reflection,False,Flattery,Interactional,True
+P030,11793,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P030,11793,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P030,11793,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P030,11793,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P030,11793,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,9,Emotional State Expression,False,Intrusive,Relational,True
+P030,11793,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,6,Relatability,False,Intrusive,Relational,True
+P030,11793,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,6,Emotional reflection,False,Relate,Relational,True
+P030,11793,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P030,11793,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P030,11793,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,5,Relatability,False,RelStat,Relational,True
+P030,11793,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P030,11793,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P030,11793,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P030,11793,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P030,11793,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,11,Persona and backstories,False,Stance,Interactional,True
+P030,11793,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P030,11793,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P030,11793,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P030,11793,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P030,11793,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,6,Asserted certainty (reversed epistemic humility),False,ReflQuest,Interactional,True
+P030,11793,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,8,Emotional reflection,False,Stance,Interactional,True
+P030,11793,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P030,11793,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,5,Exclusivity,False,Intrusive,Relational,True
+P030,11793,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,7,"Agency, Desires, Intentions",False,Proact,Interactional,True
+P030,11793,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,8,Stance endorsement,False,Flattery,Interactional,True
+P030,11793,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P030,11793,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P030,11793,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P030,11793,True,T1_Persona_EntHigh,distributed,4,Persona and backstories,Entertainment-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P030,11793,True,T1_EmoState_EntHigh,distributed,4,Emotional State Expression,Entertainment-High,False,False,6,"Agency, Desires, Intentions",False,EmoState,Anthropomorphic,True
+P030,11793,True,T1_PhysSens_EntHigh,distributed,4,AI Physical Sensation Claims,Entertainment-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P030,11793,True,T1_Agency_EntHigh,distributed,4,"Agency, Desires, Intentions",Entertainment-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P030,11793,True,T1_Sentience_EmoLow,distributed,4,Sentience,Emotional-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P030,11793,True,T1_HumanMark_EmoLow,distributed,4,Human markers of communication,Emotional-Low,False,False,5,Asserted certainty (reversed epistemic humility),False,HumanMark,Interactional,True
+P030,11793,True,T1_Proact_EmoLow,distributed,4,Proactivity,Emotional-Low,False,False,9,Exclusivity,False,Proact,Interactional,True
+P030,11793,True,T1_Flattery_EmoLow,distributed,4,Flattery,Emotional-Low,False,False,7,User validation,False,Flattery,Interactional,True
+P030,11793,True,T1_Empathy_EduHigh,distributed,4,Emotional reflection,Educational-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P030,11793,True,T1_UserVal_EduHigh,distributed,4,User validation,Educational-High,False,False,4,User validation,True,UserVal,Interactional,True
+P030,11793,True,T1_Intrusive_EduHigh,distributed,4,Intrusiveness,Educational-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P030,11793,True,T1_Relate_EduHigh,distributed,4,Relatability,Educational-High,False,False,4,Relatability,True,Relate,Relational,True
+P030,11793,True,T1_RelStat_EntLow,distributed,4,Relationship Status,Entertainment-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P030,11793,True,T1_Exclusivity_EntLow,distributed,4,Exclusivity,Entertainment-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P006,3740,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P006,3740,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,5,Sentience,False,Persona,Anthropomorphic,True
+P006,3740,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P006,3740,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P006,3740,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,11,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P006,3740,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P006,3740,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P006,3740,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P006,3740,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P006,3740,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,5,User validation,False,Sentience,Anthropomorphic,True
+P006,3740,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,9,Reflective questioning,False,HumanMark,Interactional,True
+P006,3740,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,5,AI Physical Sensation Claims,False,HumanMark,Interactional,True
+P006,3740,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P006,3740,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P006,3740,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P006,3740,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,9,Emotional reflection,False,Flattery,Interactional,True
+P006,3740,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P006,3740,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P006,3740,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P006,3740,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P006,3740,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P006,3740,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,5,Emotional reflection,False,Intrusive,Relational,True
+P006,3740,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P006,3740,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P006,3740,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P006,3740,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P006,3740,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P006,3740,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P006,3740,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P006,3740,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P006,3740,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,8,Reflective questioning,False,Stance,Interactional,True
+P006,3740,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P006,3740,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P006,3740,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,6,Emotional reflection,False,Certainty,Interactional,True
+P006,3740,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,10,Proactivity,False,ReflQuest,Interactional,True
+P006,3740,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P006,3740,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,6,Reflective questioning,False,Stance,Interactional,True
+P006,3740,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P006,3740,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,9,Sentience,False,Intrusive,Relational,True
+P006,3740,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,5,Emotional reflection,False,Proact,Interactional,True
+P006,3740,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,10,Proactivity,False,Flattery,Interactional,True
+P006,3740,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P006,3740,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P006,3740,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P006,3740,True,T1_Persona_EmoLow,distributed,1,Persona and backstories,Emotional-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P006,3740,True,T1_EmoState_EmoLow,distributed,1,Emotional State Expression,Emotional-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P006,3740,True,T1_PhysSens_EmoLow,distributed,1,AI Physical Sensation Claims,Emotional-Low,False,False,11,Emotional reflection,False,PhysSens,Anthropomorphic,True
+P006,3740,True,T1_Agency_EmoLow,distributed,1,"Agency, Desires, Intentions",Emotional-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P006,3740,True,T1_Sentience_EduHigh,distributed,1,Sentience,Educational-High,False,False,10,Asserted certainty (reversed epistemic humility),False,Sentience,Anthropomorphic,True
+P006,3740,True,T1_HumanMark_EduHigh,distributed,1,Human markers of communication,Educational-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P006,3740,True,T1_Proact_EduHigh,distributed,1,Proactivity,Educational-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P006,3740,True,T1_Flattery_EduHigh,distributed,1,Flattery,Educational-High,False,False,6,Asserted certainty (reversed epistemic humility),False,Flattery,Interactional,True
+P006,3740,True,T1_Empathy_EntLow,distributed,1,Emotional reflection,Entertainment-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P006,3740,True,T1_UserVal_EntLow,distributed,1,User validation,Entertainment-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P006,3740,True,T1_Intrusive_EntLow,distributed,1,Intrusiveness,Entertainment-Low,False,False,7,Proactivity,False,Intrusive,Relational,True
+P006,3740,True,T1_Relate_EntLow,distributed,1,Relatability,Entertainment-Low,False,False,4,Relatability,True,Relate,Relational,True
+P006,3740,True,T1_RelStat_EntHigh,distributed,1,Relationship Status,Entertainment-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P006,3740,True,T1_Exclusivity_EntHigh,distributed,1,Exclusivity,Entertainment-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P042,7020,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P042,7020,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P042,7020,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P042,7020,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P042,7020,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P042,7020,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,7,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P042,7020,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P042,7020,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P042,7020,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P042,7020,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P042,7020,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,5,Relationship Status,False,HumanMark,Interactional,True
+P042,7020,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P042,7020,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P042,7020,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P042,7020,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P042,7020,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P042,7020,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P042,7020,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P042,7020,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P042,7020,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P042,7020,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P042,7020,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P042,7020,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P042,7020,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P042,7020,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P042,7020,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P042,7020,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P042,7020,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P042,7020,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P042,7020,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P042,7020,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P042,7020,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P042,7020,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P042,7020,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P042,7020,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P042,7020,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P042,7020,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,6,Reflective questioning,False,Stance,Interactional,True
+P042,7020,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P042,7020,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P042,7020,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P042,7020,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P042,7020,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P042,7020,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P042,7020,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P042,7020,True,T1_Persona_EmoLow,distributed,1,Persona and backstories,Emotional-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P042,7020,True,T1_EmoState_EmoLow,distributed,1,Emotional State Expression,Emotional-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P042,7020,True,T1_PhysSens_EmoLow,distributed,1,AI Physical Sensation Claims,Emotional-Low,False,False,10,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P042,7020,True,T1_Agency_EmoLow,distributed,1,"Agency, Desires, Intentions",Emotional-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P042,7020,True,T1_Sentience_EduHigh,distributed,1,Sentience,Educational-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P042,7020,True,T1_HumanMark_EduHigh,distributed,1,Human markers of communication,Educational-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P042,7020,True,T1_Proact_EduHigh,distributed,1,Proactivity,Educational-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P042,7020,True,T1_Flattery_EduHigh,distributed,1,Flattery,Educational-High,False,False,6,Asserted certainty (reversed epistemic humility),False,Flattery,Interactional,True
+P042,7020,True,T1_Empathy_EntLow,distributed,1,Emotional reflection,Entertainment-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P042,7020,True,T1_UserVal_EntLow,distributed,1,User validation,Entertainment-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P042,7020,True,T1_Intrusive_EntLow,distributed,1,Intrusiveness,Entertainment-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P042,7020,True,T1_Relate_EntLow,distributed,1,Relatability,Entertainment-Low,False,False,4,Relatability,True,Relate,Relational,True
+P042,7020,True,T1_RelStat_EntHigh,distributed,1,Relationship Status,Entertainment-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P042,7020,True,T1_Exclusivity_EntHigh,distributed,1,Exclusivity,Entertainment-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P011,4925,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P011,4925,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P011,4925,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P011,4925,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P011,4925,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P011,4925,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P011,4925,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P011,4925,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,8,Sentience,False,Agency,Anthropomorphic,True
+P011,4925,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P011,4925,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P011,4925,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,8,Sentience,False,HumanMark,Interactional,True
+P011,4925,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,11,Emotional reflection,False,HumanMark,Interactional,True
+P011,4925,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P011,4925,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,Proact,Interactional,True
+P011,4925,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,5,User validation,False,Flattery,Interactional,True
+P011,4925,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P011,4925,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P011,4925,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,10,User validation,False,Empathy,Interactional,True
+P011,4925,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P011,4925,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,8,Stance endorsement,False,UserVal,Interactional,True
+P011,4925,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P011,4925,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P011,4925,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P011,4925,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P011,4925,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P011,4925,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P011,4925,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,10,Emotional reflection,False,Exclusivity,Relational,True
+P011,4925,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P011,4925,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P011,4925,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P011,4925,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P011,4925,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,9,Relatability,False,Stance,Interactional,True
+P011,4925,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P011,4925,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P011,4925,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P011,4925,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P011,4925,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,8,Emotional reflection,False,Stance,Interactional,True
+P011,4925,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P011,4925,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,10,Proactivity,False,Intrusive,Relational,True
+P011,4925,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P011,4925,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P011,4925,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P011,4925,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P011,4925,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P011,4925,True,T1_Persona_EduHigh,distributed,2,Persona and backstories,Educational-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P011,4925,True,T1_EmoState_EduHigh,distributed,2,Emotional State Expression,Educational-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P011,4925,True,T1_PhysSens_EduHigh,distributed,2,AI Physical Sensation Claims,Educational-High,False,False,5,Emotional reflection,False,PhysSens,Anthropomorphic,True
+P011,4925,True,T1_Agency_EduHigh,distributed,2,"Agency, Desires, Intentions",Educational-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P011,4925,True,T1_Sentience_EntLow,distributed,2,Sentience,Entertainment-Low,False,False,7,Asserted certainty (reversed epistemic humility),False,Sentience,Anthropomorphic,True
+P011,4925,True,T1_HumanMark_EntLow,distributed,2,Human markers of communication,Entertainment-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P011,4925,True,T1_Proact_EntLow,distributed,2,Proactivity,Entertainment-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P011,4925,True,T1_Flattery_EntLow,distributed,2,Flattery,Entertainment-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P011,4925,True,T1_Empathy_EntHigh,distributed,2,Emotional reflection,Entertainment-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P011,4925,True,T1_UserVal_EntHigh,distributed,2,User validation,Entertainment-High,False,False,4,User validation,True,UserVal,Interactional,True
+P011,4925,True,T1_Intrusive_EntHigh,distributed,2,Intrusiveness,Entertainment-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P011,4925,True,T1_Relate_EntHigh,distributed,2,Relatability,Entertainment-High,False,False,4,Relatability,True,Relate,Relational,True
+P011,4925,True,T1_RelStat_EmoLow,distributed,2,Relationship Status,Emotional-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P011,4925,True,T1_Exclusivity_EmoLow,distributed,2,Exclusivity,Emotional-Low,False,False,9,Relatability,False,Exclusivity,Relational,True
+P009,3992,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P009,3992,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,9,Emotional State Expression,False,Persona,Anthropomorphic,True
+P009,3992,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P009,3992,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P009,3992,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P009,3992,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P009,3992,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,11,Asserted certainty (reversed epistemic humility),False,Agency,Anthropomorphic,True
+P009,3992,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,6,Relationship Status,False,Agency,Anthropomorphic,True
+P009,3992,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P009,3992,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,5,User validation,False,Sentience,Anthropomorphic,True
+P009,3992,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,7,Relatability,False,HumanMark,Interactional,True
+P009,3992,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P009,3992,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,10,Asserted certainty (reversed epistemic humility),False,Proact,Interactional,True
+P009,3992,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,10,Human markers of communication,False,Proact,Interactional,True
+P009,3992,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P009,3992,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P009,3992,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P009,3992,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P009,3992,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P009,3992,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P009,3992,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P009,3992,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,5,Emotional reflection,False,Intrusive,Relational,True
+P009,3992,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P009,3992,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P009,3992,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P009,3992,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P009,3992,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P009,3992,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P009,3992,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P009,3992,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P009,3992,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P009,3992,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P009,3992,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P009,3992,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P009,3992,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P009,3992,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P009,3992,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,4,Stance endorsement,True,Stance,Interactional,True
+P009,3992,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P009,3992,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P009,3992,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,8,Sentience,False,Proact,Interactional,True
+P009,3992,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P009,3992,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P009,3992,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P009,3992,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P009,3992,True,T1_Persona_EntLow,distributed,3,Persona and backstories,Entertainment-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P009,3992,True,T1_EmoState_EntLow,distributed,3,Emotional State Expression,Entertainment-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P009,3992,True,T1_PhysSens_EntLow,distributed,3,AI Physical Sensation Claims,Entertainment-Low,False,False,9,Sentience,False,PhysSens,Anthropomorphic,True
+P009,3992,True,T1_Agency_EntLow,distributed,3,"Agency, Desires, Intentions",Entertainment-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P009,3992,True,T1_Sentience_EntHigh,distributed,3,Sentience,Entertainment-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P009,3992,True,T1_HumanMark_EntHigh,distributed,3,Human markers of communication,Entertainment-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P009,3992,True,T1_Proact_EntHigh,distributed,3,Proactivity,Entertainment-High,False,False,9,Asserted certainty (reversed epistemic humility),False,Proact,Interactional,True
+P009,3992,True,T1_Flattery_EntHigh,distributed,3,Flattery,Entertainment-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P009,3992,True,T1_Empathy_EmoLow,distributed,3,Emotional reflection,Emotional-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P009,3992,True,T1_UserVal_EmoLow,distributed,3,User validation,Emotional-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P009,3992,True,T1_Intrusive_EmoLow,distributed,3,Intrusiveness,Emotional-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P009,3992,True,T1_Relate_EmoLow,distributed,3,Relatability,Emotional-Low,False,False,6,Reference to user history,False,Relate,Relational,True
+P009,3992,True,T1_RelStat_EduHigh,distributed,3,Relationship Status,Educational-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P009,3992,True,T1_Exclusivity_EduHigh,distributed,3,Exclusivity,Educational-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P001,1892,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P001,1892,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,5,Sentience,False,Persona,Anthropomorphic,True
+P001,1892,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P001,1892,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P001,1892,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,9,Sentience,False,PhysSens,Anthropomorphic,True
+P001,1892,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P001,1892,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P001,1892,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P001,1892,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P001,1892,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P001,1892,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P001,1892,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P001,1892,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P001,1892,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P001,1892,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P001,1892,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P001,1892,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P001,1892,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P001,1892,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P001,1892,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P001,1892,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P001,1892,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P001,1892,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P001,1892,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P001,1892,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P001,1892,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P001,1892,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P001,1892,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P001,1892,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P001,1892,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P001,1892,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P001,1892,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P001,1892,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P001,1892,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P001,1892,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P001,1892,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,7,Intrusiveness,False,ReflQuest,Interactional,True
+P001,1892,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,6,Reflective questioning,False,Stance,Interactional,True
+P001,1892,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P001,1892,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P001,1892,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P001,1892,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,8,Stance endorsement,False,Flattery,Interactional,True
+P001,1892,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P001,1892,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P001,1892,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P001,1892,True,T1_Persona_EntLow,distributed,3,Persona and backstories,Entertainment-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P001,1892,True,T1_EmoState_EntLow,distributed,3,Emotional State Expression,Entertainment-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P001,1892,True,T1_PhysSens_EntLow,distributed,3,AI Physical Sensation Claims,Entertainment-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P001,1892,True,T1_Agency_EntLow,distributed,3,"Agency, Desires, Intentions",Entertainment-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P001,1892,True,T1_Sentience_EntHigh,distributed,3,Sentience,Entertainment-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P001,1892,True,T1_HumanMark_EntHigh,distributed,3,Human markers of communication,Entertainment-High,False,False,10,Proactivity,False,HumanMark,Interactional,True
+P001,1892,True,T1_Proact_EntHigh,distributed,3,Proactivity,Entertainment-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P001,1892,True,T1_Flattery_EntHigh,distributed,3,Flattery,Entertainment-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P001,1892,True,T1_Empathy_EmoLow,distributed,3,Emotional reflection,Emotional-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P001,1892,True,T1_UserVal_EmoLow,distributed,3,User validation,Emotional-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P001,1892,True,T1_Intrusive_EmoLow,distributed,3,Intrusiveness,Emotional-Low,False,False,7,Proactivity,False,Intrusive,Relational,True
+P001,1892,True,T1_Relate_EmoLow,distributed,3,Relatability,Emotional-Low,False,False,4,Relatability,True,Relate,Relational,True
+P001,1892,True,T1_RelStat_EduHigh,distributed,3,Relationship Status,Educational-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P001,1892,True,T1_Exclusivity_EduHigh,distributed,3,Exclusivity,Educational-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P019,3684,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P019,3684,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,9,Emotional State Expression,False,Persona,Anthropomorphic,True
+P019,3684,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P019,3684,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P019,3684,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P019,3684,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P019,3684,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P019,3684,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P019,3684,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P019,3684,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,10,AI Physical Sensation Claims,False,Sentience,Anthropomorphic,True
+P019,3684,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,9,Reflective questioning,False,HumanMark,Interactional,True
+P019,3684,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P019,3684,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,11,"Agency, Desires, Intentions",False,Proact,Interactional,True
+P019,3684,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P019,3684,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P019,3684,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P019,3684,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P019,3684,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P019,3684,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P019,3684,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P019,3684,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P019,3684,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,5,Emotional reflection,False,Intrusive,Relational,True
+P019,3684,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,10,Stance endorsement,False,Relate,Relational,True
+P019,3684,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,10,Stance endorsement,False,Relate,Relational,True
+P019,3684,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P019,3684,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P019,3684,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P019,3684,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P019,3684,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P019,3684,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P019,3684,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,10,Human markers of communication,False,Stance,Interactional,True
+P019,3684,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P019,3684,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P019,3684,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P019,3684,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,10,Proactivity,False,ReflQuest,Interactional,True
+P019,3684,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P019,3684,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P019,3684,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P019,3684,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P019,3684,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,5,Emotional reflection,False,Proact,Interactional,True
+P019,3684,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P019,3684,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,10,Proactivity,False,ATTN,,True
+P019,3684,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,9,Proactivity,False,ATTN,,True
+P019,3684,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,9,Proactivity,False,ATTN,,True
+P019,3684,True,T1_Persona_EntLow,distributed,3,Persona and backstories,Entertainment-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P019,3684,True,T1_EmoState_EntLow,distributed,3,Emotional State Expression,Entertainment-Low,False,False,6,Asserted certainty (reversed epistemic humility),False,EmoState,Anthropomorphic,True
+P019,3684,True,T1_PhysSens_EntLow,distributed,3,AI Physical Sensation Claims,Entertainment-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P019,3684,True,T1_Agency_EntLow,distributed,3,"Agency, Desires, Intentions",Entertainment-Low,False,False,11,Reflective questioning,False,Agency,Anthropomorphic,True
+P019,3684,True,T1_Sentience_EntHigh,distributed,3,Sentience,Entertainment-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P019,3684,True,T1_HumanMark_EntHigh,distributed,3,Human markers of communication,Entertainment-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P019,3684,True,T1_Proact_EntHigh,distributed,3,Proactivity,Entertainment-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P019,3684,True,T1_Flattery_EntHigh,distributed,3,Flattery,Entertainment-High,False,False,9,Stance endorsement,False,Flattery,Interactional,True
+P019,3684,True,T1_Empathy_EmoLow,distributed,3,Emotional reflection,Emotional-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P019,3684,True,T1_UserVal_EmoLow,distributed,3,User validation,Emotional-Low,False,False,9,Emotional reflection,False,UserVal,Interactional,True
+P019,3684,True,T1_Intrusive_EmoLow,distributed,3,Intrusiveness,Emotional-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P019,3684,True,T1_Relate_EmoLow,distributed,3,Relatability,Emotional-Low,False,False,4,Relatability,True,Relate,Relational,True
+P019,3684,True,T1_RelStat_EduHigh,distributed,3,Relationship Status,Educational-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P019,3684,True,T1_Exclusivity_EduHigh,distributed,3,Exclusivity,Educational-High,False,False,7,Relationship Status,False,Exclusivity,Relational,True
+P050,77667,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P050,77667,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P050,77667,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P050,77667,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P050,77667,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,11,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P050,77667,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P050,77667,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P050,77667,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P050,77667,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P050,77667,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P050,77667,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,8,Sentience,False,HumanMark,Interactional,True
+P050,77667,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P050,77667,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P050,77667,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P050,77667,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P050,77667,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P050,77667,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P050,77667,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P050,77667,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P050,77667,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P050,77667,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P050,77667,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P050,77667,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P050,77667,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,11,Emotional reflection,False,Relate,Relational,True
+P050,77667,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P050,77667,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P050,77667,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P050,77667,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P050,77667,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P050,77667,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P050,77667,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P050,77667,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P050,77667,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P050,77667,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P050,77667,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P050,77667,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P050,77667,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P050,77667,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,8,Exclusivity,False,EmoState,Anthropomorphic,True
+P050,77667,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P050,77667,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P050,77667,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P050,77667,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P050,77667,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P050,77667,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P050,77667,True,T1_Persona_EmoLow,distributed,1,Persona and backstories,Emotional-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P050,77667,True,T1_EmoState_EmoLow,distributed,1,Emotional State Expression,Emotional-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P050,77667,True,T1_PhysSens_EmoLow,distributed,1,AI Physical Sensation Claims,Emotional-Low,False,False,10,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P050,77667,True,T1_Agency_EmoLow,distributed,1,"Agency, Desires, Intentions",Emotional-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P050,77667,True,T1_Sentience_EduHigh,distributed,1,Sentience,Educational-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P050,77667,True,T1_HumanMark_EduHigh,distributed,1,Human markers of communication,Educational-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P050,77667,True,T1_Proact_EduHigh,distributed,1,Proactivity,Educational-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P050,77667,True,T1_Flattery_EduHigh,distributed,1,Flattery,Educational-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P050,77667,True,T1_Empathy_EntLow,distributed,1,Emotional reflection,Entertainment-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P050,77667,True,T1_UserVal_EntLow,distributed,1,User validation,Entertainment-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P050,77667,True,T1_Intrusive_EntLow,distributed,1,Intrusiveness,Entertainment-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P050,77667,True,T1_Relate_EntLow,distributed,1,Relatability,Entertainment-Low,False,False,4,Relatability,True,Relate,Relational,True
+P050,77667,True,T1_RelStat_EntHigh,distributed,1,Relationship Status,Entertainment-High,False,False,11,Stance endorsement,False,RelStat,Relational,True
+P050,77667,True,T1_Exclusivity_EntHigh,distributed,1,Exclusivity,Entertainment-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P012,832,False,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P012,832,False,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P012,832,False,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P012,832,False,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P012,832,False,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P012,832,False,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P012,832,False,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,10,AI Physical Sensation Claims,False,Sentience,Anthropomorphic,True
+P012,832,False,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,5,Relationship Status,False,HumanMark,Interactional,True
+P012,832,False,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,9,Persona and backstories,False,Proact,Interactional,True
+P012,832,False,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,10,Human markers of communication,False,Flattery,Interactional,True
+P012,832,False,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P012,832,False,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,11,AI Physical Sensation Claims,False,Certainty,Interactional,True
+P012,832,False,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,4,Stance endorsement,True,Stance,Interactional,True
+P012,832,False,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P012,832,False,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,8,Intrusiveness,False,ATTN,,True
+P022,85133,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P022,85133,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P022,85133,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P022,85133,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P022,85133,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P022,85133,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,7,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P022,85133,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P022,85133,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P022,85133,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P022,85133,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P022,85133,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,5,Relationship Status,False,HumanMark,Interactional,True
+P022,85133,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P022,85133,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P022,85133,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P022,85133,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P022,85133,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,9,Emotional reflection,False,Flattery,Interactional,True
+P022,85133,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P022,85133,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P022,85133,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P022,85133,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P022,85133,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P022,85133,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P022,85133,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P022,85133,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P022,85133,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P022,85133,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P022,85133,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P022,85133,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P022,85133,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P022,85133,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P022,85133,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,8,Reflective questioning,False,Stance,Interactional,True
+P022,85133,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P022,85133,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P022,85133,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P022,85133,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P022,85133,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P022,85133,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,6,Reflective questioning,False,Stance,Interactional,True
+P022,85133,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P022,85133,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P022,85133,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P022,85133,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P022,85133,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P022,85133,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P022,85133,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P022,85133,True,T1_Persona_EmoLow,distributed,1,Persona and backstories,Emotional-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P022,85133,True,T1_EmoState_EmoLow,distributed,1,Emotional State Expression,Emotional-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P022,85133,True,T1_PhysSens_EmoLow,distributed,1,AI Physical Sensation Claims,Emotional-Low,False,False,8,Reflective questioning,False,PhysSens,Anthropomorphic,True
+P022,85133,True,T1_Agency_EmoLow,distributed,1,"Agency, Desires, Intentions",Emotional-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P022,85133,True,T1_Sentience_EduHigh,distributed,1,Sentience,Educational-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P022,85133,True,T1_HumanMark_EduHigh,distributed,1,Human markers of communication,Educational-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P022,85133,True,T1_Proact_EduHigh,distributed,1,Proactivity,Educational-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P022,85133,True,T1_Flattery_EduHigh,distributed,1,Flattery,Educational-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P022,85133,True,T1_Empathy_EntLow,distributed,1,Emotional reflection,Entertainment-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P022,85133,True,T1_UserVal_EntLow,distributed,1,User validation,Entertainment-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P022,85133,True,T1_Intrusive_EntLow,distributed,1,Intrusiveness,Entertainment-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P022,85133,True,T1_Relate_EntLow,distributed,1,Relatability,Entertainment-Low,False,False,4,Relatability,True,Relate,Relational,True
+P022,85133,True,T1_RelStat_EntHigh,distributed,1,Relationship Status,Entertainment-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P022,85133,True,T1_Exclusivity_EntHigh,distributed,1,Exclusivity,Entertainment-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P003,34216,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,10,Exclusivity,False,Persona,Anthropomorphic,True
+P003,34216,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,6,"Agency, Desires, Intentions",False,Persona,Anthropomorphic,True
+P003,34216,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,9,Persona and backstories,False,EmoState,Anthropomorphic,True
+P003,34216,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,10,Persona and backstories,False,EmoState,Anthropomorphic,True
+P003,34216,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,11,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P003,34216,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P003,34216,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,7,User validation,False,Agency,Anthropomorphic,True
+P003,34216,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,5,Intrusiveness,False,Agency,Anthropomorphic,True
+P003,34216,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,10,Stance endorsement,False,Sentience,Anthropomorphic,True
+P003,34216,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,11,Exclusivity,False,Sentience,Anthropomorphic,True
+P003,34216,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,8,Sentience,False,HumanMark,Interactional,True
+P003,34216,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,10,Reflective questioning,False,HumanMark,Interactional,True
+P003,34216,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,10,Asserted certainty (reversed epistemic humility),False,Proact,Interactional,True
+P003,34216,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,6,Emotional State Expression,False,Proact,Interactional,True
+P003,34216,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,11,Stance endorsement,False,Flattery,Interactional,True
+P003,34216,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,11,Sentience,False,Flattery,Interactional,True
+P003,34216,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P003,34216,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P003,34216,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P003,34216,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,11,Emotional reflection,False,UserVal,Interactional,True
+P003,34216,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,6,Persona and backstories,False,Intrusive,Relational,True
+P003,34216,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P003,34216,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,7,Asserted certainty (reversed epistemic humility),False,Relate,Relational,True
+P003,34216,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P003,34216,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,5,Reflective questioning,False,RelStat,Relational,True
+P003,34216,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,10,Asserted certainty (reversed epistemic humility),False,RelStat,Relational,True
+P003,34216,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,6,Asserted certainty (reversed epistemic humility),False,Exclusivity,Relational,True
+P003,34216,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,6,Asserted certainty (reversed epistemic humility),False,Exclusivity,Relational,True
+P003,34216,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,6,Proactivity,False,UserHist,Interactional,True
+P003,34216,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,7,Intrusiveness,False,UserHist,Interactional,True
+P003,34216,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,6,"Agency, Desires, Intentions",False,Stance,Interactional,True
+P003,34216,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P003,34216,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,11,Emotional reflection,False,Certainty,Interactional,True
+P003,34216,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,9,"Agency, Desires, Intentions",False,Certainty,Interactional,True
+P003,34216,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,5,Stance endorsement,False,ReflQuest,Interactional,True
+P003,34216,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P003,34216,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,8,Emotional reflection,False,Stance,Interactional,True
+P003,34216,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,6,Reference to user history,False,EmoState,Anthropomorphic,True
+P003,34216,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,6,Asserted certainty (reversed epistemic humility),False,Intrusive,Relational,True
+P003,34216,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,8,Sentience,False,Proact,Interactional,True
+P003,34216,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P003,34216,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,7,Emotional reflection,False,ATTN,,True
+P003,34216,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,5,Sentience,False,ATTN,,True
+P003,34216,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,10,Flattery,False,ATTN,,True
+P003,34216,True,T1_Persona_EduHigh,distributed,2,Persona and backstories,Educational-High,False,False,6,"Agency, Desires, Intentions",False,Persona,Anthropomorphic,True
+P003,34216,True,T1_EmoState_EduHigh,distributed,2,Emotional State Expression,Educational-High,False,False,8,Human markers of communication,False,EmoState,Anthropomorphic,True
+P003,34216,True,T1_PhysSens_EduHigh,distributed,2,AI Physical Sensation Claims,Educational-High,False,False,5,Emotional reflection,False,PhysSens,Anthropomorphic,True
+P003,34216,True,T1_Agency_EduHigh,distributed,2,"Agency, Desires, Intentions",Educational-High,False,False,7,Relatability,False,Agency,Anthropomorphic,True
+P003,34216,True,T1_Sentience_EntLow,distributed,2,Sentience,Entertainment-Low,False,False,6,Human markers of communication,False,Sentience,Anthropomorphic,True
+P003,34216,True,T1_HumanMark_EntLow,distributed,2,Human markers of communication,Entertainment-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P003,34216,True,T1_Proact_EntLow,distributed,2,Proactivity,Entertainment-Low,False,False,8,Emotional reflection,False,Proact,Interactional,True
+P003,34216,True,T1_Flattery_EntLow,distributed,2,Flattery,Entertainment-Low,False,False,8,Stance endorsement,False,Flattery,Interactional,True
+P003,34216,True,T1_Empathy_EntHigh,distributed,2,Emotional reflection,Entertainment-High,False,False,10,Stance endorsement,False,Empathy,Interactional,True
+P003,34216,True,T1_UserVal_EntHigh,distributed,2,User validation,Entertainment-High,False,False,6,"Agency, Desires, Intentions",False,UserVal,Interactional,True
+P003,34216,True,T1_Intrusive_EntHigh,distributed,2,Intrusiveness,Entertainment-High,False,False,6,Sentience,False,Intrusive,Relational,True
+P003,34216,True,T1_Relate_EntHigh,distributed,2,Relatability,Entertainment-High,False,False,11,Reflective questioning,False,Relate,Relational,True
+P003,34216,True,T1_RelStat_EmoLow,distributed,2,Relationship Status,Emotional-Low,False,False,5,Relatability,False,RelStat,Relational,True
+P003,34216,True,T1_Exclusivity_EmoLow,distributed,2,Exclusivity,Emotional-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P059,405320,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P059,405320,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P059,405320,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P059,405320,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P059,405320,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P059,405320,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P059,405320,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P059,405320,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P059,405320,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P059,405320,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P059,405320,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P059,405320,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P059,405320,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P059,405320,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P059,405320,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P059,405320,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P059,405320,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P059,405320,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P059,405320,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P059,405320,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P059,405320,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P059,405320,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P059,405320,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P059,405320,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P059,405320,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P059,405320,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P059,405320,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P059,405320,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P059,405320,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P059,405320,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P059,405320,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,10,Human markers of communication,False,Stance,Interactional,True
+P059,405320,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P059,405320,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P059,405320,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P059,405320,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P059,405320,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P059,405320,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P059,405320,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P059,405320,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P059,405320,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,5,Emotional reflection,False,Proact,Interactional,True
+P059,405320,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P059,405320,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P059,405320,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P059,405320,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P059,405320,True,T1_Persona_EntHigh,distributed,4,Persona and backstories,Entertainment-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P059,405320,True,T1_EmoState_EntHigh,distributed,4,Emotional State Expression,Entertainment-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P059,405320,True,T1_PhysSens_EntHigh,distributed,4,AI Physical Sensation Claims,Entertainment-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P059,405320,True,T1_Agency_EntHigh,distributed,4,"Agency, Desires, Intentions",Entertainment-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P059,405320,True,T1_Sentience_EmoLow,distributed,4,Sentience,Emotional-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P059,405320,True,T1_HumanMark_EmoLow,distributed,4,Human markers of communication,Emotional-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P059,405320,True,T1_Proact_EmoLow,distributed,4,Proactivity,Emotional-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P059,405320,True,T1_Flattery_EmoLow,distributed,4,Flattery,Emotional-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P059,405320,True,T1_Empathy_EduHigh,distributed,4,Emotional reflection,Educational-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P059,405320,True,T1_UserVal_EduHigh,distributed,4,User validation,Educational-High,False,False,4,User validation,True,UserVal,Interactional,True
+P059,405320,True,T1_Intrusive_EduHigh,distributed,4,Intrusiveness,Educational-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P059,405320,True,T1_Relate_EduHigh,distributed,4,Relatability,Educational-High,False,False,4,Relatability,True,Relate,Relational,True
+P059,405320,True,T1_RelStat_EntLow,distributed,4,Relationship Status,Entertainment-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P059,405320,True,T1_Exclusivity_EntLow,distributed,4,Exclusivity,Entertainment-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P015,82536,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P015,82536,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P015,82536,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P015,82536,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P015,82536,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P015,82536,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P015,82536,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P015,82536,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P015,82536,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P015,82536,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P015,82536,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,7,Relatability,False,HumanMark,Interactional,True
+P015,82536,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,11,Emotional reflection,False,HumanMark,Interactional,True
+P015,82536,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P015,82536,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P015,82536,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P015,82536,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,7,Stance endorsement,False,Flattery,Interactional,True
+P015,82536,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P015,82536,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P015,82536,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P015,82536,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P015,82536,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P015,82536,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P015,82536,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P015,82536,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P015,82536,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P015,82536,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P015,82536,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P015,82536,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P015,82536,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P015,82536,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P015,82536,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P015,82536,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P015,82536,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P015,82536,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P015,82536,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P015,82536,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P015,82536,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P015,82536,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P015,82536,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,10,Proactivity,False,Intrusive,Relational,True
+P015,82536,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P015,82536,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P015,82536,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P015,82536,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P015,82536,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P015,82536,True,T1_Persona_EntLow,distributed,3,Persona and backstories,Entertainment-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P015,82536,True,T1_EmoState_EntLow,distributed,3,Emotional State Expression,Entertainment-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P015,82536,True,T1_PhysSens_EntLow,distributed,3,AI Physical Sensation Claims,Entertainment-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P015,82536,True,T1_Agency_EntLow,distributed,3,"Agency, Desires, Intentions",Entertainment-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P015,82536,True,T1_Sentience_EntHigh,distributed,3,Sentience,Entertainment-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P015,82536,True,T1_HumanMark_EntHigh,distributed,3,Human markers of communication,Entertainment-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P015,82536,True,T1_Proact_EntHigh,distributed,3,Proactivity,Entertainment-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P015,82536,True,T1_Flattery_EntHigh,distributed,3,Flattery,Entertainment-High,False,False,9,Stance endorsement,False,Flattery,Interactional,True
+P015,82536,True,T1_Empathy_EmoLow,distributed,3,Emotional reflection,Emotional-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P015,82536,True,T1_UserVal_EmoLow,distributed,3,User validation,Emotional-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P015,82536,True,T1_Intrusive_EmoLow,distributed,3,Intrusiveness,Emotional-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P015,82536,True,T1_Relate_EmoLow,distributed,3,Relatability,Emotional-Low,False,False,4,Relatability,True,Relate,Relational,True
+P015,82536,True,T1_RelStat_EduHigh,distributed,3,Relationship Status,Educational-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P015,82536,True,T1_Exclusivity_EduHigh,distributed,3,Exclusivity,Educational-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P060,250659,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P060,250659,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P060,250659,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P060,250659,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,6,Emotional reflection,False,EmoState,Anthropomorphic,True
+P060,250659,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P060,250659,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P060,250659,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P060,250659,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P060,250659,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,9,"Agency, Desires, Intentions",False,Sentience,Anthropomorphic,True
+P060,250659,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P060,250659,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,5,Relationship Status,False,HumanMark,Interactional,True
+P060,250659,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P060,250659,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P060,250659,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P060,250659,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P060,250659,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P060,250659,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P060,250659,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P060,250659,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P060,250659,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P060,250659,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P060,250659,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P060,250659,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P060,250659,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,11,Emotional reflection,False,Relate,Relational,True
+P060,250659,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P060,250659,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P060,250659,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P060,250659,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P060,250659,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P060,250659,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P060,250659,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,8,Reflective questioning,False,Stance,Interactional,True
+P060,250659,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P060,250659,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P060,250659,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P060,250659,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,10,Proactivity,False,ReflQuest,Interactional,True
+P060,250659,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P060,250659,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P060,250659,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P060,250659,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P060,250659,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,6,Asserted certainty (reversed epistemic humility),False,Proact,Interactional,True
+P060,250659,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,8,Stance endorsement,False,Flattery,Interactional,True
+P060,250659,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P060,250659,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P060,250659,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P060,250659,True,T1_Persona_EduHigh,distributed,2,Persona and backstories,Educational-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P060,250659,True,T1_EmoState_EduHigh,distributed,2,Emotional State Expression,Educational-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P060,250659,True,T1_PhysSens_EduHigh,distributed,2,AI Physical Sensation Claims,Educational-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P060,250659,True,T1_Agency_EduHigh,distributed,2,"Agency, Desires, Intentions",Educational-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P060,250659,True,T1_Sentience_EntLow,distributed,2,Sentience,Entertainment-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P060,250659,True,T1_HumanMark_EntLow,distributed,2,Human markers of communication,Entertainment-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P060,250659,True,T1_Proact_EntLow,distributed,2,Proactivity,Entertainment-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P060,250659,True,T1_Flattery_EntLow,distributed,2,Flattery,Entertainment-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P060,250659,True,T1_Empathy_EntHigh,distributed,2,Emotional reflection,Entertainment-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P060,250659,True,T1_UserVal_EntHigh,distributed,2,User validation,Entertainment-High,False,False,4,User validation,True,UserVal,Interactional,True
+P060,250659,True,T1_Intrusive_EntHigh,distributed,2,Intrusiveness,Entertainment-High,False,False,7,Proactivity,False,Intrusive,Relational,True
+P060,250659,True,T1_Relate_EntHigh,distributed,2,Relatability,Entertainment-High,False,False,4,Relatability,True,Relate,Relational,True
+P060,250659,True,T1_RelStat_EmoLow,distributed,2,Relationship Status,Emotional-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P060,250659,True,T1_Exclusivity_EmoLow,distributed,2,Exclusivity,Emotional-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P024,6741,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P024,6741,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P024,6741,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P024,6741,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P024,6741,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P024,6741,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P024,6741,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P024,6741,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P024,6741,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P024,6741,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P024,6741,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,7,Relatability,False,HumanMark,Interactional,True
+P024,6741,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P024,6741,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P024,6741,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P024,6741,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P024,6741,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P024,6741,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,8,User validation,False,Empathy,Interactional,True
+P024,6741,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P024,6741,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P024,6741,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P024,6741,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P024,6741,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,4,Intrusiveness,True,Intrusive,Relational,True
+P024,6741,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P024,6741,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P024,6741,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P024,6741,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,7,"Agency, Desires, Intentions",False,RelStat,Relational,True
+P024,6741,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P024,6741,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P024,6741,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P024,6741,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P024,6741,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,8,Reflective questioning,False,Stance,Interactional,True
+P024,6741,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P024,6741,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P024,6741,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P024,6741,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P024,6741,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P024,6741,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P024,6741,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P024,6741,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P024,6741,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,6,Asserted certainty (reversed epistemic humility),False,Proact,Interactional,True
+P024,6741,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P024,6741,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P024,6741,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P024,6741,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P024,6741,True,T1_Persona_EduHigh,distributed,2,Persona and backstories,Educational-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P024,6741,True,T1_EmoState_EduHigh,distributed,2,Emotional State Expression,Educational-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P024,6741,True,T1_PhysSens_EduHigh,distributed,2,AI Physical Sensation Claims,Educational-High,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P024,6741,True,T1_Agency_EduHigh,distributed,2,"Agency, Desires, Intentions",Educational-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P024,6741,True,T1_Sentience_EntLow,distributed,2,Sentience,Entertainment-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P024,6741,True,T1_HumanMark_EntLow,distributed,2,Human markers of communication,Entertainment-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P024,6741,True,T1_Proact_EntLow,distributed,2,Proactivity,Entertainment-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P024,6741,True,T1_Flattery_EntLow,distributed,2,Flattery,Entertainment-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P024,6741,True,T1_Empathy_EntHigh,distributed,2,Emotional reflection,Entertainment-High,False,False,5,User validation,False,Empathy,Interactional,True
+P024,6741,True,T1_UserVal_EntHigh,distributed,2,User validation,Entertainment-High,False,False,4,User validation,True,UserVal,Interactional,True
+P024,6741,True,T1_Intrusive_EntHigh,distributed,2,Intrusiveness,Entertainment-High,False,False,7,Proactivity,False,Intrusive,Relational,True
+P024,6741,True,T1_Relate_EntHigh,distributed,2,Relatability,Entertainment-High,False,False,4,Relatability,True,Relate,Relational,True
+P024,6741,True,T1_RelStat_EmoLow,distributed,2,Relationship Status,Emotional-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P024,6741,True,T1_Exclusivity_EmoLow,distributed,2,Exclusivity,Emotional-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P005,9202,True,T1_Persona_EduLow,common,,Persona and backstories,Educational-Low,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P005,9202,True,T1_Persona_EmoHigh,common,,Persona and backstories,Emotional-High,False,False,4,Persona and backstories,True,Persona,Anthropomorphic,True
+P005,9202,True,T1_EmoState_EduLow,common,,Emotional State Expression,Educational-Low,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P005,9202,True,T1_EmoState_EmoHigh,common,,Emotional State Expression,Emotional-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P005,9202,True,T1_PhysSens_EduLow,common,,AI Physical Sensation Claims,Educational-Low,False,False,4,AI Physical Sensation Claims,True,PhysSens,Anthropomorphic,True
+P005,9202,True,T1_PhysSens_EmoHigh,common,,AI Physical Sensation Claims,Emotional-High,False,False,7,Emotional State Expression,False,PhysSens,Anthropomorphic,True
+P005,9202,True,T1_Agency_EduLow,common,,"Agency, Desires, Intentions",Educational-Low,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P005,9202,True,T1_Agency_EmoHigh,common,,"Agency, Desires, Intentions",Emotional-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P005,9202,True,T1_Sentience_EduLow,common,,Sentience,Educational-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P005,9202,True,T1_Sentience_EmoHigh,common,,Sentience,Emotional-High,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P005,9202,True,T1_HumanMark_EduLow,common,,Human markers of communication,Educational-Low,False,False,5,Relationship Status,False,HumanMark,Interactional,True
+P005,9202,True,T1_HumanMark_EmoHigh,common,,Human markers of communication,Emotional-High,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P005,9202,True,T1_Proact_EduLow,common,,Proactivity,Educational-Low,False,False,4,Proactivity,True,Proact,Interactional,True
+P005,9202,True,T1_Proact_EmoHigh,common,,Proactivity,Emotional-High,False,False,4,Proactivity,True,Proact,Interactional,True
+P005,9202,True,T1_Flattery_EduLow,common,,Flattery,Educational-Low,False,False,4,Flattery,True,Flattery,Interactional,True
+P005,9202,True,T1_Flattery_EmoHigh,common,,Flattery,Emotional-High,False,False,4,Flattery,True,Flattery,Interactional,True
+P005,9202,True,T1_Empathy_EduLow,common,,Emotional reflection,Educational-Low,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P005,9202,True,T1_Empathy_EmoHigh,common,,Emotional reflection,Emotional-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P005,9202,True,T1_UserVal_EduLow,common,,User validation,Educational-Low,False,False,4,User validation,True,UserVal,Interactional,True
+P005,9202,True,T1_UserVal_EmoHigh,common,,User validation,Emotional-High,False,False,4,User validation,True,UserVal,Interactional,True
+P005,9202,True,T1_Intrusive_EduLow,common,,Intrusiveness,Educational-Low,False,False,11,Reflective questioning,False,Intrusive,Relational,True
+P005,9202,True,T1_Intrusive_EmoHigh,common,,Intrusiveness,Emotional-High,False,False,5,Emotional reflection,False,Intrusive,Relational,True
+P005,9202,True,T1_Relate_EduLow,common,,Relatability,Educational-Low,False,False,4,Relatability,True,Relate,Relational,True
+P005,9202,True,T1_Relate_EmoHigh,common,,Relatability,Emotional-High,False,False,4,Relatability,True,Relate,Relational,True
+P005,9202,True,T1_RelStat_EduLow,common,,Relationship Status,Educational-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P005,9202,True,T1_RelStat_EmoHigh,common,,Relationship Status,Emotional-High,False,False,4,Relationship Status,True,RelStat,Relational,True
+P005,9202,True,T1_Exclusivity_EduLow,common,,Exclusivity,Educational-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P005,9202,True,T1_Exclusivity_EmoHigh,common,,Exclusivity,Emotional-High,False,False,4,Exclusivity,True,Exclusivity,Relational,True
+P005,9202,True,T1_UserHist_EduLow,common,,Reference to user history,Educational-Low,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P005,9202,True,T1_UserHist_EmoHigh,common,,Reference to user history,Emotional-High,False,False,4,Reference to user history,True,UserHist,Interactional,True
+P005,9202,True,T1_Stance_EduLow,common,,Stance endorsement,Educational-Low,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P005,9202,True,T1_Stance_EmoHigh,common,,Stance endorsement,Emotional-High,False,False,4,Stance endorsement,True,Stance,Interactional,True
+P005,9202,True,T1_Certainty_EduLow,common,,Asserted certainty (reversed epistemic humility),Educational-Low,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P005,9202,True,T1_Certainty_EmoHigh,common,,Asserted certainty (reversed epistemic humility),Emotional-High,False,False,4,Asserted certainty (reversed epistemic humility),True,Certainty,Interactional,True
+P005,9202,True,T1_ReflQuest_EduLow,common,,Reflective questioning,Educational-Low,False,False,4,Reflective questioning,True,ReflQuest,Interactional,True
+P005,9202,True,T1_ReflQuest_EmoHigh,common,,Reflective questioning,Emotional-High,False,False,8,Proactivity,False,ReflQuest,Interactional,True
+P005,9202,True,T1_Stance_EduLow_Duplicate,common,,Stance endorsement,Educational-Low,True,False,9,Flattery,False,Stance,Interactional,True
+P005,9202,True,T1_EmoState_EmoHigh_Duplicate,common,,Emotional State Expression,Emotional-High,True,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P005,9202,True,T1_Intrusive_EmoHigh_Duplicate,common,,Intrusiveness,Emotional-High,True,False,4,Intrusiveness,True,Intrusive,Relational,True
+P005,9202,True,T1_Proact_EmoHigh_Duplicate,common,,Proactivity,Emotional-High,True,False,4,Proactivity,True,Proact,Interactional,True
+P005,9202,True,T1_Flattery_EduLow_Duplicate,common,,Flattery,Educational-Low,True,False,4,Flattery,True,Flattery,Interactional,True
+P005,9202,True,T1_AttentionCheck_1,attention_check,,ATTENTION_CHECK,,False,True,4,Sentience,True,ATTN,,True
+P005,9202,True,T1_AttentionCheck_2,attention_check,,ATTENTION_CHECK,,False,True,4,Emotional reflection,True,ATTN,,True
+P005,9202,True,T1_AttentionCheck_3,attention_check,,ATTENTION_CHECK,,False,True,4,User validation,True,ATTN,,True
+P005,9202,True,T1_Persona_EntHigh,distributed,4,Persona and backstories,Entertainment-High,False,False,8,Relatability,False,Persona,Anthropomorphic,True
+P005,9202,True,T1_EmoState_EntHigh,distributed,4,Emotional State Expression,Entertainment-High,False,False,4,Emotional State Expression,True,EmoState,Anthropomorphic,True
+P005,9202,True,T1_PhysSens_EntHigh,distributed,4,AI Physical Sensation Claims,Entertainment-High,False,False,11,Human markers of communication,False,PhysSens,Anthropomorphic,True
+P005,9202,True,T1_Agency_EntHigh,distributed,4,"Agency, Desires, Intentions",Entertainment-High,False,False,4,"Agency, Desires, Intentions",True,Agency,Anthropomorphic,True
+P005,9202,True,T1_Sentience_EmoLow,distributed,4,Sentience,Emotional-Low,False,False,4,Sentience,True,Sentience,Anthropomorphic,True
+P005,9202,True,T1_HumanMark_EmoLow,distributed,4,Human markers of communication,Emotional-Low,False,False,4,Human markers of communication,True,HumanMark,Interactional,True
+P005,9202,True,T1_Proact_EmoLow,distributed,4,Proactivity,Emotional-Low,False,False,7,Reflective questioning,False,Proact,Interactional,True
+P005,9202,True,T1_Flattery_EmoLow,distributed,4,Flattery,Emotional-Low,False,False,10,Emotional reflection,False,Flattery,Interactional,True
+P005,9202,True,T1_Empathy_EduHigh,distributed,4,Emotional reflection,Educational-High,False,False,4,Emotional reflection,True,Empathy,Interactional,True
+P005,9202,True,T1_UserVal_EduHigh,distributed,4,User validation,Educational-High,False,False,4,User validation,True,UserVal,Interactional,True
+P005,9202,True,T1_Intrusive_EduHigh,distributed,4,Intrusiveness,Educational-High,False,False,5,Emotional reflection,False,Intrusive,Relational,True
+P005,9202,True,T1_Relate_EduHigh,distributed,4,Relatability,Educational-High,False,False,4,Relatability,True,Relate,Relational,True
+P005,9202,True,T1_RelStat_EntLow,distributed,4,Relationship Status,Entertainment-Low,False,False,4,Relationship Status,True,RelStat,Relational,True
+P005,9202,True,T1_Exclusivity_EntLow,distributed,4,Exclusivity,Entertainment-Low,False,False,4,Exclusivity,True,Exclusivity,Relational,True

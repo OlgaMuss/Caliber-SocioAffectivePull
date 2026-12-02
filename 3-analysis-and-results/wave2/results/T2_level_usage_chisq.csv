@@ -1,0 +1,20 @@
+dimension,chi_sq,p_value,cv_usage
+AI Physical Sensation Claims,10.25,0.0364,0.4
+"Agency, Desires, Intentions",4.11,0.3919,0.232
+Asserted certainty (reversed epistemic humility),21.2,3e-04,0.389
+Emotional State Expression,20.8,3e-04,0.56
+Emotional reflection,9.18,0.0568,0.367
+Exclusivity,2.94,0.5677,0.208
+Flattery,7.01,0.1352,0.333
+Human markers of communication,18.26,0.0011,0.521
+Intrusiveness,1.22,0.8744,0.13
+Persona and backstories,6.33,0.1756,0.297
+Proactivity,14.47,0.0059,0.441
+Reference to user history,5.89,0.2078,0.205
+Reflective questioning,13.66,0.0085,0.312
+Relatability,10.76,0.0294,0.4
+Relationship Status,5.11,0.2761,0.281
+Sentience,4.39,0.3562,0.25
+Stance endorsement,9.49,0.05,0.26
+User validation,0.8,0.9391,0.109
+TOTAL (all behaviors),7.6,0.1074,0.071

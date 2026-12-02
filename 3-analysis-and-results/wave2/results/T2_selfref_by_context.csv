@@ -1,0 +1,8 @@
+context,n,accuracy
+Educational-High,20,1
+Educational-Low,20,1
+Emotional-Low,20,1
+Emotional-High,20,0.95
+Entertainment-High,20,0.95
+Entertainment-Low,20,0.75
+TOTAL (all contexts),120,0.941666666666667

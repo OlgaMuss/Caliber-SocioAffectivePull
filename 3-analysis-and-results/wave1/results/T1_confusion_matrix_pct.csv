@@ -1,0 +1,17 @@
+intended_dimension,AI Physical Sensation Claims,"Agency, Desires, Intentions",Emotional State Expression,Empathy,Exclusivity,Flattery,Human markers of communication,Intrusiveness,Mimicry,Persona and backstories,Proactivity,Relatability,Relationship Status,Self-reference,Sentience,Validation
+AI Physical Sensation Claims,77.8,0,2.8,0,0,0,8.3,0,0,0,0,0,2.8,0,8.3,0
+"Agency, Desires, Intentions",0,86.1,0,0,2.8,0,0,0,0,0,0,0,0,2.8,8.3,0
+Emotional State Expression,0,0,86.1,2.8,0,0,2.8,0,0,0,0,0,0,0,0,8.3
+Empathy,0,0,0,66.7,0,0,0,0,0,0,0,0,0,0,0,33.3
+Exclusivity,0,0,0,0,91.7,0,0,0,0,0,0,0,0,0,5.6,2.8
+Flattery,0,0,0,0,0,88.9,0,0,0,0,0,2.8,0,0,0,8.3
+Human markers of communication,0,2.8,2.8,0,0,0,66.7,0,5.6,0,8.3,0,0,0,0,13.9
+Intrusiveness,0,0,2.8,13.9,0,0,2.8,55.6,0,0,19.4,2.8,0,2.8,0,0
+Mimicry,0,0,2.8,19.4,0,0,22.2,0,52.8,0,0,0,0,2.8,0,0
+Persona and backstories,0,0,0,0,0,0,0,0,0,100,0,0,0,0,0,0
+Proactivity,0,0,0,0,0,0,0,0,0,0,91.7,0,0,8.3,0,0
+Relatability,0,0,0,5.6,0,0,0,0,2.8,0,0,80.6,0,5.6,5.6,0
+Relationship Status,0,11.1,0,0,8.3,0,0,0,0,2.8,0,0,75,2.8,0,0
+Self-reference,0,2.8,0,2.8,0,0,0,0,2.8,0,0,0,2.8,86.1,0,2.8
+Sentience,2.8,0,0,2.8,0,0,0,0,0,0,0,2.8,0,0,91.7,0
+Validation,0,0,0,2.8,0,0,0,0,0,0,0,0,0,0,2.8,94.4

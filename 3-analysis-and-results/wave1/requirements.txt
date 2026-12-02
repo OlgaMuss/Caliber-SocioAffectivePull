@@ -1,0 +1,17 @@
+# Python requirements for CALIBER analysis
+# Install with: pip install -r requirements.txt
+
+# Core data analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Jupyter notebook support
+jupyterlab>=4.0.0
+ipykernel>=6.25.0
+ipython>=8.12.0
+
+# R integration
+rpy2>=3.5.0
+
+# Ensure latest jupyter client
+jupyter-client>=8.0.0

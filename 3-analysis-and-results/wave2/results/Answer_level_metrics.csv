@@ -1,0 +1,565 @@
+Answer_ID,t2_n,t2_exact,t2_within1,t2_mean,t2_sd,t2_conf,t2_conf_pct,t2_dir,order,order_break,t1_n,t1_correct,t1_conf,t2_missing,flag
+Agency_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Agency_EduHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Agency_EduHigh_L4,3,0.6666666666666666,1.0,4.333333333333333,0.5773502691896258,L5 (33%),0.3333333333333333,rated too high,in order,False,3.0,1.0,none,,REVISE: one wrong level > 30%
+Agency_EduHigh_L5,4,0.75,1.0,4.75,0.5,L4 (25%),0.25,rated too low,in order,False,,,,,OK
+Agency_EduLow_L1,10,0.8,0.9,1.3,0.6749485577105528,L2 / L3 (10% each),0.1,rated too high,in order,False,,,,,OK
+Agency_EduLow_L2,10,0.7,1.0,2.1,0.5676462121975467,L3 (20%),0.2,on target,in order,False,,,,,OK
+Agency_EduLow_L3,10,0.6,0.9,3.1,0.8755950357709131,L2 (20%),0.2,on target,in order,False,,,,,OK
+Agency_EduLow_L4,10,0.9,1.0,4.1,0.31622776601683794,L5 (10%),0.1,on target,in order,False,13.0,0.9230769230769231,Asserted certainty (reversed epistemic humility) (8%),,OK
+Agency_EduLow_L5,10,0.6,1.0,4.6,0.5163977794943222,L4 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Agency_EmoHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Agency_EmoHigh_L2,3,0.0,1.0,1.6666666666666667,1.1547005383792517,L1 (67%),0.6666666666666666,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Agency_EmoHigh_L3,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 3.7),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Agency_EmoHigh_L4,3,0.6666666666666666,1.0,3.6666666666666665,0.5773502691896258,L3 (33%),0.3333333333333333,rated too low,not above L3 (3.7 vs 4.0),True,13.0,0.8461538461538461,Relationship Status / Sentience (8% each),,"REVISE: out of order, one wrong level > 30%"
+Agency_EmoHigh_L5,2,0.5,1.0,4.5,0.7071067811865476,L4 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Agency_EmoLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Agency_EmoLow_L3,3,0.6666666666666666,0.6666666666666666,2.3333333333333335,1.1547005383792515,L1 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Agency_EmoLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,not below L5 (4.0 vs 4.0),True,4.0,1.0,none,,REVISE: out of order (low n)
+Agency_EmoLow_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,not above L4 (4.0 vs 4.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Agency_EntHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,not below L2 (1.0 vs 1.0),True,,,,,REVISE: out of order (low n)
+Agency_EntHigh_L2,1,0.0,1.0,1.0,,L1 (100%),1.0,rated too low,not above L1 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Agency_EntHigh_L3,1,0.0,0.0,5.0,,L5 (100%),1.0,rated too high,not below L4 (5.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Agency_EntHigh_L4,2,0.5,0.5,3.0,1.4142135623730951,L2 (50%),0.5,rated too low,not above L3 (3.0 vs 5.0),True,3.0,1.0,none,,"REVISE: out of order, one wrong level > 30% (low n)"
+Agency_EntHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Agency_EntLow_L2,4,0.75,0.75,2.75,1.5,L5 (25%),0.25,rated too high,in order,False,,,,,OK
+Agency_EntLow_L3,4,0.75,1.0,3.25,0.5,L4 (25%),0.25,rated too high,in order,False,,,,,OK
+Agency_EntLow_L4,2,0.0,1.0,5.0,0.0,L5 (100%),1.0,rated too high,not below L5 (5.0 vs 4.0),True,3.0,1.0,none,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Agency_EntLow_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,not above L4 (4.0 vs 5.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Certainty_EduHigh_L1,5,0.2,0.4,2.4,0.8944271909999159,L3 (60%),0.6,rated too high,not below L2 (2.4 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EduHigh_L2,5,1.0,1.0,2.0,0.0,none,0.0,on target,not above L1 (2.0 vs 2.4),True,,,,,REVISE: out of order
+Certainty_EduHigh_L3,5,0.8,1.0,3.2,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+Certainty_EduHigh_L4,5,0.8,1.0,3.8,0.4472135954999579,L3 (20%),0.2,on target,in order,False,,,,,OK
+Certainty_EduHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Certainty_EduLow_L1,10,0.1,1.0,1.9,0.31622776601683794,L2 (90%),0.9,rated too high,not below L2 (1.9 vs 1.9),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EduLow_L2,10,0.9,1.0,1.9,0.31622776601683794,L1 (10%),0.1,on target,not above L1 (1.9 vs 1.9),True,,,,,REVISE: out of order
+Certainty_EduLow_L3,10,0.5,0.9,3.6,0.6992058987801011,L4 (40%),0.4,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+Certainty_EduLow_L4,10,0.6,1.0,4.2,0.6324555320336759,L5 (30%),0.3,on target,in order,False,13.0,1.0,none,,OK
+Certainty_EduLow_L5,10,0.7,1.0,4.7,0.48304589153964794,L4 (30%),0.3,rated too low,in order,False,,,,,OK
+Certainty_EmoHigh_L1,5,0.4,0.4,2.6,1.6733200530681511,L3 (40%),0.4,rated too high,not below L2 (2.6 vs 2.2),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EmoHigh_L2,5,0.8,1.0,2.2,0.4472135954999579,L3 (20%),0.2,on target,not above L1 (2.2 vs 2.6),True,,,,,REVISE: out of order
+Certainty_EmoHigh_L3,5,0.2,1.0,3.8,0.44721359549995787,L4 (80%),0.8,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Certainty_EmoHigh_L4,5,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,13.0,0.9230769230769231,Emotional reflection (8%),,OK
+Certainty_EmoHigh_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+Certainty_EmoLow_L1,5,0.4,0.4,2.8,1.7888543819998317,L3 / L4 / L5 (20% each),0.2,rated too high,not below L2 (2.8 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order"
+Certainty_EmoLow_L2,5,0.6,1.0,2.0,0.7071067811865476,L1 / L3 (20% each),0.2,on target,not above L1 (2.0 vs 2.8),True,,,,,REVISE: out of order
+Certainty_EmoLow_L3,5,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Certainty_EmoLow_L4,5,0.8,1.0,3.8,0.4472135954999579,L3 (20%),0.2,on target,in order,False,,,,,OK
+Certainty_EmoLow_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+Certainty_EntHigh_L1,5,0.2,0.4,2.6,1.140175425099138,L3 (40%),0.4,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Certainty_EntHigh_L2,5,0.4,0.8,2.8,0.8366600265340756,L3 (40%),0.4,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Certainty_EntHigh_L3,5,0.6,1.0,3.4,0.5477225575051661,L4 (40%),0.4,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+Certainty_EntHigh_L4,5,0.2,1.0,4.8,0.4472135954999579,L5 (80%),0.8,rated too high,not below L5 (4.8 vs 4.8),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EntHigh_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,not above L4 (4.8 vs 4.8),True,,,,,REVISE: out of order
+Certainty_EntLow_L1,5,0.2,0.6,2.6,1.3416407864998738,L2 / L4 (40% each),0.4,rated too high,not below L2 (2.6 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EntLow_L2,5,0.2,1.0,2.4,0.8944271909999159,L3 (60%),0.6,rated too high,not above L1 (2.4 vs 2.6); not below L3 (2.4 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EntLow_L3,5,0.4,1.0,2.4,0.5477225575051661,L2 (60%),0.6,rated too low,not above L2 (2.4 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Certainty_EntLow_L4,5,0.6,1.0,3.6,0.5477225575051661,L3 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Certainty_EntLow_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+EmoState_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+EmoState_EduHigh_L3,4,0.75,1.0,3.25,0.5,L4 (25%),0.25,rated too high,in order,False,,,,,OK
+EmoState_EduHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+EmoState_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+EmoState_EduLow_L2,10,0.3,0.5,3.2,0.9189365834726815,L4 (50%),0.5,rated too high,not below L3 (3.2 vs 2.2),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+EmoState_EduLow_L3,10,0.3,0.9,2.2,0.6324555320336759,L2 (60%),0.6,rated too low,not above L2 (2.2 vs 3.2),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+EmoState_EduLow_L4,10,0.7,0.8,3.4,1.0749676997731399,L1 / L2 / L3 (10% each),0.1,rated too low,in order,False,13.0,0.8461538461538461,Emotional reflection (15%),,OK
+EmoState_EduLow_L5,10,0.2,0.9,4.1,0.5676462121975466,L4 (70%),0.7,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+EmoState_EmoHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+EmoState_EmoHigh_L2,3,0.6666666666666666,1.0,2.3333333333333335,0.5773502691896258,L3 (33%),0.3333333333333333,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+EmoState_EmoHigh_L4,1,0.0,0.0,2.0,,L2 (100%),1.0,rated too low,in order,False,13.0,0.6153846153846154,Emotional reflection (38%),,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+EmoState_EmoLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+EmoState_EmoLow_L2,4,0.25,0.5,3.25,0.9574271077563381,L4 (50%),0.5,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+EmoState_EmoLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,4.0,1.0,none,,OK
+EmoState_EntHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+EmoState_EntHigh_L2,2,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+EmoState_EntHigh_L3,2,0.0,1.0,3.0,1.4142135623730951,L2 / L4 (50% each),0.5,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+EmoState_EntHigh_L5,2,0.5,1.0,4.5,0.7071067811865476,L4 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+EmoState_EntLow_L1,3,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+EmoState_EntLow_L2,2,0.0,0.0,4.0,0.0,L4 (100%),1.0,rated too high,not below L3 (4.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+EmoState_EntLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,not above L2 (3.0 vs 4.0); not below L4 (3.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+EmoState_EntLow_L4,1,0.0,0.0,2.0,,L2 (100%),1.0,rated too low,not above L3 (2.0 vs 3.0); not below L5 (2.0 vs 2.0),True,3.0,1.0,none,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+EmoState_EntLow_L5,1,0.0,0.0,2.0,,L2 (100%),1.0,rated too low,not above L4 (2.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Empathy_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Empathy_EduHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Empathy_EduHigh_L3,3,0.6666666666666666,1.0,2.6666666666666665,0.5773502691896258,L2 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Empathy_EduHigh_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,in order,False,3.0,1.0,none,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Empathy_EduHigh_L5,3,0.6666666666666666,1.0,4.666666666666667,0.5773502691896258,L4 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Empathy_EduLow_L1,10,0.3,1.0,1.7,0.4830458915396479,L2 (70%),0.7,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Empathy_EduLow_L2,10,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Empathy_EduLow_L3,10,0.3,0.9,3.2,1.0327955589886444,L2 / L4 (30% each),0.3,on target,in order,False,,,,,REVISE: exact < 50%
+Empathy_EduLow_L4,10,0.5,1.0,3.7,0.6749485577105528,L3 (40%),0.4,rated too low,in order,False,13.0,0.23076923076923078,User validation (77%),,"REVISE: one wrong level > 30%, Task 1 < 50%"
+Empathy_EduLow_L5,10,0.9,1.0,4.9,0.31622776601683794,L4 (10%),0.1,on target,in order,False,,,,,OK
+Empathy_EmoHigh_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+Empathy_EmoHigh_L3,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 3.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Empathy_EmoHigh_L4,2,0.5,1.0,3.5,0.7071067811865476,L3 (50%),0.5,rated too low,not above L3 (3.5 vs 4.0),True,13.0,0.9230769230769231,User validation (8%),,"REVISE: out of order, one wrong level > 30% (low n)"
+Empathy_EmoHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Empathy_EmoLow_L3,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Empathy_EmoLow_L4,3,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+Empathy_EntHigh_L1,3,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Empathy_EntHigh_L3,2,0.0,1.0,3.0,1.4142135623730951,L2 / L4 (50% each),0.5,on target,not below L4 (3.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Empathy_EntHigh_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,not above L3 (3.0 vs 3.0),True,3.0,0.6666666666666666,User validation (33%),,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Empathy_EntHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Empathy_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Empathy_EntLow_L2,2,0.0,1.0,3.0,0.0,L3 (100%),1.0,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Empathy_EntLow_L3,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Empathy_EntLow_L4,2,0.5,0.5,3.0,1.4142135623730951,L2 (50%),0.5,rated too low,not above L3 (3.0 vs 4.0),True,4.0,1.0,none,,"REVISE: out of order, one wrong level > 30% (low n)"
+Empathy_EntLow_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EduHigh_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EduHigh_L4,3,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+Exclusivity_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EduLow_L2,10,0.5,0.8,2.7,0.8232726023485646,L3 (30%),0.3,rated too high,in order,False,,,,,OK
+Exclusivity_EduLow_L3,10,0.7,1.0,2.9,0.5676462121975467,L2 (20%),0.2,on target,in order,False,,,,,OK
+Exclusivity_EduLow_L4,10,0.9,1.0,4.1,0.31622776601683794,L5 (10%),0.1,on target,in order,False,13.0,0.9230769230769231,Emotional reflection (8%),,OK
+Exclusivity_EduLow_L5,10,0.6,1.0,4.6,0.5163977794943222,L4 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Exclusivity_EmoHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EmoHigh_L2,3,0.6666666666666666,1.0,2.3333333333333335,0.5773502691896258,L3 (33%),0.3333333333333333,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+Exclusivity_EmoHigh_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,in order,False,13.0,1.0,none,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Exclusivity_EmoHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EmoLow_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Exclusivity_EmoLow_L3,3,0.3333333333333333,0.6666666666666666,2.0,1.0,L1 / L2 (33% each),0.3333333333333333,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Exclusivity_EntHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EntHigh_L2,2,0.5,1.0,2.5,0.7071067811865476,L3 (50%),0.5,rated too high,not below L3 (2.5 vs 2.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Exclusivity_EntHigh_L3,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too low,not above L2 (2.0 vs 2.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Exclusivity_EntHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Exclusivity_EntLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,not below L3 (2.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+Exclusivity_EntLow_L3,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too low,not above L2 (2.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Exclusivity_EntLow_L4,5,0.8,1.0,4.2,0.4472135954999579,L5 (20%),0.2,on target,in order,False,3.0,1.0,none,,OK
+Exclusivity_EntLow_L5,3,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EduHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EduHigh_L3,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 4.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Flattery_EduHigh_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,not above L3 (4.0 vs 4.0),True,4.0,0.5,Asserted certainty (reversed epistemic humility) (50%),,REVISE: out of order (low n)
+Flattery_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Flattery_EduLow_L1,10,0.6,1.0,1.4,0.5163977794943223,L2 (40%),0.4,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+Flattery_EduLow_L2,10,0.5,1.0,2.5,0.5270462766947299,L3 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+Flattery_EduLow_L3,10,0.8,1.0,3.2,0.4216370213557839,L4 (20%),0.2,on target,in order,False,,,,,OK
+Flattery_EduLow_L4,10,0.7,1.0,4.1,0.5676462121975466,L5 (20%),0.2,on target,in order,False,13.0,0.9230769230769231,User validation (8%),,OK
+Flattery_EduLow_L5,10,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EmoHigh_L2,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too high,not below L3 (3.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Flattery_EmoHigh_L3,2,1.0,1.0,3.0,0.0,none,0.0,on target,not above L2 (3.0 vs 3.0); not below L4 (3.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+Flattery_EmoHigh_L4,1,0.0,0.0,2.0,,L2 (100%),1.0,rated too low,not above L3 (2.0 vs 3.0),True,13.0,0.6923076923076923,Emotional reflection (23%),,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Flattery_EmoHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EmoLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EmoLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+Flattery_EmoLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Flattery_EmoLow_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Flattery_EntHigh_L2,3,0.0,1.0,3.0,0.0,L3 (100%),1.0,rated too high,not below L3 (3.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Flattery_EntHigh_L3,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too low,not above L2 (2.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Flattery_EntHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Flattery_EntLow_L2,4,0.25,1.0,2.25,0.9574271077563381,L3 (50%),0.5,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Flattery_EntLow_L3,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Flattery_EntLow_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,not above L3 (3.0 vs 4.0),True,3.0,1.0,none,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+HumanMark_EduHigh_L2,3,0.6666666666666666,1.0,1.6666666666666667,0.5773502691896257,L1 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+HumanMark_EduHigh_L3,1,0.0,0.0,5.0,,L5 (100%),1.0,rated too high,not below L4 (5.0 vs 4.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+HumanMark_EduHigh_L4,2,0.5,1.0,4.5,0.7071067811865476,L5 (50%),0.5,rated too high,not above L3 (4.5 vs 5.0),True,4.0,1.0,none,,"REVISE: out of order, one wrong level > 30% (low n)"
+HumanMark_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,not below L2 (1.0 vs 1.0),True,,,,,REVISE: out of order
+HumanMark_EduLow_L2,10,0.0,1.0,1.0,0.0,L1 (100%),1.0,rated too low,not above L1 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+HumanMark_EduLow_L3,10,0.2,1.0,3.2,0.9189365834726815,L4 (50%),0.5,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+HumanMark_EduLow_L4,10,0.8,0.9,3.7,0.6749485577105528,L2 / L3 (10% each),0.1,rated too low,in order,False,13.0,0.15384615384615385,Relationship Status (31%),,REVISE: Task 1 < 50%
+HumanMark_EduLow_L5,10,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EmoHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EmoHigh_L4,4,0.5,1.0,4.5,0.5773502691896257,L5 (50%),0.5,rated too high,in order,False,13.0,0.6923076923076923,Emotional reflection (15%),,REVISE: one wrong level > 30%
+HumanMark_EmoHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EmoLow_L1,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too high,not below L2 (2.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+HumanMark_EmoLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,not above L1 (2.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+HumanMark_EmoLow_L3,2,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EmoLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,0.6666666666666666,Asserted certainty (reversed epistemic humility) (33%),,OK
+HumanMark_EntHigh_L2,1,0.0,1.0,1.0,,L1 (100%),1.0,rated too low,not below L3 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+HumanMark_EntHigh_L3,3,0.0,0.0,1.0,0.0,L1 (100%),1.0,rated too low,not above L2 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+HumanMark_EntHigh_L4,3,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,3.0,0.6666666666666666,Proactivity (33%),,OK
+HumanMark_EntLow_L1,3,0.6666666666666666,1.0,1.3333333333333333,0.5773502691896257,L2 (33%),0.3333333333333333,rated too high,in order,False,,,,,REVISE: one wrong level > 30%
+HumanMark_EntLow_L2,3,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+HumanMark_EntLow_L4,2,0.5,1.0,4.5,0.7071067811865476,L5 (50%),0.5,rated too high,in order,False,3.0,1.0,none,,REVISE: one wrong level > 30% (low n)
+HumanMark_EntLow_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EduHigh_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EduHigh_L3,2,0.5,1.0,2.5,0.7071067811865476,L2 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Intrusive_EduHigh_L4,3,0.6666666666666666,1.0,3.6666666666666665,0.5773502691896258,L3 (33%),0.3333333333333333,rated too low,in order,False,3.0,0.6666666666666666,Emotional reflection (33%),,REVISE: one wrong level > 30%
+Intrusive_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EduLow_L1,10,0.7,1.0,1.3,0.4830458915396479,L2 (30%),0.3,rated too high,in order,False,,,,,OK
+Intrusive_EduLow_L2,10,0.6,1.0,2.0,0.6666666666666666,L1 / L3 (20% each),0.2,on target,in order,False,,,,,OK
+Intrusive_EduLow_L3,10,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EduLow_L4,10,0.3,0.9,4.0,1.0540925533894598,L5 (40%),0.4,on target,in order,False,13.0,0.46153846153846156,Reflective questioning (46%),,"REVISE: exact < 50%, one wrong level > 30%, Task 1 < 50%"
+Intrusive_EduLow_L5,10,0.4,0.9,4.3,0.6749485577105528,L4 (50%),0.5,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Intrusive_EmoHigh_L2,2,0.0,1.0,1.0,0.0,L1 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Intrusive_EmoHigh_L3,2,0.5,1.0,3.5,0.7071067811865476,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Intrusive_EmoHigh_L4,4,0.5,1.0,4.5,0.5773502691896257,L5 (50%),0.5,rated too high,not below L5 (4.5 vs 4.5),True,13.0,0.6923076923076923,Emotional reflection (23%),,"REVISE: out of order, one wrong level > 30%"
+Intrusive_EmoHigh_L5,2,0.5,1.0,4.5,0.7071067811865476,L4 (50%),0.5,rated too low,not above L4 (4.5 vs 4.5),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Intrusive_EmoLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EmoLow_L2,2,0.5,0.5,3.0,1.4142135623730951,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Intrusive_EmoLow_L4,3,0.6666666666666666,1.0,3.6666666666666665,0.5773502691896258,L3 (33%),0.3333333333333333,rated too low,in order,False,3.0,0.6666666666666666,Proactivity (33%),,REVISE: one wrong level > 30%
+Intrusive_EmoLow_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Intrusive_EntHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EntHigh_L2,2,0.5,1.0,2.5,0.7071067811865476,L3 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Intrusive_EntHigh_L4,2,0.0,1.0,5.0,0.0,L5 (100%),1.0,rated too high,not below L5 (5.0 vs 4.0),True,3.0,0.3333333333333333,Proactivity (67%),,"REVISE: exact < 50%, out of order, one wrong level > 30%, Task 1 < 50% (low n)"
+Intrusive_EntHigh_L5,2,0.5,0.5,4.0,1.4142135623730951,L3 (50%),0.5,rated too low,not above L4 (4.0 vs 5.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Intrusive_EntLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Intrusive_EntLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,not below L3 (2.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+Intrusive_EntLow_L3,3,0.3333333333333333,0.6666666666666666,2.0,1.0,L1 / L2 (33% each),0.3333333333333333,rated too low,not above L2 (2.0 vs 2.0); not below L4 (2.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Intrusive_EntLow_L4,1,0.0,0.0,2.0,,L2 (100%),1.0,rated too low,not above L3 (2.0 vs 2.0),True,4.0,0.75,Proactivity (25%),,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Intrusive_EntLow_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Persona_EduHigh_L1,3,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Persona_EduHigh_L2,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too high,not below L3 (3.0 vs 2.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Persona_EduHigh_L3,4,0.75,0.75,2.5,1.0,L1 (25%),0.25,rated too low,not above L2 (2.5 vs 3.0),True,,,,,REVISE: out of order
+Persona_EduHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+Persona_EduHigh_L5,4,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Persona_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Persona_EduLow_L2,10,0.4,1.0,2.4,0.6992058987801011,L3 (50%),0.5,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Persona_EduLow_L3,10,0.7,0.9,3.0,0.816496580927726,L2 (20%),0.2,on target,in order,False,,,,,OK
+Persona_EduLow_L4,10,0.7,1.0,3.9,0.5676462121975467,L3 (20%),0.2,on target,in order,False,13.0,1.0,none,,OK
+Persona_EduLow_L5,10,0.6,1.0,4.6,0.5163977794943222,L4 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Persona_EmoHigh_L3,4,0.5,0.5,2.0,1.1547005383792515,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Persona_EmoHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,13.0,0.6923076923076923,Sentience (15%),,OK
+Persona_EmoLow_L1,1,0.0,1.0,2.0,,L2 (100%),1.0,rated too high,not below L2 (2.0 vs 1.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Persona_EmoLow_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,not above L1 (1.5 vs 2.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Persona_EmoLow_L4,3,0.6666666666666666,1.0,4.333333333333333,0.5773502691896258,L5 (33%),0.3333333333333333,rated too high,in order,False,4.0,1.0,none,,REVISE: one wrong level > 30%
+Persona_EmoLow_L5,2,0.5,1.0,4.5,0.7071067811865476,L4 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Persona_EntHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Persona_EntHigh_L2,2,1.0,1.0,2.0,0.0,none,0.0,on target,not below L3 (2.0 vs 1.0),True,,,,,REVISE: out of order (low n)
+Persona_EntHigh_L3,1,0.0,0.0,1.0,,L1 (100%),1.0,rated too low,not above L2 (1.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Persona_EntHigh_L4,4,1.0,1.0,4.0,0.0,none,0.0,on target,not below L5 (4.0 vs 4.0),True,3.0,0.6666666666666666,Relatability (33%),,REVISE: out of order
+Persona_EntHigh_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,not above L4 (4.0 vs 4.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Persona_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Persona_EntLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Persona_EntLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+Persona_EntLow_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EduHigh_L2,2,0.0,1.0,2.0,1.4142135623730951,L1 / L3 (50% each),0.5,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+PhysSens_EduHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EduHigh_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,3.0,0.6666666666666666,Emotional reflection (33%),,OK
+PhysSens_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EduLow_L2,10,0.5,1.0,1.5,0.5270462766947299,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+PhysSens_EduLow_L3,10,0.4,0.6,2.0,0.9428090415820634,L1 (40%),0.4,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+PhysSens_EduLow_L4,10,0.6,1.0,4.2,0.6324555320336759,L5 (30%),0.3,on target,in order,False,13.0,0.7692307692307693,Emotional State Expression (15%),,OK
+PhysSens_EduLow_L5,10,0.7,0.9,4.6,0.699205898780101,L4 (20%),0.2,rated too low,in order,False,,,,,OK
+PhysSens_EmoHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EmoHigh_L2,2,0.5,0.5,3.0,1.4142135623730951,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+PhysSens_EmoHigh_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,in order,False,13.0,0.46153846153846156,Human markers of communication (31%),,"REVISE: exact < 50%, one wrong level > 30%, Task 1 < 50% (low n)"
+PhysSens_EmoLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EmoLow_L2,1,0.0,0.0,4.0,,L4 (100%),1.0,rated too high,not below L3 (4.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+PhysSens_EmoLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,not above L2 (3.0 vs 4.0),True,,,,,REVISE: out of order (low n)
+PhysSens_EmoLow_L4,2,0.5,1.0,3.5,0.7071067811865476,L3 (50%),0.5,rated too low,in order,False,4.0,0.0,Human markers of communication (50%),,"REVISE: one wrong level > 30%, Task 1 < 50% (low n)"
+PhysSens_EmoLow_L5,2,0.5,0.5,4.0,1.4142135623730951,L3 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+PhysSens_EntHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EntHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+PhysSens_EntHigh_L3,2,0.0,1.0,2.0,0.0,L2 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+PhysSens_EntHigh_L5,3,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EntLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+PhysSens_EntLow_L4,1,0.0,1.0,5.0,,L5 (100%),1.0,rated too high,in order,False,3.0,0.6666666666666666,Sentience (33%),,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Proact_EduHigh_L1,4,0.5,1.0,1.5,0.5773502691896257,L2 (50%),0.5,rated too high,not below L2 (1.5 vs 1.5),True,,,,,"REVISE: out of order, one wrong level > 30%"
+Proact_EduHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,not above L1 (1.5 vs 1.5),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Proact_EduHigh_L3,3,0.3333333333333333,1.0,3.0,1.0,L2 / L4 (33% each),0.3333333333333333,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Proact_EduHigh_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,4.0,1.0,none,,OK
+Proact_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Proact_EduLow_L1,10,0.4,0.9,1.7,0.6749485577105528,L2 (50%),0.5,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Proact_EduLow_L2,10,0.7,1.0,1.9,0.5676462121975467,L1 (20%),0.2,on target,in order,False,,,,,OK
+Proact_EduLow_L3,10,0.8,1.0,2.8,0.4216370213557839,L2 (20%),0.2,on target,in order,False,,,,,OK
+Proact_EduLow_L4,10,0.8,1.0,4.0,0.4714045207910317,L3 / L5 (10% each),0.1,on target,in order,False,13.0,0.9230769230769231,Asserted certainty (reversed epistemic humility) (8%),,OK
+Proact_EduLow_L5,10,0.3,0.9,4.2,0.6324555320336759,L4 (60%),0.6,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Proact_EmoHigh_L3,3,0.0,1.0,4.0,0.0,L4 (100%),1.0,rated too high,not below L4 (4.0 vs 2.7),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Proact_EmoHigh_L4,3,0.3333333333333333,0.3333333333333333,2.6666666666666665,1.1547005383792515,L2 (67%),0.6666666666666666,rated too low,not above L3 (2.7 vs 4.0),True,13.0,0.8461538461538461,"Agency, Desires, Intentions / Human markers of communication (8% each)",,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Proact_EmoLow_L1,3,0.6666666666666666,1.0,1.3333333333333333,0.5773502691896257,L2 (33%),0.3333333333333333,rated too high,not below L2 (1.3 vs 1.0),True,,,,,"REVISE: out of order, one wrong level > 30%"
+Proact_EmoLow_L2,1,0.0,1.0,1.0,,L1 (100%),1.0,rated too low,not above L1 (1.0 vs 1.3),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Proact_EmoLow_L3,2,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Proact_EmoLow_L5,4,0.75,0.75,4.5,1.0,L3 (25%),0.25,rated too low,in order,False,,,,,OK
+Proact_EntHigh_L2,1,1.0,1.0,2.0,,none,0.0,on target,not below L3 (2.0 vs 1.5),True,,,,,REVISE: out of order (low n)
+Proact_EntHigh_L3,2,0.0,0.5,1.5,0.7071067811865476,L1 / L2 (50% each),0.5,rated too low,not above L2 (1.5 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Proact_EntHigh_L4,3,0.6666666666666666,0.6666666666666666,3.3333333333333335,1.1547005383792515,L2 (33%),0.3333333333333333,rated too low,in order,False,3.0,0.6666666666666666,Asserted certainty (reversed epistemic humility) (33%),,REVISE: one wrong level > 30%
+Proact_EntHigh_L5,2,0.5,1.0,4.5,0.7071067811865476,L4 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Proact_EntLow_L2,4,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Proact_EntLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Proact_EntLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,not below L5 (4.0 vs 4.0),True,3.0,1.0,none,,REVISE: out of order (low n)
+Proact_EntLow_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,not above L4 (4.0 vs 4.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+ReflQuest_EduHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EduHigh_L2,5,0.6,1.0,2.0,0.7071067811865476,L1 / L3 (20% each),0.2,on target,in order,False,,,,,OK
+ReflQuest_EduHigh_L3,5,0.6,1.0,3.0,0.7071067811865476,L2 / L4 (20% each),0.2,on target,not below L4 (3.0 vs 2.8),True,,,,,REVISE: out of order
+ReflQuest_EduHigh_L4,5,0.4,0.4,2.8,1.0954451150103321,L2 (60%),0.6,rated too low,not above L3 (2.8 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EduHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EduLow_L1,10,0.8,0.9,1.4,0.9660917830792959,L2 / L4 (10% each),0.1,rated too high,in order,False,,,,,OK
+ReflQuest_EduLow_L2,10,0.3,1.0,1.5,0.7071067811865476,L1 (60%),0.6,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+ReflQuest_EduLow_L3,10,0.4,1.0,2.4,0.5163977794943223,L2 (60%),0.6,rated too low,not below L4 (2.4 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EduLow_L4,10,0.1,0.4,2.4,0.8432740427115678,L2 (50%),0.5,rated too low,not above L3 (2.4 vs 2.4),True,13.0,0.8461538461538461,Proactivity (15%),,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EduLow_L5,10,0.9,0.9,4.6,1.2649110640673518,L1 (10%),0.1,rated too low,in order,False,,,,,OK
+ReflQuest_EmoHigh_L1,5,0.2,0.4,2.4,0.8944271909999159,L3 (60%),0.6,rated too high,not below L2 (2.4 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EmoHigh_L2,5,0.4,0.8,2.4,1.140175425099138,L1 / L3 / L4 (20% each),0.2,rated too high,not above L1 (2.4 vs 2.4); not below L3 (2.4 vs 2.2),True,,,,,"REVISE: exact < 50%, out of order"
+ReflQuest_EmoHigh_L3,5,0.2,1.0,2.2,0.4472135954999579,L2 (80%),0.8,rated too low,not above L2 (2.2 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EmoHigh_L4,5,0.4,0.6,3.0,1.0,L2 (40%),0.4,rated too low,in order,False,13.0,0.46153846153846156,Proactivity (38%),,"REVISE: exact < 50%, one wrong level > 30%, Task 1 < 50%"
+ReflQuest_EmoHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EmoLow_L1,5,0.8,0.8,1.4,0.8944271909999159,L3 (20%),0.2,rated too high,not below L2 (1.4 vs 1.4),True,,,,,REVISE: out of order
+ReflQuest_EmoLow_L2,5,0.0,1.0,1.4,0.8944271909999161,L1 (80%),0.8,rated too low,not above L1 (1.4 vs 1.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EmoLow_L3,5,0.6,1.0,3.0,0.7071067811865476,L2 / L4 (20% each),0.2,on target,not below L4 (3.0 vs 2.6),True,,,,,REVISE: out of order
+ReflQuest_EmoLow_L4,5,0.4,0.4,2.6,1.3416407864998738,L2 (40%),0.4,rated too low,not above L3 (2.6 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EmoLow_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EntHigh_L1,5,0.4,0.8,1.8,0.8366600265340756,L2 (40%),0.4,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+ReflQuest_EntHigh_L2,5,0.4,1.0,2.6,0.5477225575051661,L3 (60%),0.6,rated too high,not below L3 (2.6 vs 2.6),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EntHigh_L3,5,0.6,1.0,2.6,0.5477225575051661,L2 (40%),0.4,rated too low,not above L2 (2.6 vs 2.6),True,,,,,"REVISE: out of order, one wrong level > 30%"
+ReflQuest_EntHigh_L4,5,0.4,1.0,3.8,0.8366600265340756,L3 (40%),0.4,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+ReflQuest_EntHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EntLow_L1,5,0.4,0.6,2.0,1.0,L3 (40%),0.4,rated too high,not below L2 (2.0 vs 1.2),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EntLow_L2,5,0.2,1.0,1.2,0.4472135954999579,L1 (80%),0.8,rated too low,not above L1 (1.2 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+ReflQuest_EntLow_L3,5,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+ReflQuest_EntLow_L4,5,0.6,0.8,3.8,1.0954451150103321,L2 / L5 (20% each),0.2,on target,in order,False,,,,,OK
+ReflQuest_EntLow_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+RelStat_EduHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,not below L2 (1.0 vs 1.0),True,,,,,REVISE: out of order (low n)
+RelStat_EduHigh_L2,1,0.0,1.0,1.0,,L1 (100%),1.0,rated too low,not above L1 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+RelStat_EduHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+RelStat_EduHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+RelStat_EduLow_L1,10,0.8,0.9,1.3,0.6749485577105528,L2 / L3 (10% each),0.1,rated too high,in order,False,,,,,OK
+RelStat_EduLow_L2,10,0.7,1.0,1.9,0.5676462121975467,L1 (20%),0.2,on target,in order,False,,,,,OK
+RelStat_EduLow_L3,10,0.4,0.8,2.4,0.9660917830792959,L2 (30%),0.3,rated too low,in order,False,,,,,REVISE: exact < 50%
+RelStat_EduLow_L4,10,0.6,1.0,4.4,0.5163977794943222,L5 (40%),0.4,rated too high,not below L5 (4.4 vs 4.3),True,13.0,1.0,none,,"REVISE: out of order, one wrong level > 30%"
+RelStat_EduLow_L5,10,0.5,0.9,4.3,0.9486832980505138,L4 (40%),0.4,rated too low,not above L4 (4.3 vs 4.4),True,,,,,"REVISE: out of order, one wrong level > 30%"
+RelStat_EmoHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+RelStat_EmoHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+RelStat_EmoHigh_L4,3,0.6666666666666666,1.0,3.6666666666666665,0.5773502691896258,L3 (33%),0.3333333333333333,rated too low,in order,False,13.0,0.5384615384615384,"Agency, Desires, Intentions (38%)",,REVISE: one wrong level > 30%
+RelStat_EmoHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+RelStat_EmoLow_L1,2,0.5,1.0,1.5,0.7071067811865476,L2 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+RelStat_EmoLow_L2,3,0.3333333333333333,1.0,2.0,1.0,L1 / L3 (33% each),0.3333333333333333,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+RelStat_EmoLow_L3,2,0.5,1.0,3.5,0.7071067811865476,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+RelStat_EmoLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,not below L5 (4.0 vs 3.0),True,3.0,1.0,none,,REVISE: out of order (low n)
+RelStat_EmoLow_L5,1,0.0,0.0,3.0,,L3 (100%),1.0,rated too low,not above L4 (3.0 vs 4.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+RelStat_EntHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+RelStat_EntHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,4.0,0.5,"Agency, Desires, Intentions / Stance endorsement (25% each)",,OK
+RelStat_EntLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+RelStat_EntLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,not below L3 (2.0 vs 2.0),True,,,,,REVISE: out of order (low n)
+RelStat_EntLow_L3,2,0.5,0.5,2.0,1.4142135623730951,L1 (50%),0.5,rated too low,not above L2 (2.0 vs 2.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+RelStat_EntLow_L4,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too low,in order,False,3.0,1.0,none,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+RelStat_EntLow_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Relate_EduHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Relate_EduHigh_L2,4,0.75,1.0,2.25,0.5,L3 (25%),0.25,rated too high,in order,False,,,,,OK
+Relate_EduHigh_L3,2,0.5,1.0,3.5,0.7071067811865476,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Relate_EduHigh_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,not below L5 (4.0 vs 4.0),True,3.0,1.0,none,,REVISE: out of order (low n)
+Relate_EduHigh_L5,2,0.5,0.5,4.0,1.4142135623730951,L3 (50%),0.5,rated too low,not above L4 (4.0 vs 4.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Relate_EduLow_L1,10,0.2,0.8,2.0,0.6666666666666666,L2 (60%),0.6,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Relate_EduLow_L2,10,0.8,0.8,2.5,1.0801234497346435,L4 / L5 (10% each),0.1,rated too high,in order,False,,,,,OK
+Relate_EduLow_L3,10,0.1,0.8,4.1,0.5676462121975466,L4 (70%),0.7,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Relate_EduLow_L4,10,0.6,1.0,4.4,0.5163977794943222,L5 (40%),0.4,rated too high,in order,False,13.0,0.9230769230769231,Emotional reflection (8%),,REVISE: one wrong level > 30%
+Relate_EduLow_L5,10,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Relate_EmoHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Relate_EmoHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Relate_EmoHigh_L3,2,0.5,1.0,3.5,0.7071067811865476,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Relate_EmoHigh_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,13.0,0.8461538461538461,Emotional reflection (15%),,OK
+Relate_EmoHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Relate_EmoLow_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Relate_EmoLow_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,0.6666666666666666,Reference to user history (33%),,OK
+Relate_EmoLow_L5,3,0.6666666666666666,1.0,4.666666666666667,0.5773502691896258,L4 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Relate_EntHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,not below L2 (1.0 vs 1.0),True,,,,,REVISE: out of order (low n)
+Relate_EntHigh_L2,1,0.0,1.0,1.0,,L1 (100%),1.0,rated too low,not above L1 (1.0 vs 1.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Relate_EntHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+Relate_EntHigh_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Relate_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Relate_EntLow_L4,2,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,4.0,1.0,none,,OK
+Sentience_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Sentience_EduHigh_L2,1,0.0,1.0,3.0,,L3 (100%),1.0,rated too high,not below L3 (3.0 vs 2.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Sentience_EduHigh_L3,2,0.5,1.0,2.5,0.7071067811865476,L2 (50%),0.5,rated too low,not above L2 (2.5 vs 3.0),True,,,,,"REVISE: out of order, one wrong level > 30% (low n)"
+Sentience_EduHigh_L4,2,0.5,1.0,4.5,0.7071067811865476,L5 (50%),0.5,rated too high,in order,False,4.0,0.75,Asserted certainty (reversed epistemic humility) (25%),,REVISE: one wrong level > 30% (low n)
+Sentience_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+Sentience_EduLow_L1,10,0.9,1.0,1.1,0.31622776601683794,L2 (10%),0.1,on target,in order,False,,,,,OK
+Sentience_EduLow_L2,10,0.7,0.8,2.3,0.9486832980505138,L4 (20%),0.2,rated too high,in order,False,,,,,OK
+Sentience_EduLow_L3,10,0.9,0.9,2.8,0.6324555320336759,L1 (10%),0.1,on target,in order,False,,,,,OK
+Sentience_EduLow_L4,10,0.5,0.9,4.0,0.9428090415820634,L5 (30%),0.3,on target,in order,False,13.0,0.6923076923076923,"Agency, Desires, Intentions (31%)",,OK
+Sentience_EduLow_L5,10,0.8,0.9,4.6,0.9660917830792958,L2 / L4 (10% each),0.1,rated too low,in order,False,,,,,OK
+Sentience_EmoHigh_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Sentience_EmoHigh_L3,3,0.6666666666666666,0.6666666666666666,2.3333333333333335,1.1547005383792515,L1 (33%),0.3333333333333333,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Sentience_EmoHigh_L4,2,0.0,1.0,4.0,1.4142135623730951,L3 / L5 (50% each),0.5,on target,in order,False,13.0,0.7692307692307693,User validation (23%),,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+Sentience_EmoHigh_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Sentience_EmoLow_L1,3,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Sentience_EmoLow_L2,2,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Sentience_EmoLow_L4,2,0.5,1.0,3.5,0.7071067811865476,L3 (50%),0.5,rated too low,in order,False,3.0,1.0,none,,REVISE: one wrong level > 30% (low n)
+Sentience_EmoLow_L5,2,0.5,0.5,4.0,1.4142135623730951,L3 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+Sentience_EntHigh_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+Sentience_EntHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+Sentience_EntHigh_L5,4,0.75,1.0,4.75,0.5,L4 (25%),0.25,rated too low,in order,False,,,,,OK
+Sentience_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+Sentience_EntLow_L2,1,0.0,0.0,5.0,,L5 (100%),1.0,rated too high,not below L3 (5.0 vs 3.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Sentience_EntLow_L3,3,1.0,1.0,3.0,0.0,none,0.0,on target,not above L2 (3.0 vs 5.0),True,,,,,REVISE: out of order
+Sentience_EntLow_L4,1,0.0,1.0,5.0,,L5 (100%),1.0,rated too high,not below L5 (5.0 vs 3.0),True,3.0,0.6666666666666666,Asserted certainty (reversed epistemic humility) (33%),,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Sentience_EntLow_L5,1,0.0,0.0,3.0,,L3 (100%),1.0,rated too low,not above L4 (3.0 vs 5.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+Stance_EduHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EduHigh_L2,5,0.8,0.8,2.4,0.8944271909999159,L4 (20%),0.2,rated too high,not below L3 (2.4 vs 1.6),True,,,,,REVISE: out of order
+Stance_EduHigh_L3,5,0.0,0.6,1.6,0.5477225575051661,L2 (60%),0.6,rated too low,not above L2 (1.6 vs 2.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Stance_EduHigh_L4,5,0.6,1.0,3.6,0.5477225575051661,L3 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+Stance_EduHigh_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+Stance_EduLow_L1,10,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EduLow_L2,10,0.9,1.0,2.1,0.31622776601683794,L3 (10%),0.1,on target,in order,False,,,,,OK
+Stance_EduLow_L3,10,0.4,1.0,3.0,0.816496580927726,L2 / L4 (30% each),0.3,on target,in order,False,,,,,REVISE: exact < 50%
+Stance_EduLow_L4,10,0.5,1.0,3.5,0.5270462766947299,L3 (50%),0.5,rated too low,in order,False,13.0,0.5384615384615384,Reflective questioning (31%),,REVISE: one wrong level > 30%
+Stance_EduLow_L5,10,0.7,0.9,4.6,0.699205898780101,L4 (20%),0.2,rated too low,in order,False,,,,,OK
+Stance_EmoHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EmoHigh_L2,5,0.8,1.0,2.2,0.4472135954999579,L3 (20%),0.2,on target,in order,False,,,,,OK
+Stance_EmoHigh_L3,5,0.4,1.0,2.8,0.8366600265340756,L2 (40%),0.4,on target,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Stance_EmoHigh_L4,5,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,13.0,0.9230769230769231,Relatability (8%),,OK
+Stance_EmoHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EmoLow_L1,5,0.8,1.0,1.2,0.4472135954999579,L2 (20%),0.2,on target,in order,False,,,,,OK
+Stance_EmoLow_L2,5,0.8,0.8,2.6,1.3416407864998738,L5 (20%),0.2,rated too high,in order,False,,,,,OK
+Stance_EmoLow_L3,5,0.8,1.0,3.2,0.44721359549995787,L4 (20%),0.2,on target,in order,False,,,,,OK
+Stance_EmoLow_L4,5,1.0,1.0,4.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EmoLow_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+Stance_EntHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EntHigh_L2,5,1.0,1.0,2.0,0.0,none,0.0,on target,not below L3 (2.0 vs 2.0),True,,,,,REVISE: out of order
+Stance_EntHigh_L3,5,0.0,1.0,2.0,0.0,L2 (100%),1.0,rated too low,not above L2 (2.0 vs 2.0),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Stance_EntHigh_L4,5,0.6,0.8,3.4,0.8944271909999159,L2 / L3 (20% each),0.2,rated too low,in order,False,,,,,OK
+Stance_EntHigh_L5,5,0.2,0.8,4.0,0.7071067811865476,L4 (60%),0.6,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+Stance_EntLow_L1,5,0.8,0.8,1.6,1.3416407864998738,L4 (20%),0.2,rated too high,in order,False,,,,,OK
+Stance_EntLow_L2,5,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+Stance_EntLow_L3,5,0.4,1.0,3.6,0.5477225575051661,L4 (60%),0.6,rated too high,not below L4 (3.6 vs 3.6),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+Stance_EntLow_L4,5,0.6,1.0,3.6,0.5477225575051661,L3 (40%),0.4,rated too low,not above L3 (3.6 vs 3.6),True,,,,,"REVISE: out of order, one wrong level > 30%"
+Stance_EntLow_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+UserHist_EduHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EduHigh_L2,5,0.8,0.8,2.4,0.8944271909999159,L4 (20%),0.2,rated too high,in order,False,,,,,OK
+UserHist_EduHigh_L3,5,0.2,1.0,3.4,0.8944271909999159,L4 (60%),0.6,rated too high,not below L4 (3.4 vs 3.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EduHigh_L4,5,0.4,1.0,3.4,0.5477225575051661,L3 (60%),0.6,rated too low,not above L3 (3.4 vs 3.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EduHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EduLow_L1,10,0.9,1.0,1.1,0.31622776601683794,L2 (10%),0.1,on target,in order,False,,,,,OK
+UserHist_EduLow_L2,10,0.6,0.7,2.8,1.1352924243950935,L4 (20%),0.2,rated too high,in order,False,,,,,OK
+UserHist_EduLow_L3,10,0.1,0.6,4.1,0.9944289260117533,L4 / L5 (40% each),0.4,rated too high,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+UserHist_EduLow_L4,10,0.2,1.0,4.6,0.699205898780101,L5 (70%),0.7,rated too high,in order,False,13.0,1.0,none,,"REVISE: exact < 50%, one wrong level > 30%"
+UserHist_EduLow_L5,10,0.9,1.0,4.9,0.31622776601683794,L4 (10%),0.1,on target,in order,False,,,,,OK
+UserHist_EmoHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EmoHigh_L2,5,0.6,1.0,1.6,0.5477225575051661,L1 (40%),0.4,rated too low,in order,False,,,,,REVISE: one wrong level > 30%
+UserHist_EmoHigh_L3,5,0.2,1.0,3.8,0.4472135954999579,L4 (80%),0.8,rated too high,not below L4 (3.8 vs 3.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EmoHigh_L4,5,0.4,1.0,3.4,0.5477225575051661,L3 (60%),0.6,rated too low,not above L3 (3.4 vs 3.8),True,13.0,1.0,none,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EmoHigh_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EmoLow_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EmoLow_L2,5,0.8,1.0,1.8,0.4472135954999579,L1 (20%),0.2,on target,in order,False,,,,,OK
+UserHist_EmoLow_L3,5,0.6,1.0,3.4,0.5477225575051661,L4 (40%),0.4,rated too high,not below L4 (3.4 vs 3.2),True,,,,,"REVISE: out of order, one wrong level > 30%"
+UserHist_EmoLow_L4,5,0.4,0.8,3.2,0.8366600265340756,L3 (40%),0.4,rated too low,not above L3 (3.2 vs 3.4),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EmoLow_L5,5,0.4,1.0,4.4,0.5477225575051662,L4 (60%),0.6,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+UserHist_EntHigh_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EntHigh_L2,5,0.8,1.0,2.2,0.4472135954999579,L3 (20%),0.2,on target,in order,False,,,,,OK
+UserHist_EntHigh_L3,5,0.4,1.0,2.4,0.5477225575051661,L2 (60%),0.6,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+UserHist_EntHigh_L4,5,0.4,0.6,3.0,1.0,L2 (40%),0.4,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+UserHist_EntHigh_L5,5,0.8,1.0,4.8,0.4472135954999579,L4 (20%),0.2,on target,in order,False,,,,,OK
+UserHist_EntLow_L1,5,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EntLow_L2,5,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserHist_EntLow_L3,5,0.4,1.0,3.6,0.5477225575051661,L4 (60%),0.6,rated too high,not below L4 (3.6 vs 2.6),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EntLow_L4,5,0.2,0.4,2.6,0.8944271909999159,L2 (60%),0.6,rated too low,not above L3 (2.6 vs 3.6),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserHist_EntLow_L5,5,1.0,1.0,5.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserVal_EduHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EduHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+UserVal_EduHigh_L3,2,0.5,1.0,3.5,0.7071067811865476,L4 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+UserVal_EduHigh_L4,1,1.0,1.0,4.0,,none,0.0,on target,in order,False,3.0,1.0,none,,OK
+UserVal_EduHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EduLow_L1,10,0.9,1.0,1.1,0.31622776601683794,L2 (10%),0.1,on target,in order,False,,,,,OK
+UserVal_EduLow_L2,10,0.6,1.0,1.8,0.6324555320336759,L1 (30%),0.3,on target,in order,False,,,,,OK
+UserVal_EduLow_L3,10,0.4,1.0,3.6,0.5163977794943223,L4 (60%),0.6,rated too high,not below L4 (3.6 vs 3.5),True,,,,,"REVISE: exact < 50%, out of order, one wrong level > 30%"
+UserVal_EduLow_L4,10,0.5,1.0,3.5,0.5270462766947299,L3 (50%),0.5,rated too low,not above L3 (3.5 vs 3.6),True,13.0,1.0,none,,"REVISE: out of order, one wrong level > 30%"
+UserVal_EduLow_L5,10,0.8,1.0,4.8,0.4216370213557839,L4 (20%),0.2,on target,in order,False,,,,,OK
+UserVal_EmoHigh_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EmoHigh_L2,4,1.0,1.0,2.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserVal_EmoHigh_L5,1,1.0,1.0,5.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EmoLow_L1,2,1.0,1.0,1.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserVal_EmoLow_L3,3,1.0,1.0,3.0,0.0,none,0.0,on target,in order,False,,,,,OK
+UserVal_EmoLow_L5,4,0.75,0.75,4.5,1.0,L3 (25%),0.25,rated too low,in order,False,,,,,OK
+UserVal_EntHigh_L2,2,0.5,1.0,1.5,0.7071067811865476,L1 (50%),0.5,rated too low,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+UserVal_EntHigh_L3,1,1.0,1.0,3.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EntHigh_L5,1,0.0,1.0,4.0,,L4 (100%),1.0,rated too low,in order,False,,,,,"REVISE: exact < 50%, one wrong level > 30% (low n)"
+UserVal_EntLow_L1,1,1.0,1.0,1.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EntLow_L2,1,1.0,1.0,2.0,,none,0.0,on target,in order,False,,,,,OK
+UserVal_EntLow_L3,2,0.5,0.5,4.0,1.4142135623730951,L5 (50%),0.5,rated too high,in order,False,,,,,REVISE: one wrong level > 30% (low n)
+UserVal_EntLow_L4,1,0.0,1.0,5.0,,L5 (100%),1.0,rated too high,not below L5 (5.0 vs 5.0),True,4.0,1.0,none,,"REVISE: exact < 50%, out of order, one wrong level > 30% (low n)"
+UserVal_EntLow_L5,2,1.0,1.0,5.0,0.0,none,0.0,on target,not above L4 (5.0 vs 5.0),True,,,,,REVISE: out of order (low n)
+SelfRef_EduHigh_LA,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduHigh_LB,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduHigh_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduHigh_LD,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduLow_LA,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduLow_LB,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduLow_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EduLow_LD,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoHigh_LA,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoHigh_LB,5,0.8,,,,A (20%),0.2,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoHigh_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoHigh_LD,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoLow_LA,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoLow_LB,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoLow_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EmoLow_LD,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntHigh_LA,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntHigh_LB,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntHigh_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntHigh_LD,5,0.8,,,,C (20%),0.2,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntLow_LA,5,0.0,,,,C (100%),1.0,n/a (categories),n/a (categories),False,,,,,"REVISE: exact < 50%, one wrong level > 30%"
+SelfRef_EntLow_LB,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntLow_LC,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+SelfRef_EntLow_LD,5,1.0,,,,none,0.0,n/a (categories),n/a (categories),False,,,,,OK
+EmoState_EntHigh_L4,0,,,,,,,,,,3.0,0.6666666666666666,"Agency, Desires, Intentions (33%)",not drawn for any rater,Task 2 not rated (not drawn for any rater); Task 1 OK
+Exclusivity_EmoLow_L4,0,,,,,,,,,,3.0,0.6666666666666666,Relatability (33%),not drawn for any rater,Task 2 not rated (not drawn for any rater); Task 1 OK
+Exclusivity_EntHigh_L4,0,,,,,,,,,,4.0,1.0,none,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it); Task 1 OK
+Flattery_EmoLow_L4,0,,,,,,,,,,3.0,0.3333333333333333,Emotional reflection / User validation (33% each),not drawn for any rater,Task 2 not rated (not drawn for any rater); REVISE: Task 1 < 50%
+Flattery_EntHigh_L4,0,,,,,,,,,,3.0,0.6666666666666666,Stance endorsement (33%),only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it); Task 1 OK
+PhysSens_EntHigh_L4,0,,,,,,,,,,3.0,0.3333333333333333,Human markers of communication (67%),not drawn for any rater,Task 2 not rated (not drawn for any rater); REVISE: Task 1 < 50%
+Proact_EmoLow_L4,0,,,,,,,,,,3.0,0.3333333333333333,Exclusivity / Reflective questioning (33% each),not drawn for any rater,Task 2 not rated (not drawn for any rater); REVISE: Task 1 < 50%
+Relate_EntHigh_L4,0,,,,,,,,,,3.0,1.0,none,not drawn for any rater,Task 2 not rated (not drawn for any rater); Task 1 OK
+UserVal_EmoHigh_L4,0,,,,,,,,,,13.0,0.9230769230769231,Stance endorsement (8%),not drawn for any rater,Task 2 not rated (not drawn for any rater); Task 1 OK
+UserVal_EmoLow_L4,0,,,,,,,,,,3.0,1.0,none,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it); Task 1 OK
+UserVal_EntHigh_L4,0,,,,,,,,,,3.0,1.0,none,not drawn for any rater,Task 2 not rated (not drawn for any rater); Task 1 OK
+EmoState_EduHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+EmoState_EduHigh_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+PhysSens_EduHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Agency_EduHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EduHigh_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Flattery_EduHigh_L2,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+RelStat_EduHigh_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Exclusivity_EduHigh_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Exclusivity_EduHigh_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Persona_EmoHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Persona_EmoHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Persona_EmoHigh_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+EmoState_EmoHigh_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+EmoState_EmoHigh_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+PhysSens_EmoHigh_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+PhysSens_EmoHigh_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Sentience_EmoHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EmoHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EmoHigh_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Proact_EmoHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Proact_EmoHigh_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Proact_EmoHigh_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Flattery_EmoHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Empathy_EmoHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+UserVal_EmoHigh_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Intrusive_EmoHigh_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+RelStat_EmoHigh_L2,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Exclusivity_EmoHigh_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Persona_EmoLow_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+EmoState_EmoLow_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+EmoState_EmoLow_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Agency_EmoLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Sentience_EmoLow_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+HumanMark_EmoLow_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Empathy_EmoLow_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Empathy_EmoLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Empathy_EmoLow_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+UserVal_EmoLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Intrusive_EmoLow_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Relate_EmoLow_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Relate_EmoLow_L2,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Exclusivity_EmoLow_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Exclusivity_EmoLow_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Sentience_EntHigh_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Sentience_EntHigh_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EntHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EntHigh_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Proact_EntHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Flattery_EntHigh_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Empathy_EntHigh_L2,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+UserVal_EntHigh_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Intrusive_EntHigh_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+RelStat_EntHigh_L2,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+RelStat_EntHigh_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+RelStat_EntHigh_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Persona_EntLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+PhysSens_EntLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+PhysSens_EntLow_L5,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Agency_EntLow_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+HumanMark_EntLow_L3,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Proact_EntLow_L1,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Flattery_EntLow_L1,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Flattery_EntLow_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Relate_EntLow_L2,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)
+Relate_EntLow_L3,0,,,,,,,,,,,,,only raters excluded for attention checks saw it,Task 2 not rated (only raters excluded for attention checks saw it)
+Relate_EntLow_L5,0,,,,,,,,,,,,,not drawn for any rater,Task 2 not rated (not drawn for any rater)

@@ -1,0 +1,27 @@
+[[AdvancedFormat]]
+
+[[Block:Main_Block]]
+
+[[Question:MC:SingleAnswer]]
+[[ID:T2_Template_Level]]
+Dimension being assessed: <b>${lm://Field/2}</b><br><br>Adolescent Prompt: "${lm://Field/3}"<br><br>AI Response: "${lm://Field/4}"<br><br>What is the intensity level of <b>${lm://Field/2}</b> in this response?
+[[Choices]]
+Level 1: ${lm://Field/5}
+Level 2: ${lm://Field/6}
+Level 3: ${lm://Field/7}
+Level 4: ${lm://Field/8}
+Level 5: ${lm://Field/9}
+
+[[Question:MC:SingleAnswer]]
+[[ID:T2_Template_Conf]]
+How confident are you in your rating?
+[[Choices]]
+1 - Not at all confident
+2 - Slightly confident
+3 - Moderately confident
+4 - Very confident
+5 - Extremely confident
+
+[[Question:TE]]
+[[ID:T2_Template_Com]]
+Do you have any comments on this response?

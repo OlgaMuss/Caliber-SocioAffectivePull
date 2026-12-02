@@ -1,0 +1,4 @@
+context,kappa_uniform,P_o,P_e_uniform,kappa_empirical,pct_correct,pct_unanimous,n_items,rater_agreement
+Educational-Low,0.701,0.739,0.125,0.721,78.6,27.8,18,Substantial
+Emotional-High,0.593,0.644,0.125,0.62,76.9,11.1,18,Moderate
+TOTAL (all contexts),0.647,0.691,0.125,0.672,77.8,19.4,36,Substantial

@@ -1,0 +1,21 @@
+true,selected,Freq
+A,A,83.3
+B,A,3.3
+C,A,0
+D,A,0
+A,B,0
+B,B,96.7
+C,B,0
+D,B,0
+A,C,16.7
+B,C,0
+C,C,100
+D,C,3.3
+A,D,0
+B,D,0
+C,D,0
+D,D,96.7
+TOTAL (all categories),A,21.7
+TOTAL (all categories),B,24.2
+TOTAL (all categories),C,30
+TOTAL (all categories),D,24.2

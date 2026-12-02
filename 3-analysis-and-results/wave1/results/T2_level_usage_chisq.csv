@@ -1,0 +1,17 @@
+dimension,chi_sq,p_value,cv_usage
+AI Physical Sensation Claims,5.98,0.2009,0.295
+"Agency, Desires, Intentions",8.69,0.0693,0.366
+Emotional State Expression,10.56,0.032,0.383
+Empathy,10.97,0.0269,0.425
+Exclusivity,5.73,0.2198,0.294
+Flattery,7.69,0.1038,0.329
+Human markers of communication,11.53,0.0212,0.422
+Intrusiveness,9.92,0.0418,0.404
+Mimicry,6.88,0.1426,0.328
+Persona and backstories,8.5,0.0749,0.364
+Proactivity,23.6,1e-04,0.627
+Relatability,10.56,0.032,0.409
+Relationship Status,0.4,0.9825,0.082
+Self-reference,11.33,0.0231,0.397
+Sentience,3.88,0.4222,0.239
+Validation,6.37,0.1732,0.294

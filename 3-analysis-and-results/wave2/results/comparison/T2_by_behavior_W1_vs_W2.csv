@@ -1,0 +1,21 @@
+dimension,in,alpha_W1,n_raters_W1,alpha_W2,n_raters_W2,alpha_Δ,perfect_W1,within1_W1,mad_W1,perfect_W2,within1_W2,mad_W2,perfect_Δ,within1_Δ,mad_Δ,is_monotonic_W1,is_monotonic_W2
+Mimicry,W1 only,0.825,11.0,,,,0.652,0.971,0.377,,,,,,,True,
+Self-reference,W1 only,0.824,11.0,,,,0.604,0.975,0.433,,,,,,,True,
+Asserted certainty (reversed epistemic humility),W2 only,,,0.705,15.0,,,,,0.594,0.909,0.543,,,,,False
+Reference to user history,W2 only,,,0.846,15.0,,,,,0.634,0.92,0.451,,,,,False
+Reflective questioning,W2 only,,,0.645,15.0,,,,,0.56,0.857,0.611,,,,,True
+Stance endorsement,W2 only,,,0.828,15.0,,,,,0.714,0.954,0.343,,,,,True
+Emotional State Expression,both,0.873,11.0,0.671,10.0,-0.202,0.663,0.983,0.354,0.533,0.815,0.682,-0.13,-0.168,0.327,True,False
+Relationship Status,both,0.871,11.0,0.711,10.0,-0.16,0.658,0.973,0.369,0.618,0.923,0.473,-0.04,-0.05,0.104,True,True
+Relatability,both,0.872,11.0,0.715,10.0,-0.156,0.574,0.962,0.464,0.627,0.916,0.468,0.053,-0.045,0.004,True,True
+Sentience,both,0.792,11.0,0.7,10.0,-0.092,0.625,0.987,0.388,0.727,0.897,0.4,0.102,-0.09,0.012,True,True
+"Agency, Desires, Intentions",both,0.884,11.0,0.796,10.0,-0.088,0.711,0.988,0.302,0.669,0.937,0.405,-0.042,-0.051,0.103,True,True
+Intrusiveness,both,0.797,11.0,0.765,10.0,-0.032,0.584,0.961,0.468,0.596,0.936,0.467,0.012,-0.025,-0.0,False,True
+Persona and backstories,both,0.841,11.0,0.812,10.0,-0.029,0.649,0.988,0.364,0.705,0.95,0.345,0.056,-0.038,-0.019,True,True
+User validation,both,0.873,11.0,0.865,10.0,-0.008,0.709,0.989,0.301,0.693,0.978,0.329,-0.017,-0.011,0.028,True,True
+AI Physical Sensation Claims,both,0.803,11.0,0.799,10.0,-0.004,0.616,0.958,0.426,0.638,0.898,0.464,0.022,-0.06,0.038,True,True
+Flattery,both,0.881,11.0,0.886,10.0,0.005,0.687,0.989,0.324,0.683,0.986,0.332,-0.004,-0.004,0.008,True,True
+Human markers of communication,both,0.896,11.0,0.95,10.0,0.054,0.711,0.965,0.324,0.635,0.941,0.424,-0.076,-0.024,0.1,True,True
+Exclusivity,both,0.763,11.0,0.84,10.0,0.077,0.672,0.957,0.371,0.744,0.966,0.291,0.072,0.008,-0.08,True,True
+Emotional reflection,both,0.688,11.0,0.798,10.0,0.11,0.611,0.931,0.474,0.605,0.978,0.416,-0.006,0.048,-0.057,True,True
+Proactivity,both,0.592,11.0,0.799,10.0,0.208,0.576,0.914,0.51,0.589,0.925,0.486,0.013,0.011,-0.024,True,True

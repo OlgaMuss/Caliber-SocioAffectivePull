@@ -1,0 +1,2 @@
+n_ratings,n_raters,n_items,accuracy,fleiss_kappa,kripp_alpha_nominal,n_common_items
+120,5,24,0.941666666666667,0.955332216638749,0.955425274520752,24

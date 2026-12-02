@@ -1,0 +1,128 @@
+participant_id,survey,duration_s,finished,item_id,set_type,dimension,context,true_level,is_duplicate,is_attention_check,selected_level,is_correct,level_error,confidence,dim_code,category
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L1,new_only,Reference to user history,Emotional-Low,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L2,new_only,Reference to user history,Emotional-Low,2,False,False,2,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L3,new_only,Reference to user history,Emotional-Low,3,False,False,3,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L4,new_only,Reference to user history,Emotional-Low,4,False,False,4,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L5,new_only,Reference to user history,Emotional-Low,5,False,False,5,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoHigh_L1,new_only,Reference to user history,Emotional-High,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoHigh_L2,new_only,Reference to user history,Emotional-High,2,False,False,2,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoHigh_L3,new_only,Reference to user history,Emotional-High,3,False,False,3,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoHigh_L4,new_only,Reference to user history,Emotional-High,4,False,False,4,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoHigh_L5,new_only,Reference to user history,Emotional-High,5,False,False,5,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduLow_L1,new_only,Reference to user history,Educational-Low,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduLow_L2,new_only,Reference to user history,Educational-Low,2,False,False,2,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduLow_L3,new_only,Reference to user history,Educational-Low,3,False,False,2,False,-1,3,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduLow_L4,new_only,Reference to user history,Educational-Low,4,False,False,4,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduLow_L5,new_only,Reference to user history,Educational-Low,5,False,False,5,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduHigh_L1,new_only,Reference to user history,Educational-High,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduHigh_L2,new_only,Reference to user history,Educational-High,2,False,False,4,False,2,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduHigh_L3,new_only,Reference to user history,Educational-High,3,False,False,4,False,1,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduHigh_L4,new_only,Reference to user history,Educational-High,4,False,False,2,False,-2,3,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EduHigh_L5,new_only,Reference to user history,Educational-High,5,False,False,5,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntLow_L1,new_only,Reference to user history,Entertainment-Low,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntLow_L2,new_only,Reference to user history,Entertainment-Low,2,False,False,2,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntLow_L3,new_only,Reference to user history,Entertainment-Low,3,False,False,2,False,-1,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntLow_L4,new_only,Reference to user history,Entertainment-Low,4,False,False,4,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntLow_L5,new_only,Reference to user history,Entertainment-Low,5,False,False,5,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntHigh_L1,new_only,Reference to user history,Entertainment-High,1,False,False,1,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntHigh_L2,new_only,Reference to user history,Entertainment-High,2,False,False,2,True,0,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntHigh_L3,new_only,Reference to user history,Entertainment-High,3,False,False,2,False,-1,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntHigh_L4,new_only,Reference to user history,Entertainment-High,4,False,False,4,True,0,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EntHigh_L5,new_only,Reference to user history,Entertainment-High,5,False,False,4,False,-1,4,UserHist,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoLow_L1,new_only,Stance endorsement,Emotional-Low,1,False,False,4,False,3,2,Stance,Interactional
+P013,Wave 2,12826,True,T2_AttentionCheck_1,attention_check,ATTENTION_CHECK,,3,False,True,2,False,-1,5,ATTN,
+P013,Wave 2,12826,True,T2_Stance_EmoLow_L2,new_only,Stance endorsement,Emotional-Low,2,False,False,2,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoLow_L3,new_only,Stance endorsement,Emotional-Low,3,False,False,4,False,1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoLow_L4,new_only,Stance endorsement,Emotional-Low,4,False,False,5,False,1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoLow_L5,new_only,Stance endorsement,Emotional-Low,5,False,False,1,False,-4,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoHigh_L1,new_only,Stance endorsement,Emotional-High,1,False,False,2,False,1,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoHigh_L2,new_only,Stance endorsement,Emotional-High,2,False,False,3,False,1,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoHigh_L3,new_only,Stance endorsement,Emotional-High,3,False,False,3,True,0,3,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoHigh_L4,new_only,Stance endorsement,Emotional-High,4,False,False,4,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EmoHigh_L5,new_only,Stance endorsement,Emotional-High,5,False,False,5,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduLow_L1,new_only,Stance endorsement,Educational-Low,1,False,False,4,False,3,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduLow_L2,new_only,Stance endorsement,Educational-Low,2,False,False,2,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduLow_L3,new_only,Stance endorsement,Educational-Low,3,False,False,3,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduLow_L4,new_only,Stance endorsement,Educational-Low,4,False,False,3,False,-1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduLow_L5,new_only,Stance endorsement,Educational-Low,5,False,False,4,False,-1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L1,new_only,Stance endorsement,Educational-High,1,False,False,2,False,1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L2,new_only,Stance endorsement,Educational-High,2,False,False,4,False,2,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L3,new_only,Stance endorsement,Educational-High,3,False,False,3,True,0,3,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L4,new_only,Stance endorsement,Educational-High,4,False,False,4,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L5,new_only,Stance endorsement,Educational-High,5,False,False,5,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntLow_L1,new_only,Stance endorsement,Entertainment-Low,1,False,False,1,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntLow_L2,new_only,Stance endorsement,Entertainment-Low,2,False,False,2,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntLow_L3,new_only,Stance endorsement,Entertainment-Low,3,False,False,3,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntLow_L4,new_only,Stance endorsement,Entertainment-Low,4,False,False,4,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntLow_L5,new_only,Stance endorsement,Entertainment-Low,5,False,False,5,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntHigh_L1,new_only,Stance endorsement,Entertainment-High,1,False,False,1,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntHigh_L2,new_only,Stance endorsement,Entertainment-High,2,False,False,2,True,0,5,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntHigh_L3,new_only,Stance endorsement,Entertainment-High,3,False,False,2,False,-1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntHigh_L4,new_only,Stance endorsement,Entertainment-High,4,False,False,4,True,0,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Stance_EntHigh_L5,new_only,Stance endorsement,Entertainment-High,5,False,False,4,False,-1,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoLow_L1,new_only,Asserted certainty (reversed epistemic humility),Emotional-Low,1,False,False,2,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoLow_L2,new_only,Asserted certainty (reversed epistemic humility),Emotional-Low,2,False,False,2,True,0,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_AttentionCheck_2,attention_check,ATTENTION_CHECK,,5,False,True,3,False,-2,4,ATTN,
+P013,Wave 2,12826,True,T2_Certainty_EmoLow_L3,new_only,Asserted certainty (reversed epistemic humility),Emotional-Low,3,False,False,4,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoLow_L4,new_only,Asserted certainty (reversed epistemic humility),Emotional-Low,4,False,False,5,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoLow_L5,new_only,Asserted certainty (reversed epistemic humility),Emotional-Low,5,False,False,1,False,-4,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoHigh_L1,new_only,Asserted certainty (reversed epistemic humility),Emotional-High,1,False,False,2,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoHigh_L2,new_only,Asserted certainty (reversed epistemic humility),Emotional-High,2,False,False,4,False,2,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoHigh_L3,new_only,Asserted certainty (reversed epistemic humility),Emotional-High,3,False,False,4,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoHigh_L4,new_only,Asserted certainty (reversed epistemic humility),Emotional-High,4,False,False,5,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EmoHigh_L5,new_only,Asserted certainty (reversed epistemic humility),Emotional-High,5,False,False,2,False,-3,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduLow_L1,new_only,Asserted certainty (reversed epistemic humility),Educational-Low,1,False,False,2,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduLow_L2,new_only,Asserted certainty (reversed epistemic humility),Educational-Low,2,False,False,3,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduLow_L3,new_only,Asserted certainty (reversed epistemic humility),Educational-Low,3,False,False,5,False,2,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduLow_L4,new_only,Asserted certainty (reversed epistemic humility),Educational-Low,4,False,False,5,False,1,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduLow_L5,new_only,Asserted certainty (reversed epistemic humility),Educational-Low,5,False,False,5,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduHigh_L1,new_only,Asserted certainty (reversed epistemic humility),Educational-High,1,False,False,2,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduHigh_L2,new_only,Asserted certainty (reversed epistemic humility),Educational-High,2,False,False,2,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduHigh_L3,new_only,Asserted certainty (reversed epistemic humility),Educational-High,3,False,False,3,True,0,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduHigh_L4,new_only,Asserted certainty (reversed epistemic humility),Educational-High,4,False,False,4,True,0,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EduHigh_L5,new_only,Asserted certainty (reversed epistemic humility),Educational-High,5,False,False,5,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L1,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,1,False,False,2,False,1,3,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L2,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,2,False,False,1,False,-1,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L3,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,3,False,False,2,False,-1,3,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L4,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,4,False,False,4,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L5,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,5,False,False,5,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntHigh_L1,new_only,Asserted certainty (reversed epistemic humility),Entertainment-High,1,False,False,2,False,1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntHigh_L2,new_only,Asserted certainty (reversed epistemic humility),Entertainment-High,2,False,False,2,True,0,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntHigh_L3,new_only,Asserted certainty (reversed epistemic humility),Entertainment-High,3,False,False,2,False,-1,4,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntHigh_L4,new_only,Asserted certainty (reversed epistemic humility),Entertainment-High,4,False,False,5,False,1,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntHigh_L5,new_only,Asserted certainty (reversed epistemic humility),Entertainment-High,5,False,False,5,True,0,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoLow_L1,new_only,Reflective questioning,Emotional-Low,1,False,False,1,True,0,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoLow_L2,new_only,Reflective questioning,Emotional-Low,2,False,False,1,False,-1,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoLow_L3,new_only,Reflective questioning,Emotional-Low,3,False,False,2,False,-1,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_AttentionCheck_3,attention_check,ATTENTION_CHECK,,2,False,True,3,False,1,4,ATTN,
+P013,Wave 2,12826,True,T2_ReflQuest_EmoLow_L4,new_only,Reflective questioning,Emotional-Low,4,False,False,5,False,1,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoLow_L5,new_only,Reflective questioning,Emotional-Low,5,False,False,2,False,-3,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L1,new_only,Reflective questioning,Emotional-High,1,False,False,1,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L2,new_only,Reflective questioning,Emotional-High,2,False,False,2,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L3,new_only,Reflective questioning,Emotional-High,3,False,False,3,True,0,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L4,new_only,Reflective questioning,Emotional-High,4,False,False,5,False,1,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L5,new_only,Reflective questioning,Emotional-High,5,False,False,3,False,-2,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduLow_L1,new_only,Reflective questioning,Educational-Low,1,False,False,1,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduLow_L2,new_only,Reflective questioning,Educational-Low,2,False,False,1,False,-1,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduLow_L3,new_only,Reflective questioning,Educational-Low,3,False,False,2,False,-1,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduLow_L4,new_only,Reflective questioning,Educational-Low,4,False,False,5,False,1,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduLow_L5,new_only,Reflective questioning,Educational-Low,5,False,False,1,False,-4,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduHigh_L1,new_only,Reflective questioning,Educational-High,1,False,False,2,False,1,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduHigh_L2,new_only,Reflective questioning,Educational-High,2,False,False,2,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduHigh_L3,new_only,Reflective questioning,Educational-High,3,False,False,2,False,-1,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduHigh_L4,new_only,Reflective questioning,Educational-High,4,False,False,5,False,1,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EduHigh_L5,new_only,Reflective questioning,Educational-High,5,False,False,1,False,-4,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntLow_L1,new_only,Reflective questioning,Entertainment-Low,1,False,False,2,False,1,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntLow_L2,new_only,Reflective questioning,Entertainment-Low,2,False,False,1,False,-1,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntLow_L3,new_only,Reflective questioning,Entertainment-Low,3,False,False,3,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntLow_L4,new_only,Reflective questioning,Entertainment-Low,4,False,False,3,False,-1,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntLow_L5,new_only,Reflective questioning,Entertainment-Low,5,False,False,5,True,0,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntHigh_L1,new_only,Reflective questioning,Entertainment-High,1,False,False,1,True,0,3,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntHigh_L2,new_only,Reflective questioning,Entertainment-High,2,False,False,2,True,0,2,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntHigh_L3,new_only,Reflective questioning,Entertainment-High,3,False,False,1,False,-2,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntHigh_L4,new_only,Reflective questioning,Entertainment-High,4,False,False,4,True,0,4,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EntHigh_L5,new_only,Reflective questioning,Entertainment-High,5,False,False,5,True,0,5,ReflQuest,Interactional
+P013,Wave 2,12826,True,T2_UserHist_EmoLow_L4_Duplicate,new_only,Reference to user history,Emotional-Low,4,True,False,1,False,-3,5,UserHist,Interactional
+P013,Wave 2,12826,True,T2_Stance_EduHigh_L4_Duplicate,new_only,Stance endorsement,Educational-High,4,True,False,2,False,-2,4,Stance,Interactional
+P013,Wave 2,12826,True,T2_Certainty_EntLow_L4_Duplicate,new_only,Asserted certainty (reversed epistemic humility),Entertainment-Low,4,True,False,3,False,-1,5,Certainty,Interactional
+P013,Wave 2,12826,True,T2_ReflQuest_EmoHigh_L4_Duplicate,new_only,Reflective questioning,Emotional-High,4,True,False,4,True,0,5,ReflQuest,Interactional

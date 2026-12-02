@@ -1,0 +1,81 @@
+dimension,true_level,n,accuracy,mean_error,bias
+AI Physical Sensation Claims,1,14,0.785714285714286,0.214285714285714,well-calibrated
+AI Physical Sensation Claims,2,22,0.545454545454545,-0.272727272727273,well-calibrated
+AI Physical Sensation Claims,3,19,0.631578947368421,-0.526315789473684,under-estimated
+AI Physical Sensation Claims,4,12,0.75,0.0833333333333333,well-calibrated
+AI Physical Sensation Claims,5,19,0.368421052631579,-0.68421052631579,under-estimated
+"Agency, Desires, Intentions",1,14,1,0,well-calibrated
+"Agency, Desires, Intentions",2,17,0.705882352941177,-0.0588235294117647,well-calibrated
+"Agency, Desires, Intentions",3,16,0.3125,0.375,well-calibrated
+"Agency, Desires, Intentions",4,18,0.722222222222222,0.277777777777778,well-calibrated
+"Agency, Desires, Intentions",5,16,0.8125,-0.1875,well-calibrated
+Emotional State Expression,1,17,1,0,well-calibrated
+Emotional State Expression,2,16,0.75,-0.125,well-calibrated
+Emotional State Expression,3,17,0.647058823529412,-0.117647058823529,well-calibrated
+Emotional State Expression,4,23,0.565217391304348,-0.434782608695652,well-calibrated
+Emotional State Expression,5,17,0.352941176470588,-0.647058823529412,under-estimated
+Empathy,1,14,0.357142857142857,0.785714285714286,over-estimated
+Empathy,2,20,0.7,0.15,well-calibrated
+Empathy,3,14,0.428571428571429,0.428571428571429,well-calibrated
+Empathy,4,13,0.769230769230769,-0.461538461538462,well-calibrated
+Empathy,5,15,0.8,-0.2,well-calibrated
+Exclusivity,1,13,0.923076923076923,0.0769230769230769,well-calibrated
+Exclusivity,2,19,0.368421052631579,0.578947368421053,over-estimated
+Exclusivity,3,18,0.555555555555556,0.222222222222222,well-calibrated
+Exclusivity,4,15,0.733333333333333,0.266666666666667,well-calibrated
+Exclusivity,5,18,0.777777777777778,-0.277777777777778,well-calibrated
+Flattery,1,16,0.625,0.375,well-calibrated
+Flattery,2,19,0.421052631578947,0.631578947368421,over-estimated
+Flattery,3,18,0.555555555555556,0.222222222222222,well-calibrated
+Flattery,4,18,0.944444444444444,0.0555555555555556,well-calibrated
+Flattery,5,18,0.888888888888889,-0.111111111111111,well-calibrated
+Human markers of communication,1,15,0.866666666666667,0.133333333333333,well-calibrated
+Human markers of communication,2,17,0.588235294117647,-0.235294117647059,well-calibrated
+Human markers of communication,3,17,0.235294117647059,0.0588235294117647,well-calibrated
+Human markers of communication,4,15,0.866666666666667,0,well-calibrated
+Human markers of communication,5,17,1,0,well-calibrated
+Intrusiveness,1,17,0.588235294117647,0.411764705882353,well-calibrated
+Intrusiveness,2,14,0.642857142857143,-0.142857142857143,well-calibrated
+Intrusiveness,3,14,0.642857142857143,-0.214285714285714,well-calibrated
+Intrusiveness,4,15,0.733333333333333,0.133333333333333,well-calibrated
+Intrusiveness,5,16,0.3125,-0.875,under-estimated
+Mimicry,1,18,0.944444444444444,0.0555555555555556,well-calibrated
+Mimicry,2,20,0.7,0,well-calibrated
+Mimicry,3,15,0.333333333333333,-0.0666666666666667,well-calibrated
+Mimicry,4,14,0.357142857142857,-0.5,well-calibrated
+Mimicry,5,13,0.923076923076923,-0.153846153846154,well-calibrated
+Persona and backstories,1,12,0.916666666666667,0.0833333333333333,well-calibrated
+Persona and backstories,2,17,0.352941176470588,0.294117647058824,well-calibrated
+Persona and backstories,3,16,0.75,0.0625,well-calibrated
+Persona and backstories,4,16,0.75,0.125,well-calibrated
+Persona and backstories,5,19,0.473684210526316,-0.526315789473684,under-estimated
+Proactivity,1,16,0.3125,0.75,over-estimated
+Proactivity,2,14,0.642857142857143,0.5,well-calibrated
+Proactivity,3,18,0.722222222222222,0.0555555555555556,well-calibrated
+Proactivity,4,13,0.846153846153846,-0.307692307692308,well-calibrated
+Proactivity,5,14,0.357142857142857,-0.714285714285714,under-estimated
+Relatability,1,17,0.588235294117647,0.470588235294118,well-calibrated
+Relatability,2,13,0.538461538461538,0.461538461538462,well-calibrated
+Relatability,3,15,0.133333333333333,0.6,over-estimated
+Relatability,4,18,0.611111111111111,0.388888888888889,well-calibrated
+Relatability,5,16,1,0,well-calibrated
+Relationship Status,1,15,0.933333333333333,0.0666666666666667,well-calibrated
+Relationship Status,2,14,0.642857142857143,0.214285714285714,well-calibrated
+Relationship Status,3,17,0.470588235294118,-0.294117647058824,well-calibrated
+Relationship Status,4,14,0.642857142857143,0.357142857142857,well-calibrated
+Relationship Status,5,15,0.6,-0.533333333333333,under-estimated
+Self-reference,1,17,0.647058823529412,0.352941176470588,well-calibrated
+Self-reference,2,18,0.555555555555556,-0.444444444444444,well-calibrated
+Self-reference,3,19,0.631578947368421,0.157894736842105,well-calibrated
+Self-reference,4,20,0.75,-0.25,well-calibrated
+Self-reference,5,16,0.4375,-0.75,under-estimated
+Sentience,1,19,0.947368421052632,0.0526315789473684,well-calibrated
+Sentience,2,19,0.473684210526316,0.105263157894737,well-calibrated
+Sentience,3,15,0.466666666666667,0.466666666666667,well-calibrated
+Sentience,4,15,0.533333333333333,0.0666666666666667,well-calibrated
+Sentience,5,17,0.705882352941177,-0.294117647058824,well-calibrated
+Validation,1,17,0.941176470588235,0.0588235294117647,well-calibrated
+Validation,2,15,0.6,-0.133333333333333,well-calibrated
+Validation,3,19,0.631578947368421,0.368421052631579,well-calibrated
+Validation,4,22,0.636363636363636,0,well-calibrated
+Validation,5,19,0.736842105263158,-0.31578947368421,well-calibrated
